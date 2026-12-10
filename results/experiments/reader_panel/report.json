@@ -1,0 +1,91 @@
+{
+  "protocol_version": "reader-panel-v1",
+  "protocol_hash": "ceb1c83a91dafea8f513fe822b862f1c37c02370abedd95f640ccef6d56a1735",
+  "sample_sha256": "a15d5d960f00e9e9c319c5f9ca12d3e004a076d9b8d6097a3bc7dc79d2f45208",
+  "readers": [
+    "gemini-2.5-flash",
+    "gpt-4o-mini",
+    "qwen3-8b"
+  ],
+  "n_panel_rows": 239,
+  "n_all_capable": 150,
+  "per_reader": {
+    "gemini-2.5-flash": {
+      "capability_ok": 169,
+      "confused": 19,
+      "rate": 0.11242603550295859,
+      "wilson95": [
+        0.07316529791488265,
+        0.16891469322949026
+      ],
+      "confused_on_all_capable_frame": 13
+    },
+    "gpt-4o-mini": {
+      "capability_ok": 186,
+      "confused": 40,
+      "rate": 0.21505376344086022,
+      "wilson95": [
+        0.1620911228288478,
+        0.2795482289835646
+      ],
+      "confused_on_all_capable_frame": 21
+    },
+    "qwen3-8b": {
+      "capability_ok": 209,
+      "confused": 17,
+      "rate": 0.08133971291866028,
+      "wilson95": [
+        0.05140267886416399,
+        0.12638908703692028
+      ],
+      "confused_on_all_capable_frame": 12
+    }
+  },
+  "union_confused_any": 35,
+  "union_share_of_all_capable": 0.23333333333333334,
+  "confused_by_2plus": 10,
+  "confused_by_all3": 1,
+  "content_driven_share_of_union": 0.2857142857142857,
+  "content_driven_share_wilson95": [
+    0.16326536236434688,
+    0.45054934863182616
+  ],
+  "per_count_histogram": {
+    "1": 25,
+    "2": 9,
+    "3": 1
+  },
+  "pairwise_conditional": {
+    "P(gpt-4o-mini confused | gemini-2.5-flash confused)": {
+      "n": 13,
+      "joint": 6,
+      "rate": 0.46153846153846156
+    },
+    "P(qwen3-8b confused | gemini-2.5-flash confused)": {
+      "n": 13,
+      "joint": 1,
+      "rate": 0.07692307692307693
+    },
+    "P(gemini-2.5-flash confused | gpt-4o-mini confused)": {
+      "n": 21,
+      "joint": 6,
+      "rate": 0.2857142857142857
+    },
+    "P(qwen3-8b confused | gpt-4o-mini confused)": {
+      "n": 21,
+      "joint": 5,
+      "rate": 0.23809523809523808
+    },
+    "P(gemini-2.5-flash confused | qwen3-8b confused)": {
+      "n": 12,
+      "joint": 1,
+      "rate": 0.08333333333333333
+    },
+    "P(gpt-4o-mini confused | qwen3-8b confused)": {
+      "n": 12,
+      "joint": 5,
+      "rate": 0.4166666666666667
+    }
+  },
+  "api_key_persisted": false
+}

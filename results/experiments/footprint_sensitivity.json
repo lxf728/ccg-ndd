@@ -1,0 +1,194 @@
+{
+ "protocol": "footprint-sensitivity-v1 (grid over share and reuse; Jeffreys MC on the rate)",
+ "seed": 20260716,
+ "inputs": {
+  "rate_locomo": {
+   "k": 23,
+   "n": 299,
+   "rate": 0.07692307692307693,
+   "wilson95": [
+    0.05180214000610078,
+    0.11277723764841044
+   ]
+  },
+  "content_share_measured": 0.3469387755102041,
+  "reuse_measured": 0.5164835164835165
+ },
+ "grid_locomo_pct": {
+  "panel239 (28.6%) x half measured (25.8%)": {
+   "median_pct": 0.5714688439699992,
+   "ci95_pct": [
+    0.37459734447757664,
+    0.8207675600433654
+   ],
+   "point_pct": 0.5681318681318681
+  },
+  "panel239 (28.6%) x measured benchmark join (51.6%, used)": {
+   "median_pct": 1.1429376879399984,
+   "ci95_pct": [
+    0.7491946889551533,
+    1.6415351200867307
+   ],
+   "point_pct": 1.1362637362637362
+  },
+  "panel239 (28.6%) x 1.5x measured (77.5%)": {
+   "median_pct": 1.7144065319099975,
+   "ci95_pct": [
+    1.1237920334327298,
+    2.4623026801300965
+   ],
+   "point_pct": 1.7043956043956046
+  },
+  "panel239 (28.6%) x worst case (100%)": {
+   "median_pct": 2.2129219064370176,
+   "ci95_pct": [
+    1.4505684403174242,
+    3.1782914027211167
+   ],
+   "point_pct": 2.1999999999999997
+  },
+  "pooled876 LoCoMo-only (27.0%) x half measured (25.8%)": {
+   "median_pct": 0.5400385975902467,
+   "ci95_pct": [
+    0.3539948445261545,
+    0.7756261198671003
+   ],
+   "point_pct": 0.5368851522697677
+  },
+  "pooled876 LoCoMo-only (27.0%) x measured benchmark join (51.6%, used)": {
+   "median_pct": 1.0800771951804935,
+   "ci95_pct": [
+    0.707989689052309,
+    1.5512522397342006
+   ],
+   "point_pct": 1.0737703045395355
+  },
+  "pooled876 LoCoMo-only (27.0%) x 1.5x measured (77.5%)": {
+   "median_pct": 1.6201157927707404,
+   "ci95_pct": [
+    1.0619845335784635,
+    2.326878359601301
+   ],
+   "point_pct": 1.6106554568093032
+  },
+  "pooled876 LoCoMo-only (27.0%) x worst case (100%)": {
+   "median_pct": 2.091213292796275,
+   "ci95_pct": [
+    1.370788546888513,
+    3.003488379059835
+   ],
+   "point_pct": 2.079002079002079
+  },
+  "pooled876 (34.7%, used) x half measured (25.8%)": {
+   "median_pct": 0.69323322017197,
+   "ci95_pct": [
+    0.4544137902182676,
+    0.9956506722375632
+   ],
+   "point_pct": 0.6891852260769059
+  },
+  "pooled876 (34.7%, used) x measured benchmark join (51.6%, used)": {
+   "median_pct": 1.38646644034394,
+   "ci95_pct": [
+    0.9088275804365352,
+    1.9913013444751264
+   ],
+   "point_pct": 1.3783704521538118
+  },
+  "pooled876 (34.7%, used) x 1.5x measured (77.5%)": {
+   "median_pct": 2.0796996605159097,
+   "ci95_pct": [
+    1.3632413706548032,
+    2.9869520167126904
+   ],
+   "point_pct": 2.067555678230718
+  },
+  "pooled876 (34.7%, used) x worst case (100%)": {
+   "median_pct": 2.6844350227935854,
+   "ci95_pct": [
+    1.7596448897813768,
+    3.8554983478135427
+   ],
+   "point_pct": 2.6687598116169546
+  },
+  "pooled876 upper Wilson (48.7%) x half measured (25.8%)": {
+   "median_pct": 0.9728718711574679,
+   "ci95_pct": [
+    0.6377166897162473,
+    1.397279449877862
+   ],
+   "point_pct": 0.9671909841556556
+  },
+  "pooled876 upper Wilson (48.7%) x measured benchmark join (51.6%, used)": {
+   "median_pct": 1.9457437423149357,
+   "ci95_pct": [
+    1.2754333794324946,
+    2.794558899755724
+   ],
+   "point_pct": 1.9343819683113113
+  },
+  "pooled876 upper Wilson (48.7%) x 1.5x measured (77.5%)": {
+   "median_pct": 2.9186156134724035,
+   "ci95_pct": [
+    1.9131500691487417,
+    4.191838349633586
+   ],
+   "point_pct": 2.9015729524669673
+  },
+  "pooled876 upper Wilson (48.7%) x worst case (100%)": {
+   "median_pct": 3.7672910755459386,
+   "ci95_pct": [
+    2.4694561176246173,
+    5.41074169952704
+   ],
+   "point_pct": 3.7452927471559425
+  },
+  "worst case (100%) x half measured (25.8%)": {
+   "median_pct": 1.9981428110839132,
+   "ci95_pct": [
+    1.3097809247467715,
+    2.869816643508271
+   ],
+   "point_pct": 1.9864750633981405
+  },
+  "worst case (100%) x measured benchmark join (51.6%, used)": {
+   "median_pct": 3.9962856221678265,
+   "ci95_pct": [
+    2.619561849493543,
+    5.739633287016542
+   ],
+   "point_pct": 3.972950126796281
+  },
+  "worst case (100%) x 1.5x measured (77.5%)": {
+   "median_pct": 5.99442843325174,
+   "ci95_pct": [
+    3.9293427742403146,
+    8.609449930524812
+   ],
+   "point_pct": 5.959425190194422
+  },
+  "worst case (100%) x worst case (100%)": {
+   "median_pct": 7.7374891833462165,
+   "ci95_pct": [
+    5.071917623487497,
+    11.11290700252139
+   ],
+   "point_pct": 7.6923076923076925
+  }
+ },
+ "structural_ceiling_share1_reuse1": {
+  "median_pct": 7.7374891833462165,
+  "ci95_pct": [
+   5.071917623487497,
+   11.11290700252139
+  ],
+  "point_pct": 7.6923076923076925
+ },
+ "small_footprint_threshold_pct": 5.0,
+ "tipping_point": {
+  "rate_upper95": 0.11112907002521388,
+  "required_share_x_reuse_product": 0.4499272781519326,
+  "measured_product": 0.17918815877999553,
+  "note": "the composite's upper 95% bound reaches 5.0% only if share x reuse >= 0.45; the measured product is 0.18, and even share = reuse = 1 caps the footprint at the stable-confusion rate itself (7.7% [5.1, 11.1])"
+ }
+}

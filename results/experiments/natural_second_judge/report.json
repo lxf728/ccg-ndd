@@ -1,0 +1,38 @@
+{
+ "n_rows": 1742,
+ "agreement": 0.8938,
+ "kappa": 0.7688,
+ "strategy_rates": {
+  "no_edit": {
+   "n": 299,
+   "orig": 0.0769,
+   "judge2": 0.1003
+  },
+  "deletion": {
+   "n": 247,
+   "orig": 0.5223,
+   "judge2": 0.4858
+  },
+  "enrich_indep": {
+   "n": 299,
+   "orig": 0.2274,
+   "judge2": 0.2475
+  },
+  "enrich_evidence_only": {
+   "n": 299,
+   "orig": 0.2542,
+   "judge2": 0.2508
+  },
+  "qas_selector": {
+   "n": 299,
+   "orig": 0.5485,
+   "judge2": 0.4983
+  },
+  "cas": {
+   "n": 299,
+   "orig": 0.5686,
+   "judge2": 0.5585
+  }
+ },
+ "judge2": "claude-haiku-4-5-20251001"
+}

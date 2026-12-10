@@ -1,0 +1,174 @@
+{
+  "protocol_version": "open-ktrend-v1",
+  "protocol_hash": "91d73f07c583bd12a9187bf2b29bc0bebdd2f2beb54e19eee981526a2035ea5f",
+  "contexts_sha256": "68105a38c05cd2a5f5c31f7dae7dc51f9a7e91403e3a106b003970ff91373db1",
+  "models": {
+    "reader": "mistralai/Ministral-8B-Instruct-2410",
+    "judge": "Qwen/Qwen3-8B"
+  },
+  "k_values": [
+    5,
+    50
+  ],
+  "n_rows": 876,
+  "n_complete": 876,
+  "per_dataset": {
+    "locomo": {
+      "cells": {
+        "5": {
+          "rows": 501,
+          "retrieval_failure": 200,
+          "capability_failure": 61,
+          "other_failure": 0,
+          "capability_ok": 240,
+          "confused": 5,
+          "rate": 0.020833333333333332,
+          "wilson95": [
+            0.008930796114630168,
+            0.04783337716269703
+          ]
+        },
+        "50": {
+          "rows": 501,
+          "retrieval_failure": 74,
+          "capability_failure": 86,
+          "other_failure": 0,
+          "capability_ok": 341,
+          "confused": 20,
+          "rate": 0.05865102639296188,
+          "wilson95": [
+            0.03828492081147354,
+            0.08885019504908835
+          ]
+        }
+      },
+      "paired_K5_vs_K50": {
+        "n_pairs": 236,
+        "n10": 6,
+        "n01": 1,
+        "p_exact": 0.125
+      }
+    },
+    "longmemeval": {
+      "cells": {
+        "5": {
+          "rows": 187,
+          "retrieval_failure": 160,
+          "capability_failure": 3,
+          "other_failure": 0,
+          "capability_ok": 24,
+          "confused": 0,
+          "rate": 0.0,
+          "wilson95": [
+            1.3877787807814457e-17,
+            0.13797620467498017
+          ]
+        },
+        "50": {
+          "rows": 187,
+          "retrieval_failure": 102,
+          "capability_failure": 24,
+          "other_failure": 0,
+          "capability_ok": 61,
+          "confused": 5,
+          "rate": 0.08196721311475409,
+          "wilson95": [
+            0.03551956660687358,
+            0.17794661802925352
+          ]
+        }
+      },
+      "paired_K5_vs_K50": {
+        "n_pairs": 24,
+        "n10": 1,
+        "n01": 0,
+        "p_exact": 1.0
+      }
+    },
+    "longmemeval_m": {
+      "cells": {
+        "5": {
+          "rows": 188,
+          "retrieval_failure": 162,
+          "capability_failure": 5,
+          "other_failure": 0,
+          "capability_ok": 21,
+          "confused": 0,
+          "rate": 0.0,
+          "wilson95": [
+            -1.3877787807814457e-17,
+            0.154639018924847
+          ]
+        },
+        "50": {
+          "rows": 188,
+          "retrieval_failure": 136,
+          "capability_failure": 12,
+          "other_failure": 0,
+          "capability_ok": 40,
+          "confused": 3,
+          "rate": 0.075,
+          "wilson95": [
+            0.025836025774588198,
+            0.19864233524310543
+          ]
+        }
+      },
+      "paired_K5_vs_K50": {
+        "n_pairs": 20,
+        "n10": 0,
+        "n01": 0,
+        "p_exact": 1.0
+      }
+    },
+    "all": {
+      "cells": {
+        "5": {
+          "rows": 876,
+          "retrieval_failure": 522,
+          "capability_failure": 69,
+          "other_failure": 0,
+          "capability_ok": 285,
+          "confused": 5,
+          "rate": 0.017543859649122806,
+          "wilson95": [
+            0.007516381252446271,
+            0.04040422847306606
+          ]
+        },
+        "50": {
+          "rows": 876,
+          "retrieval_failure": 312,
+          "capability_failure": 122,
+          "other_failure": 0,
+          "capability_ok": 442,
+          "confused": 28,
+          "rate": 0.06334841628959276,
+          "wilson95": [
+            0.04418908110064762,
+            0.09003230553078453
+          ]
+        }
+      },
+      "paired_K5_vs_K50": {
+        "n_pairs": 280,
+        "n10": 7,
+        "n01": 1,
+        "p_exact": 0.0703125
+      }
+    }
+  },
+  "gee_pooled": {
+    "formula": "confused ~ logk + C(dataset), logk scaled so OR compares highest vs lowest K",
+    "n_observations": 727,
+    "n_queries": 447,
+    "or_highK_vs_lowK": 2.720447221937136,
+    "or_ci": [
+      1.541772367147104,
+      4.800211266621663
+    ],
+    "p": 0.0005518915787070064
+  },
+  "api_key_persisted": false,
+  "too_long_cells": 0
+}

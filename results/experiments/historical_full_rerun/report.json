@@ -1,0 +1,212 @@
+{
+  "protocol_version": "historical-full-rerun-v1",
+  "protocol_hash": "6eeb05449bcacb175844a09a4a29206e868b052d0f630a943fc6bd471a04230d",
+  "models": {
+    "reader": "gemini-2.5-flash-lite",
+    "judge": "gpt-5-nano",
+    "selector": "gpt-4.1-mini"
+  },
+  "n_rows": 299,
+  "n_complete": 299,
+  "subtypes": {
+    "single_source": 247,
+    "multi_source": 52
+  },
+  "arms": {
+    "no_edit": {
+      "n": 299,
+      "correct": 25,
+      "rate": 0.08361204013377926
+    },
+    "selection": {
+      "n": 299,
+      "correct": 158,
+      "rate": 0.5284280936454849
+    },
+    "enrich": {
+      "n": 299,
+      "correct": 79,
+      "rate": 0.26421404682274247
+    },
+    "cas": {
+      "n": 299,
+      "correct": 162,
+      "rate": 0.5418060200668896
+    },
+    "delete_1": {
+      "n": 247,
+      "correct": 154,
+      "rate": 0.6234817813765182
+    },
+    "delete_2": {
+      "n": 83,
+      "correct": 38,
+      "rate": 0.4578313253012048
+    }
+  },
+  "transitions": {
+    "selection": {
+      "n": 299,
+      "matrix_before_rows_after_columns": [
+        [
+          133,
+          141
+        ],
+        [
+          8,
+          17
+        ]
+      ]
+    },
+    "enrich": {
+      "n": 299,
+      "matrix_before_rows_after_columns": [
+        [
+          206,
+          68
+        ],
+        [
+          14,
+          11
+        ]
+      ]
+    },
+    "cas": {
+      "n": 299,
+      "matrix_before_rows_after_columns": [
+        [
+          127,
+          147
+        ],
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    "delete_1": {
+      "n": 247,
+      "matrix_before_rows_after_columns": [
+        [
+          87,
+          135
+        ],
+        [
+          6,
+          19
+        ]
+      ]
+    }
+  },
+  "paired": [
+    {
+      "left": "selection",
+      "right": "no_edit",
+      "n": 299,
+      "n10": 141,
+      "n01": 8,
+      "p_exact": 1.4773970092413483e-32
+    },
+    {
+      "left": "enrich",
+      "right": "no_edit",
+      "n": 299,
+      "n10": 68,
+      "n01": 14,
+      "p_exact": 1.1349339471612943e-09
+    },
+    {
+      "left": "cas",
+      "right": "no_edit",
+      "n": 299,
+      "n10": 147,
+      "n01": 10,
+      "p_exact": 2.1959905866327546e-32
+    },
+    {
+      "left": "cas",
+      "right": "selection",
+      "n": 299,
+      "n10": 38,
+      "n01": 34,
+      "p_exact": 0.723948145746914
+    },
+    {
+      "left": "cas",
+      "right": "enrich",
+      "n": 299,
+      "n10": 109,
+      "n01": 26,
+      "p_exact": 2.766311459016305e-13
+    }
+  ],
+  "per_dataset": {
+    "locomo": {
+      "no_edit": {
+        "n": 118,
+        "correct": 9,
+        "rate": 0.07627118644067797
+      },
+      "selection": {
+        "n": 118,
+        "correct": 56,
+        "rate": 0.4745762711864407
+      },
+      "enrich": {
+        "n": 118,
+        "correct": 30,
+        "rate": 0.2542372881355932
+      },
+      "cas": {
+        "n": 118,
+        "correct": 55,
+        "rate": 0.4661016949152542
+      }
+    },
+    "longmemeval": {
+      "no_edit": {
+        "n": 104,
+        "correct": 10,
+        "rate": 0.09615384615384616
+      },
+      "selection": {
+        "n": 104,
+        "correct": 61,
+        "rate": 0.5865384615384616
+      },
+      "enrich": {
+        "n": 104,
+        "correct": 21,
+        "rate": 0.20192307692307693
+      },
+      "cas": {
+        "n": 104,
+        "correct": 68,
+        "rate": 0.6538461538461539
+      }
+    },
+    "longmemeval_m": {
+      "no_edit": {
+        "n": 77,
+        "correct": 6,
+        "rate": 0.07792207792207792
+      },
+      "selection": {
+        "n": 77,
+        "correct": 41,
+        "rate": 0.5324675324675324
+      },
+      "enrich": {
+        "n": 77,
+        "correct": 28,
+        "rate": 0.36363636363636365
+      },
+      "cas": {
+        "n": 77,
+        "correct": 39,
+        "rate": 0.5064935064935064
+      }
+    }
+  },
+  "api_key_persisted": false
+}

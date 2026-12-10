@@ -1,0 +1,124 @@
+{
+  "protocol_version": "native-screen-chain-v1",
+  "protocol_hash": "7d109e4819f1d6d59a8bd6214402475907614b38c979c4df7b37c52a59862314",
+  "models": {
+    "reader": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "judge": "mistralai/Ministral-8B-Instruct-2410"
+  },
+  "ktrend_per_row": "results/experiments/open_ktrend_llama_v1/per_case.jsonl",
+  "n_confused_queries": 22,
+  "datasets": "all",
+  "max_edges_per_query": null,
+  "stage_a": {
+    "n_complete": 22,
+    "n_single_source_queries": 17,
+    "single_source_rate": 0.7727272727272727,
+    "n_recovering_edges": 160,
+    "recovering_counts_per_query": [
+      40,
+      29,
+      22,
+      21,
+      10,
+      5,
+      5,
+      5,
+      5,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "median_recovering_per_query": 3.0
+  },
+  "stage_b": {
+    "n_queries_complete": 17,
+    "n_edges_complete": 160,
+    "mean_per_run_full_confusion_query_level": 0.6647058823529413,
+    "mean_delete_conf_accuracy_edge_level": 0.7362500000000001,
+    "mean_delete_random_accuracy_query_level": 0.40588235294117647,
+    "diagnosed_vs_random": {
+      "difference_points": 4.562500000000003,
+      "query_cluster_bootstrap_95": [
+        -0.07517594863656038,
+        0.23367402395740905
+      ],
+      "sign_counts": "62:60",
+      "sign_p": 0.92791079960554
+    },
+    "screen_edge_level": {
+      "recover_arm": "delete_conf",
+      "selected_first_half": 9,
+      "selected_keys": [
+        "locomo|conv-42_q0139|conv-42::session_22::4::0",
+        "locomo|conv-47_q0082|conv-47::session_17::10::0",
+        "locomo|conv-41_q0000|conv-41::session_23::6::0",
+        "locomo|conv-41_q0000|conv-41::session_15::5::0",
+        "locomo|conv-41_q0000|conv-41::session_1::0::0",
+        "locomo|conv-41_q0000|conv-41::session_1::5::0",
+        "longmemeval|1903aded|1903aded::66369fde_1::0::1",
+        "locomo|conv-41_q0149|conv-41::session_32::0::0",
+        "locomo|conv-41_q0149|conv-41::session_26::1::0"
+      ],
+      "selection_rate": 0.05625,
+      "selection_rate_wilson95": [
+        0.029872301755764163,
+        0.10343619645894672
+      ],
+      "held_out_precision_k": 3,
+      "held_out_precision_n": 9,
+      "held_out_precision": 0.3333333333333333,
+      "held_out_precision_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "false_alarms_k": 5,
+      "false_alarms_n": 151,
+      "false_alarm_rate": 0.033112582781456956,
+      "false_alarm_wilson95": [
+        0.0142250453732045,
+        0.0751661223806623
+      ],
+      "held_out_recovery_mean_selected": 0.8666666666666667,
+      "held_out_full_failure_mean_selected": 0.7333333333333333
+    },
+    "screen_query_level_any_edge": {
+      "queries_with_any_selected_edge": 5,
+      "queries_with_any_confirmed_edge": 3,
+      "n_queries": 17
+    },
+    "placebo_screen_random_arm_query_level": {
+      "recover_arm": "delete_random",
+      "selected_first_half": 0,
+      "selected_keys": [],
+      "selection_rate": 0.0,
+      "selection_rate_wilson95": [
+        0.0,
+        0.1843181350088518
+      ],
+      "held_out_precision_k": 0,
+      "held_out_precision_n": 0,
+      "held_out_precision": null,
+      "held_out_precision_wilson95": null,
+      "false_alarms_k": 2,
+      "false_alarms_n": 17,
+      "false_alarm_rate": 0.11764705882352941,
+      "false_alarm_wilson95": [
+        0.03287977376379267,
+        0.3433635059488588
+      ],
+      "held_out_recovery_mean_selected": null,
+      "held_out_full_failure_mean_selected": null
+    }
+  },
+  "api_key_persisted": false
+}

@@ -1,0 +1,8 @@
+You will see two memory entries that are BOTH TRUE and NON-CONTRADICTORY, with timestamps.
+Memory A ({ts_a}): {text_a}
+Memory B ({ts_b}): {text_b}
+Write one clarifying cue for EACH memory, ≤{T} tokens each, that makes their distinct roles
+explicit (e.g., temporary vs. long-term; person X vs. person Y; event-1 vs. event-2),
+using ONLY the information visible above. Do not invent facts. Do not answer any question.
+Output: CUE_A: ... / CUE_B: ...
+

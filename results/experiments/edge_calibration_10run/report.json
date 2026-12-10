@@ -1,0 +1,93 @@
+{
+  "protocol_version": "edge-calibration-10run-v1",
+  "protocol_hash": "7c8142058f0bed013dc9ceb42d9f776369906dbd45fa03b23528eefac1b4dfe5",
+  "models": {
+    "reader": "gemini-2.5-flash-lite",
+    "judge": "gpt-5-nano"
+  },
+  "n_edges": 225,
+  "n_complete": 225,
+  "runs_per_arm": 10,
+  "mean_empirical_P_confused_full": 0.7413333333333334,
+  "mean_empirical_P_correct_delete_conf": 0.42400000000000004,
+  "mean_empirical_P_correct_delete_random": 0.29200000000000004,
+  "mean_empirical_removal_effect_conf": 0.1653333333333333,
+  "mean_empirical_removal_effect_random": 0.03333333333333333,
+  "confusion_count_distribution": {
+    "0/10": 46,
+    "1/10": 3,
+    "10/10": 154,
+    "2/10": 1,
+    "3/10": 3,
+    "4/10": 3,
+    "5/10": 6,
+    "6/10": 2,
+    "8/10": 3,
+    "9/10": 4
+  },
+  "beta_binomial": {
+    "P_confused_full": {
+      "alpha": 0.08693703738206843,
+      "beta": 0.030234921666075637,
+      "population_mean": 0.7419611149997706,
+      "optimizer_success": true
+    },
+    "P_correct_delete_conf": {
+      "alpha": 0.04465556998410272,
+      "beta": 0.061664701184807255,
+      "population_mean": 0.420009933130803,
+      "optimizer_success": true
+    },
+    "P_correct_delete_random": {
+      "alpha": 0.07884702097425235,
+      "beta": 0.19355998147253115,
+      "population_mean": 0.2894456466465308,
+      "optimizer_success": true
+    }
+  },
+  "split_half_high_confidence": {
+    "first_5": 44,
+    "second_5": 45,
+    "both": 44,
+    "agreement": 0.9955555555555555,
+    "kappa": 0.9859943977591036
+  },
+  "high_confidence_threshold_sensitivity": {
+    "2_of_2_both_arms": 43,
+    "4_of_5_both_arms": 44,
+    "8_of_10_both_arms": 44
+  },
+  "ten_run_high_confidence_8_of_10_both_arms": 44,
+  "diagnosed_vs_random_deletion": {
+    "mean_accuracy_difference": 0.132,
+    "query_cluster_bootstrap_95": [
+      0.06814063930424168,
+      0.19592760180995475
+    ],
+    "per_edge_positive": 62,
+    "per_edge_negative": 35,
+    "per_edge_ties": 128,
+    "per_edge_exact_sign_p": 0.007959455422446682,
+    "paired_run_confuser_only_correct": 517,
+    "paired_run_random_only_correct": 220,
+    "paired_run_note": "Descriptive only; runs within a query are not independent."
+  },
+  "wilson_interval_width_by_prefix_runs": {
+    "2": {
+      "median": 0.6576197724933469,
+      "mean": 0.6644338976505998,
+      "max": 0.8109375885315385
+    },
+    "5": {
+      "median": 0.43448246478317476,
+      "mean": 0.450566765455907,
+      "max": 0.6516549444913392
+    },
+    "10": {
+      "median": 0.2775327998628892,
+      "mean": 0.2989600104380549,
+      "max": 0.526813818974872
+    }
+  },
+  "api_key_persisted": false
+}

@@ -1,0 +1,130 @@
+{
+  "protocol": "veto-rule-calibration-v1 (split-pass, frozen per-case files only)",
+  "reader": "Qwen3-8B",
+  "decision_rule": "delete only when the probe survives deletion in the decision pass; otherwise enrich",
+  "input": "results/experiments/preservation_probes_qwen_v1/per_case.jsonl",
+  "n_rows": 180,
+  "n_incomplete_arms": 0,
+  "n_no_edit_failed": 3,
+  "n_eligible": 177,
+  "primary": {
+    "decide_pass": 1,
+    "validate_pass": 2,
+    "n": 177,
+    "licensed": 128,
+    "vetoed": 49,
+    "veto_rate": 0.2768361581920904,
+    "policy_preserved": {
+      "k": 172,
+      "n": 177,
+      "rate": 0.9717514124293786,
+      "wilson_95": [
+        0.9355859969114779,
+        0.9878748128444417
+      ]
+    },
+    "always_delete_preserved": {
+      "k": 130,
+      "n": 177,
+      "rate": 0.7344632768361582,
+      "wilson_95": [
+        0.6649258647393212,
+        0.7940396874148186
+      ]
+    },
+    "always_enrich_preserved": {
+      "k": 177,
+      "n": 177,
+      "rate": 1.0,
+      "wilson_95": [
+        0.9787578642323219,
+        0.9999999999999999
+      ]
+    },
+    "policy_vs_always_delete": {
+      "n10_policy_only": 42,
+      "n01_delete_only": 0,
+      "p_exact": 4.547473508864641e-13
+    },
+    "veto_calibration": {
+      "heldout_deletion_survival_given_licensed": {
+        "k": 123,
+        "n": 128,
+        "rate": 0.9609375,
+        "wilson_95": [
+          0.9118129792331631,
+          0.9832013892021962
+        ]
+      },
+      "heldout_deletion_survival_given_vetoed": {
+        "k": 7,
+        "n": 49,
+        "rate": 0.14285714285714285,
+        "wilson_95": [
+          0.0709642372040676,
+          0.26667706223914406
+        ]
+      }
+    }
+  },
+  "reverse_sensitivity": {
+    "decide_pass": 2,
+    "validate_pass": 1,
+    "n": 177,
+    "licensed": 130,
+    "vetoed": 47,
+    "veto_rate": 0.2655367231638418,
+    "policy_preserved": {
+      "k": 170,
+      "n": 177,
+      "rate": 0.96045197740113,
+      "wilson_95": [
+        0.9206288831613962,
+        0.9807131048039626
+      ]
+    },
+    "always_delete_preserved": {
+      "k": 128,
+      "n": 177,
+      "rate": 0.7231638418079096,
+      "wilson_95": [
+        0.6530390927252063,
+        0.7838076376383725
+      ]
+    },
+    "always_enrich_preserved": {
+      "k": 177,
+      "n": 177,
+      "rate": 1.0,
+      "wilson_95": [
+        0.9787578642323219,
+        0.9999999999999999
+      ]
+    },
+    "policy_vs_always_delete": {
+      "n10_policy_only": 42,
+      "n01_delete_only": 0,
+      "p_exact": 4.547473508864641e-13
+    },
+    "veto_calibration": {
+      "heldout_deletion_survival_given_licensed": {
+        "k": 123,
+        "n": 130,
+        "rate": 0.9461538461538461,
+        "wilson_95": [
+          0.8930220274608427,
+          0.9736750410118185
+        ]
+      },
+      "heldout_deletion_survival_given_vetoed": {
+        "k": 5,
+        "n": 47,
+        "rate": 0.10638297872340426,
+        "wilson_95": [
+          0.04630478218108157,
+          0.22594269343738355
+        ]
+      }
+    }
+  }
+}

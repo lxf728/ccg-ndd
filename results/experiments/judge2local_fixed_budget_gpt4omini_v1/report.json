@@ -1,0 +1,58 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "fixed_budget",
+  "source_dir": "results/experiments/fixed_budget_gpt4omini_v1",
+  "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+  "n_items": 4608,
+  "n_judged": 4608,
+  "n_missing": 0,
+  "pass_level_agreement": {
+    "n": 4608,
+    "agreement": 0.9255642361111112,
+    "kappa": 0.39908570802879734
+  },
+  "judge2_summary": {
+    "stable_rates_pct": {
+      "0": {
+        "n": 384,
+        "rate": 97.65625
+      },
+      "1": {
+        "n": 384,
+        "rate": 96.875
+      },
+      "2": {
+        "n": 384,
+        "rate": 97.13541666666667
+      },
+      "4": {
+        "n": 384,
+        "rate": 96.35416666666667
+      },
+      "8": {
+        "n": 384,
+        "rate": 95.05208333333333
+      },
+      "noncompeting_8": {
+        "n": 384,
+        "rate": 99.21875
+      }
+    },
+    "paired_tests": {
+      "competing8_vs_noncompeting8": {
+        "counts": "16:0",
+        "p_exact": 3.0517578125e-05
+      },
+      "zero_vs_competing8": {
+        "counts": "12:2",
+        "p_exact": 0.012939453125
+      },
+      "zero_vs_noncompeting8": {
+        "counts": "0:6",
+        "p_exact": 0.03125
+      }
+    },
+    "competition_specific_increment_points": 4.166666666666671
+  },
+  "api_key_persisted": false
+}

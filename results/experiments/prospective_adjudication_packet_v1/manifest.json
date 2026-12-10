@@ -1,0 +1,18 @@
+{
+  "protocol": "prospective-adjudication-packet-v1",
+  "seed": 20260716,
+  "n_items": 160,
+  "per_stratum_target": 20,
+  "strata_population_sizes": {
+    "no_edit|correct": 536,
+    "no_edit|incorrect": 444,
+    "selection|correct": 498,
+    "selection|incorrect": 482,
+    "enrich|correct": 634,
+    "enrich|incorrect": 346,
+    "cas|correct": 610,
+    "cas|incorrect": 370
+  },
+  "source_state": "results/experiments/prospective_evaluation_gemini25flash_v1/per_case.jsonl",
+  "analysis_script": "human_validation/compute_prospective_adjudication.py"
+}

@@ -1,0 +1,25 @@
+{
+ "protocol": "judge2local-e2e-deletion-loss-v1",
+ "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+ "n_passes_rescored": 598,
+ "pass_agreement_pct": 59.364548494983275,
+ "n_headline_pairs": 81,
+ "headline_judge2": {
+  "acc_intact_pct": 91.35802469135803,
+  "acc_delete_diag_pct": 76.54320987654322,
+  "acc_delete_random_pct": 88.88888888888889,
+  "delete_diag_vs_intact": {
+   "lost_b": 14,
+   "gained_c": 2,
+   "p_exact": 0.004180908203125,
+   "diff_pts": -14.81481481481481
+  },
+  "delete_random_vs_intact": {
+   "lost_b": 3,
+   "gained_c": 1,
+   "p_exact": 0.625,
+   "diff_pts": -2.4691358024691397
+  }
+ },
+ "api_key_persisted": false
+}

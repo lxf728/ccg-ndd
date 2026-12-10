@@ -1,0 +1,12 @@
+# Frozen non-thinking Qwen judge manifest for the Ministral-reader chain.
+role: judge_qwen
+model_id: Qwen/Qwen3-8B
+revision: b968826d9c46dd6066d109eabc6255188de91218
+local_path: models/hub/Qwen--Qwen3-8B
+endpoint: http://127.0.0.1:8001/v1
+served_model_name: Qwen/Qwen3-8B
+temperature: 0
+top_p: 1
+seed: 13
+max_num_seqs: 64
+enable_thinking: false

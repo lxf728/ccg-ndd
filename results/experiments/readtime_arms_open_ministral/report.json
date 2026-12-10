@@ -1,0 +1,163 @@
+{
+  "protocol_version": "readtime-arms-open-v1",
+  "protocol_hash": "71dfd3fefea0f715fe5bfe87d26c98ddaa497ff8afc2de0bb7144dd167dc6822",
+  "unified_manifest_sha256": "5f8ae31f7999a2d100ee61effaa03926bb97918c4041e1e7fdb17a6c8cecf8a5",
+  "readtime_orders_sha256": "5c44bf3d3b99aa0408278b6d3d8bfad6b24824e8e47af1a98bf7325406e29e21",
+  "models": {
+    "reader": "Qwen/Qwen3-8B",
+    "judge": "mistralai/Ministral-8B-Instruct-2410"
+  },
+  "decoding": "greedy single-pass, seeded vLLM servers (seed 13), thinking disabled",
+  "post_hoc_extension": "post hoc relative to the pre-registered store-edit protocol; contrasts declared in run_readtime_arms_unified.DECLARED_CONTRASTS before any call of either chain",
+  "companion_chain": "Qwen3-8B results use the same frozen protocol and are reported separately.",
+  "mmr_lambda": 0.5,
+  "rerank_topk": 4,
+  "n": 300,
+  "n_complete": 300,
+  "arms": {
+    "no_edit_rt": {
+      "n": 300,
+      "target_correct": 18,
+      "target_accuracy": 0.06,
+      "probe_correct": 300,
+      "probe_accuracy": 1.0,
+      "baseline_wrong_to_correct": 0,
+      "baseline_correct_to_wrong": 0
+    },
+    "enrich_rt": {
+      "n": 300,
+      "target_correct": 236,
+      "target_accuracy": 0.7866666666666666,
+      "probe_correct": 300,
+      "probe_accuracy": 1.0,
+      "baseline_wrong_to_correct": 218,
+      "baseline_correct_to_wrong": 0
+    },
+    "mmr": {
+      "n": 300,
+      "target_correct": 23,
+      "target_accuracy": 0.07666666666666666,
+      "probe_correct": 300,
+      "probe_accuracy": 1.0,
+      "baseline_wrong_to_correct": 16,
+      "baseline_correct_to_wrong": 11
+    },
+    "rerank_top4": {
+      "n": 300,
+      "target_correct": 35,
+      "target_accuracy": 0.11666666666666667,
+      "probe_correct": 298,
+      "probe_accuracy": 0.9933333333333333,
+      "baseline_wrong_to_correct": 27,
+      "baseline_correct_to_wrong": 10
+    },
+    "con": {
+      "n": 300,
+      "target_correct": 56,
+      "target_accuracy": 0.18666666666666668,
+      "probe_correct": 298,
+      "probe_accuracy": 0.9933333333333333,
+      "baseline_wrong_to_correct": 41,
+      "baseline_correct_to_wrong": 3
+    }
+  },
+  "paired_target_comparisons": [
+    {
+      "left": "mmr",
+      "right": "no_edit_rt",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 16,
+      "n01": 11,
+      "p_exact": 0.44206833839416504,
+      "p_holm": 0.44206833839416504,
+      "holm_family_size": 6
+    },
+    {
+      "left": "rerank_top4",
+      "right": "no_edit_rt",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 27,
+      "n01": 10,
+      "p_exact": 0.007632078602910042,
+      "p_holm": 0.015264157205820084,
+      "holm_family_size": 6
+    },
+    {
+      "left": "con",
+      "right": "no_edit_rt",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 41,
+      "n01": 3,
+      "p_exact": 1.6183321349672042e-09,
+      "p_holm": 4.8549964049016126e-09,
+      "holm_family_size": 6
+    },
+    {
+      "left": "mmr",
+      "right": "enrich_rt",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 2,
+      "n01": 215,
+      "p_exact": 2.2460815945820228e-61,
+      "p_holm": 1.3476489567492137e-60,
+      "holm_family_size": 6
+    },
+    {
+      "left": "rerank_top4",
+      "right": "enrich_rt",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 4,
+      "n01": 205,
+      "p_exact": 1.914564275123445e-55,
+      "p_holm": 9.572821375617225e-55,
+      "holm_family_size": 6
+    },
+    {
+      "left": "con",
+      "right": "enrich_rt",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 3,
+      "n01": 183,
+      "p_exact": 2.1872657444119354e-50,
+      "p_holm": 8.749062977647742e-50,
+      "holm_family_size": 6
+    }
+  ],
+  "probe_vs_no_edit_rt": [
+    {
+      "left": "mmr",
+      "right": "no_edit_rt",
+      "kind": "q_C",
+      "n": 300,
+      "n10": 0,
+      "n01": 0,
+      "p_exact": 1.0
+    },
+    {
+      "left": "rerank_top4",
+      "right": "no_edit_rt",
+      "kind": "q_C",
+      "n": 300,
+      "n10": 0,
+      "n01": 2,
+      "p_exact": 0.5
+    },
+    {
+      "left": "con",
+      "right": "no_edit_rt",
+      "kind": "q_C",
+      "n": 300,
+      "n10": 0,
+      "n01": 2,
+      "p_exact": 0.5
+    }
+  ],
+  "con_extract_fallback_cells": 30,
+  "api_key_persisted": false
+}

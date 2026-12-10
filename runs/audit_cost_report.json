@@ -1,0 +1,26 @@
+{
+  "prices_usd_per_mtok_2026_07": {
+    "gemini-2.5-flash": {
+      "in": 0.3,
+      "out": 2.5
+    },
+    "gpt-5-nano": {
+      "in": 0.05,
+      "out": 0.4
+    },
+    "gpt-4o-mini": {
+      "in": 0.15,
+      "out": 0.6
+    },
+    "gpt-4.1-mini": {
+      "in": 0.4,
+      "out": 1.6
+    }
+  },
+  "veto_per_record": {
+    "n_records": 180,
+    "mean_tokens": 18911.76111111111,
+    "mean_usd": 0.005783805277777779,
+    "note": "probe generation adds one short generator call per record when no probe exists"
+  }
+}

@@ -1,0 +1,267 @@
+{
+ "protocol_version": "e2e-probe-deletion-v1",
+ "backend": "hosted",
+ "reader_model": "gemini-2.5-flash",
+ "judge_model": "gpt-5-nano",
+ "materialize_manifest": {
+  "protocol_version": "e2e-probe-deletion-v1",
+  "cohort": {
+   "n_probes": 216,
+   "n_historical_pairs": 204,
+   "n_frozen": 180,
+   "cohort_id_sha256": "2daaca964c6702d6202aa8c71fe55519247e757c161fd92e452cad421129e4d9",
+   "source_manifest_sha256": "8eeed75eb1122e29560c162e832b2a43d8182d2a622667ed8175b2512e76682b",
+   "by_dataset": {
+    "locomo": 69,
+    "longmemeval": 64,
+    "longmemeval_m": 47
+   },
+   "by_diagnosis_K": {
+    "5": 26,
+    "10": 39,
+    "20": 59,
+    "50": 56
+   },
+   "context_size_min": 10,
+   "context_size_max": 50,
+   "context_entry_slots": 4630
+  },
+  "store_sha256": {
+   "locomo": "806c63b1baf39a8acba8c51636838d78480ec48ebcfefc35259c704cc4994b86",
+   "longmemeval": "6a6b07f794fa35004d2e5825f6e42c7babac7d64a49f80d52588e7627a70fe0c",
+   "longmemeval_m": "03748e75e9e376210d0377a9096a5c93c5771699a6756268f95fc8b164b3e903"
+  },
+  "contexts_sha256": "45b608aa5eaad70688f5b54263ee4094f7b5231b84a4cf979a5364b1de14d8c5",
+  "top_k": 50,
+  "n_cases": 180,
+  "per_dataset": {
+   "locomo": 69,
+   "longmemeval": 64,
+   "longmemeval_m": 47
+  },
+  "retrieval": "HybridRetriever (BM25 top-50 + BGE-M3 top-50, RRF k=60); edited-store conditions apply an exact single-record deletion delta (BM25 n_docs, per-term document frequencies, avgdl, candidate sets, and the dense mask all recomputed for the edited store), verified against literal index rebuilds",
+  "random_rule": "seeded rng over intact-context entry ids excluding the diagnosed record (the probe's sole mapped evidence by construction)"
+ },
+ "n_cases_total": 180,
+ "n_cases_complete": 180,
+ "pooled": {
+  "label": "all three corpora, frozen probe cohort",
+  "n_cases": 180,
+  "n_records": 180,
+  "n_clusters": 146,
+  "acc_intact": {
+   "k": 165,
+   "n": 180,
+   "pct": 91.66666666666667,
+   "wilson95_pct": [
+    86.70702804803548,
+    94.88501379183008
+   ]
+  },
+  "acc_delete_diag": {
+   "k": 59,
+   "n": 180,
+   "pct": 32.77777777777778,
+   "wilson95_pct": [
+    26.342753876063018,
+    39.93253549679254
+   ]
+  },
+  "acc_delete_random": {
+   "k": 163,
+   "n": 180,
+   "pct": 90.55555555555556,
+   "wilson95_pct": [
+    85.39663712230409,
+    94.01961693516506
+   ]
+  },
+  "delete_diag_vs_intact": {
+   "lost_b": 107,
+   "gained_c": 1,
+   "mcnemar_exact_p": 6.717643646022679e-31,
+   "diff_pts": -58.88888888888889,
+   "diff_ci95_pts_cluster_bootstrap": [
+    -66.10169491525424,
+    -51.42857142857142
+   ]
+  },
+  "delete_random_vs_intact": {
+   "lost_b": 6,
+   "gained_c": 4,
+   "mcnemar_exact_p": 0.75390625,
+   "diff_pts": -1.1111111111111143,
+   "diff_ci95_pts_cluster_bootstrap": [
+    -4.545454545454546,
+    2.2346368715083798
+   ]
+  }
+ },
+ "per_dataset": {
+  "LoCoMo": {
+   "label": "LoCoMo",
+   "n_cases": 69,
+   "n_records": 69,
+   "n_clusters": 54,
+   "acc_intact": {
+    "k": 62,
+    "n": 69,
+    "pct": 89.85507246376811,
+    "wilson95_pct": [
+     80.50811424505201,
+     94.998336189154
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 15,
+    "n": 69,
+    "pct": 21.73913043478261,
+    "wilson95_pct": [
+     13.640766010620265,
+     32.818296408760915
+    ]
+   },
+   "acc_delete_random": {
+    "k": 57,
+    "n": 69,
+    "pct": 82.6086956521739,
+    "wilson95_pct": [
+     72.01637386871084,
+     89.76163103200318
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 47,
+    "gained_c": 0,
+    "mcnemar_exact_p": 1.4210854715202004e-14,
+    "diff_pts": -68.1159420289855,
+    "diff_ci95_pts_cluster_bootstrap": [
+     -78.78787878787878,
+     -57.49999999999999
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 5,
+    "gained_c": 0,
+    "mcnemar_exact_p": 0.0625,
+    "diff_pts": -7.246376811594203,
+    "diff_ci95_pts_cluster_bootstrap": [
+     -13.333333333333334,
+     -1.5625
+    ]
+   }
+  },
+  "LongMemEval-S": {
+   "label": "LongMemEval-S",
+   "n_cases": 64,
+   "n_records": 64,
+   "n_clusters": 53,
+   "acc_intact": {
+    "k": 60,
+    "n": 64,
+    "pct": 93.75,
+    "wilson95_pct": [
+     85.00251490779132,
+     97.54287986033819
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 25,
+    "n": 64,
+    "pct": 39.0625,
+    "wilson95_pct": [
+     28.055569188240074,
+     51.30808211972754
+    ]
+   },
+   "acc_delete_random": {
+    "k": 62,
+    "n": 64,
+    "pct": 96.875,
+    "wilson95_pct": [
+     89.30270822904168,
+     99.13878616538283
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 36,
+    "gained_c": 1,
+    "mcnemar_exact_p": 5.529727786779404e-10,
+    "diff_pts": -54.6875,
+    "diff_ci95_pts_cluster_bootstrap": [
+     -67.74193548387096,
+     -40.845070422535215
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 0,
+    "gained_c": 2,
+    "mcnemar_exact_p": 0.5,
+    "diff_pts": 3.125,
+    "diff_ci95_pts_cluster_bootstrap": [
+     0.0,
+     7.575757575757576
+    ]
+   }
+  },
+  "LongMemEval-M": {
+   "label": "LongMemEval-M",
+   "n_cases": 47,
+   "n_records": 47,
+   "n_clusters": 39,
+   "acc_intact": {
+    "k": 43,
+    "n": 47,
+    "pct": 91.48936170212765,
+    "wilson95_pct": [
+     80.0684622130354,
+     96.64058765420745
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 19,
+    "n": 47,
+    "pct": 40.42553191489362,
+    "wilson95_pct": [
+     27.640034519208754,
+     54.65787704988904
+    ]
+   },
+   "acc_delete_random": {
+    "k": 44,
+    "n": 47,
+    "pct": 93.61702127659575,
+    "wilson95_pct": [
+     82.83738581687557,
+     97.80546147945668
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 24,
+    "gained_c": 0,
+    "mcnemar_exact_p": 1.1920928955078125e-07,
+    "diff_pts": -51.063829787234035,
+    "diff_ci95_pts_cluster_bootstrap": [
+     -65.21739130434783,
+     -36.36363636363637
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 1,
+    "gained_c": 2,
+    "mcnemar_exact_p": 1.0,
+    "diff_pts": 2.1276595744680975,
+    "diff_ci95_pts_cluster_bootstrap": [
+     -4.651162790697675,
+     9.090909090909092
+    ]
+   }
+  }
+ },
+ "retrieval_decomposition": {
+  "diag_record_retrieved_intact": 179,
+  "context_changed_delete_diag": 179,
+  "context_changed_delete_random": 180
+ },
+ "api_key_persisted": false
+}

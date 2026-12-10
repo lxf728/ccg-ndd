@@ -1,0 +1,62 @@
+{
+  "prices_usd_per_mtok_2026_07": {
+    "gemini-2.5-flash": {
+      "in": 0.3,
+      "out": 2.5
+    },
+    "gpt-5-nano": {
+      "in": 0.05,
+      "out": 0.4
+    },
+    "gpt-4o-mini": {
+      "in": 0.15,
+      "out": 0.6
+    },
+    "gpt-4.1-mini": {
+      "in": 0.4,
+      "out": 1.6
+    }
+  },
+  "identification_per_query_K50": {
+    "n_queries": 876,
+    "mean_tokens": 7327.88698630137,
+    "mean_usd": 0.0029012936643835617,
+    "by_model_total": {
+      "gemini-2.5-flash": {
+        "prompt": 5514590,
+        "completion": 285062,
+        "calls": 2106
+      },
+      "gpt-5-nano": {
+        "prompt": 209513,
+        "completion": 410064,
+        "calls": 2106
+      }
+    }
+  },
+  "singleton_search_per_confused_query": {
+    "n_queries": 15,
+    "mean_tokens": 315740.6,
+    "mean_usd": 0.12370412999999998
+  },
+  "screen_per_record_flash_225pool": {
+    "n_records": 225,
+    "screen_arms_mean_tokens": 180254.82666666666,
+    "screen_arms_mean_usd": 0.06565439866666667,
+    "random_control_arm_mean_tokens": 89391.42666666667,
+    "random_control_arm_mean_usd": 0.03264388555555555
+  },
+  "veto_per_record": {
+    "n_records": 180,
+    "mean_tokens": 18911.76111111111,
+    "mean_usd": 0.005783805277777779,
+    "note": "probe generation adds one short generator call per record when no probe exists"
+  },
+  "deployment_example_per_1000_queries": {
+    "audit_1000_queries_usd": 2.901293664383562,
+    "singleton_search_usd": 3.81279852739726,
+    "screen_usd_upper_bound_all_confused": 2.023594479452055,
+    "veto_usd_upper_bound_all_screened": 0.178267970890411,
+    "total_usd_per_1000_queries": 8.915954642123287
+  }
+}

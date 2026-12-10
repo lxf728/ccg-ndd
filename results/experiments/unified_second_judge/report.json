@@ -1,0 +1,43 @@
+{
+ "judge2": "gpt-4.1-mini",
+ "pass_level_agreement": 0.9774,
+ "n_passes": 7200,
+ "arm_stable_rates_judge2": {
+  "no_edit": {
+   "target": 0.37,
+   "probe": 1.0,
+   "n": 300
+  },
+  "deletion": {
+   "target": 0.9867,
+   "probe": 0.6533,
+   "n": 300
+  },
+  "selection": {
+   "target": 0.4567,
+   "probe": 1.0,
+   "n": 300
+  },
+  "append": {
+   "target": 0.4067,
+   "probe": 1.0,
+   "n": 300
+  },
+  "enrich": {
+   "target": 0.7367,
+   "probe": 0.9967,
+   "n": 300
+  },
+  "cas": {
+   "target": 0.7667,
+   "probe": 0.9967,
+   "n": 300
+  }
+ },
+ "pass_level_kappa": 0.9339,
+ "cas_vs_enrich_judge2": {
+  "n10": 33,
+  "n01": 24,
+  "p_exact": 0.2892437471090205
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "protocol": "flash-ktrend-position-gee-v1",
+ "base": {
+  "formula": "confused ~ logk + C(dataset)",
+  "n_observations": 663,
+  "logk_or": 6.408698710251657,
+  "logk_or_ci": [
+   2.0606970126941113,
+   19.93083840359692
+  ],
+  "logk_p": 0.001332099257090388,
+  "params": {
+   "Intercept": -4.33685610306014,
+   "C(dataset)[T.longmemeval]": -1.031517507527299,
+   "C(dataset)[T.longmemeval_m]": -0.4337433712147308,
+   "logk": 1.8576562410022828
+  },
+  "pvalues": {
+   "Intercept": 2.862071642317321e-14,
+   "C(dataset)[T.longmemeval]": 0.16707549880580586,
+   "C(dataset)[T.longmemeval_m]": 0.5649724670577692,
+   "logk": 0.001332099257090388
+  }
+ },
+ "adjusted": {
+  "formula": "confused ~ logk + first_pos_norm + mean_pos_norm + C(dataset)",
+  "n_observations": 663,
+  "logk_or": 5.798696031959079,
+  "logk_or_ci": [
+   1.8231063509234902,
+   18.443726913696157
+  ],
+  "logk_p": 0.0029088968327765684,
+  "params": {
+   "Intercept": -4.362699267810989,
+   "C(dataset)[T.longmemeval]": -1.549412599908156,
+   "C(dataset)[T.longmemeval_m]": -0.7867698210439439,
+   "logk": 1.7576330702000813,
+   "first_pos_norm": -5.196411771943684,
+   "mean_pos_norm": 5.010549013946477
+  },
+  "pvalues": {
+   "Intercept": 5.639260630735925e-13,
+   "C(dataset)[T.longmemeval]": 0.04108585141126812,
+   "C(dataset)[T.longmemeval_m]": 0.2730898027149572,
+   "logk": 0.0029088968327765684,
+   "first_pos_norm": 0.0007476442367094602,
+   "mean_pos_norm": 0.0032818478079754787
+  }
+ },
+ "logk_or_adjusted": 5.798696031959079,
+ "logk_or_ci_adjusted": [
+  1.8231063509234902,
+  18.443726913696157
+ ],
+ "logk_p_adjusted": 0.0029088968327765684,
+ "note": "first/mean displayed evidence positions are normalized by K; breadth and position co-vary by construction, so the adjusted coefficient bounds rather than separates their contributions."
+}

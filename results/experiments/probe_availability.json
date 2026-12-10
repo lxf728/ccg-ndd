@@ -1,0 +1,38 @@
+{
+ "protocol": "probe-availability-v1 (deterministic; evidence_map.json inverted over the full store)",
+ "definition": "natural probe available for record r = at least one benchmark question lists r as mapped evidence; a record under exogenous deletion additionally needs a question OTHER than the one triggering the deletion, so share_ge2 lower-bounds availability in that case and share_ge1 upper-bounds it",
+ "per_dataset": {
+  "LongMemEval-S": {
+   "store_records": 296278,
+   "records_evidence_for_ge1_question": 2588,
+   "records_evidence_for_ge2_questions": 0,
+   "share_ge1": 0.008735039388682251,
+   "share_ge2": 0.0,
+   "n_questions_mapped": 500
+  },
+  "LongMemEval-M": {
+   "store_records": 2708638,
+   "records_evidence_for_ge1_question": 2376,
+   "records_evidence_for_ge2_questions": 0,
+   "share_ge1": 0.0008771936301565584,
+   "share_ge2": 0.0,
+   "n_questions_mapped": 500
+  },
+  "LoCoMo": {
+   "store_records": 3011,
+   "records_evidence_for_ge1_question": 1257,
+   "records_evidence_for_ge2_questions": 744,
+   "share_ge1": 0.4174692793091996,
+   "share_ge2": 0.24709398870807042,
+   "n_questions_mapped": 1986
+  }
+ },
+ "generated_probe_coverage": {
+  "attempted": 216,
+  "validated_two_pass": 204,
+  "valid_in_diagnosis_context": 180,
+  "validated_share": 0.9444444444444444,
+  "provenance": "natural preservation probes (frozen run; appendix 'Natural Preservation Probes')"
+ },
+ "note": "Benchmark question sets sample future traffic sparsely, so natural availability is a lower bound on deployment-time dependent questions; generated probes cover the remainder at the measured validation rate."
+}

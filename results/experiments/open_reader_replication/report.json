@@ -1,0 +1,36 @@
+{
+  "protocol_version": "open-reader-replication-qwen3-8b-v1",
+  "sample_sha256": "6b494c965a29d14552a76439649f51e5254a7977e51ad2a361cee446646a2095",
+  "reader": "Qwen3-8B local open weights, greedy decoding, thinking disabled",
+  "reader_model_path": "Qwen/Qwen3-8B",
+  "judge": "Ministral-8B-Instruct-2410 local open weights",
+  "reader_passes": 1,
+  "judge_passes": 1,
+  "n": 90,
+  "n_complete": 90,
+  "failure_selected": false,
+  "per_dataset": {
+    "locomo": {
+      "n": 30,
+      "capability_ok": 28,
+      "full_accuracy": 0.8,
+      "stable_confusion_count": 5,
+      "stable_confusion_rate_capability_ok": 0.17857142857142858
+    },
+    "longmemeval": {
+      "n": 30,
+      "capability_ok": 25,
+      "full_accuracy": 0.8666666666666667,
+      "stable_confusion_count": 3,
+      "stable_confusion_rate_capability_ok": 0.12
+    },
+    "longmemeval_m": {
+      "n": 30,
+      "capability_ok": 23,
+      "full_accuracy": 0.7333333333333333,
+      "stable_confusion_count": 5,
+      "stable_confusion_rate_capability_ok": 0.21739130434782608
+    }
+  },
+  "api_key_persisted": false
+}

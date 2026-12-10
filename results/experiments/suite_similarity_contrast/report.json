@@ -1,0 +1,207 @@
+{
+  "protocol_version": "suite-similarity-contrast-v1",
+  "protocol_hash": "07d73337cbe9de3044aa2c72c32734e80f766eea2326dc907eefd38451731fc3",
+  "manifest_sha256": "5f8ae31f7999a2d100ee61effaa03926bb97918c4041e1e7fdb17a6c8cecf8a5",
+  "models": {
+    "reader": "gpt-4o-mini",
+    "judge": "gpt-5-nano"
+  },
+  "n_cases": 300,
+  "n_complete": 300,
+  "arm_accuracy": {
+    "confusers": {
+      "n": 300,
+      "correct": 110,
+      "accuracy": 0.36666666666666664,
+      "wilson95": [
+        0.3141415065082282,
+        0.4225632858183173
+      ],
+      "skipped": 0
+    },
+    "placeholders": {
+      "n": 300,
+      "correct": 298,
+      "accuracy": 0.9933333333333333,
+      "wilson95": [
+        0.9760224167496929,
+        0.998169851642088
+      ],
+      "skipped": 0
+    },
+    "unrelated_natural": {
+      "n": 300,
+      "correct": 297,
+      "accuracy": 0.99,
+      "wilson95": [
+        0.9710165066376601,
+        0.9965933815622847
+      ],
+      "skipped": 0
+    },
+    "unrelated_template": {
+      "n": 300,
+      "correct": 294,
+      "accuracy": 0.98,
+      "wilson95": [
+        0.9570603791821394,
+        0.9908023684422963
+      ],
+      "skipped": 0
+    },
+    "single_confuser": {
+      "n": 300,
+      "correct": 255,
+      "accuracy": 0.85,
+      "wilson95": [
+        0.805182388854671,
+        0.8859675312881468
+      ],
+      "skipped": 0
+    },
+    "single_unrelated": {
+      "n": 300,
+      "correct": 297,
+      "accuracy": 0.99,
+      "wilson95": [
+        0.9710165066376601,
+        0.9965933815622847
+      ],
+      "skipped": 0
+    },
+    "single_contradiction": {
+      "n": 291,
+      "correct": 3,
+      "accuracy": 0.010309278350515464,
+      "wilson95": [
+        0.0035121606965273795,
+        0.0298666553629846
+      ],
+      "skipped": 9
+    }
+  },
+  "primary_family_holm": {
+    "confusers_vs_unrelated_natural": {
+      "n": 300,
+      "n10": 1,
+      "n01": 188,
+      "p_exact": 4.842999409842655e-55,
+      "p_holm": 9.68599881968531e-55,
+      "holm_family_size": 5
+    },
+    "confusers_vs_unrelated_template": {
+      "n": 300,
+      "n10": 0,
+      "n01": 184,
+      "p_exact": 8.156630584998156e-56,
+      "p_holm": 2.4469891754994467e-55,
+      "holm_family_size": 5
+    },
+    "confusers_vs_placeholders": {
+      "n": 300,
+      "n10": 0,
+      "n01": 188,
+      "p_exact": 5.0978941156238473e-57,
+      "p_holm": 2.039157646249539e-56,
+      "holm_family_size": 5
+    },
+    "single_confuser_vs_single_unrelated": {
+      "n": 300,
+      "n10": 0,
+      "n01": 42,
+      "p_exact": 4.547473508864641e-13,
+      "p_holm": 4.547473508864641e-13,
+      "holm_family_size": 5
+    },
+    "single_confuser_vs_single_contradiction": {
+      "n": 291,
+      "n10": 244,
+      "n01": 0,
+      "p_exact": 7.074749280333369e-74,
+      "p_holm": 3.5373746401666845e-73,
+      "holm_family_size": 5
+    }
+  },
+  "secondary_descriptive": {
+    "unrelated_natural_vs_placeholders": {
+      "n": 300,
+      "n10": 0,
+      "n01": 1,
+      "p_exact": 1.0
+    },
+    "unrelated_template_vs_placeholders": {
+      "n": 300,
+      "n10": 0,
+      "n01": 4,
+      "p_exact": 0.125
+    },
+    "unrelated_template_vs_unrelated_natural": {
+      "n": 300,
+      "n10": 1,
+      "n01": 4,
+      "p_exact": 0.375
+    },
+    "single_contradiction_vs_placeholders": {
+      "n": 291,
+      "n10": 0,
+      "n01": 286,
+      "p_exact": 1.608611746708759e-86
+    },
+    "single_confuser_vs_confusers": {
+      "n": 300,
+      "n10": 150,
+      "n01": 5,
+      "p_exact": 3.162895777005133e-38
+    }
+  },
+  "unified_no_edit_replication": {
+    "n": 300,
+    "agree": 291,
+    "unified_accuracy": 0.35,
+    "rerun_accuracy": 0.36666666666666664,
+    "mcnemar": {
+      "n": 300,
+      "n10": 2,
+      "n01": 7,
+      "p_exact": 0.1796875
+    }
+  },
+  "wrong_answer_value_source": {
+    "single_contradiction": {
+      "wrong": 288,
+      "confuser_year": 286,
+      "contradiction_alt": 286
+    },
+    "confusers": {
+      "wrong": 190,
+      "confuser_year": 184,
+      "contradiction_alt": 60
+    },
+    "single_confuser": {
+      "wrong": 45,
+      "confuser_year": 41,
+      "contradiction_alt": 38
+    },
+    "unrelated_template": {
+      "wrong": 6,
+      "confuser_year": 4,
+      "contradiction_alt": 1
+    },
+    "unrelated_natural": {
+      "wrong": 3,
+      "confuser_year": 1,
+      "contradiction_alt": 0
+    },
+    "placeholders": {
+      "wrong": 2,
+      "confuser_year": 1,
+      "contradiction_alt": 0
+    },
+    "single_unrelated": {
+      "wrong": 3,
+      "confuser_year": 1,
+      "contradiction_alt": 0
+    }
+  },
+  "api_key_persisted": false
+}

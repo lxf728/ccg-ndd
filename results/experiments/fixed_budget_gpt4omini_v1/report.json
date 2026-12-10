@@ -1,0 +1,132 @@
+{
+  "protocol_version": "fixed-budget-flash-v2",
+  "protocol_hash": "6ec457a2077a4ccb3c78ba02a1fb7e12e3b906561df9350a518a65a5ab9902d2",
+  "models": {
+    "reader": "gpt-4o-mini",
+    "judge": "gpt-5-nano"
+  },
+  "n_blocks": 384,
+  "n_complete": 384,
+  "stable_rates": {
+    "0": {
+      "n": 384,
+      "correct": 355,
+      "rate": 0.9244791666666666
+    },
+    "1": {
+      "n": 384,
+      "correct": 345,
+      "rate": 0.8984375
+    },
+    "2": {
+      "n": 384,
+      "correct": 341,
+      "rate": 0.8880208333333334
+    },
+    "4": {
+      "n": 384,
+      "correct": 331,
+      "rate": 0.8619791666666666
+    },
+    "8": {
+      "n": 384,
+      "correct": 313,
+      "rate": 0.8151041666666666
+    },
+    "noncompeting_8": {
+      "n": 384,
+      "correct": 350,
+      "rate": 0.9114583333333334
+    }
+  },
+  "curve_paired_against_zero": {
+    "0_vs_1": {
+      "n": 384,
+      "n10": 21,
+      "n01": 11,
+      "p_exact": 0.11018416518345475,
+      "p_holm": 0.11018416518345475,
+      "holm_family_size": 4
+    },
+    "0_vs_2": {
+      "n": 384,
+      "n10": 25,
+      "n01": 11,
+      "p_exact": 0.028816719655878842,
+      "p_holm": 0.057633439311757684,
+      "holm_family_size": 4
+    },
+    "0_vs_4": {
+      "n": 384,
+      "n10": 34,
+      "n01": 10,
+      "p_exact": 0.00038813090293388086,
+      "p_holm": 0.0011643927088016426,
+      "holm_family_size": 4
+    },
+    "0_vs_8": {
+      "n": 384,
+      "n10": 49,
+      "n01": 7,
+      "p_exact": 7.455210310203242e-09,
+      "p_holm": 2.982084124081297e-08,
+      "holm_family_size": 4
+    }
+  },
+  "competitor_type_tests": {
+    "0_vs_competing_8": {
+      "n": 384,
+      "n10": 49,
+      "n01": 7,
+      "p_exact": 7.455210310203242e-09,
+      "p_holm": 2.2365630930609726e-08,
+      "holm_family_size": 3
+    },
+    "0_vs_noncompeting_8": {
+      "n": 384,
+      "n10": 16,
+      "n01": 11,
+      "p_exact": 0.44206833839416504,
+      "p_holm": 0.44206833839416504,
+      "holm_family_size": 3
+    },
+    "noncompeting_8_vs_competing_8": {
+      "n": 384,
+      "n10": 47,
+      "n01": 10,
+      "p_exact": 7.513043097095995e-07,
+      "p_holm": 1.502608619419199e-06,
+      "holm_family_size": 3
+    }
+  },
+  "competitor_increment_noncompeting_minus_competing": {
+    "point": 0.09635416666666674,
+    "cluster_bootstrap_95": [
+      0.04427083333333337,
+      0.15104166666666674
+    ]
+  },
+  "gee_competing_vs_noncompeting_pass_level": {
+    "formula": "correct ~ competing + C(permutation) + C(dataset) [8-record conditions only]",
+    "n_observations": 1536,
+    "competing_coef": -0.873646641820404,
+    "competing_se": 0.23545246731602282,
+    "competing_p": 0.00020684938790713705,
+    "competing_ci": [
+      -1.3351249978309028,
+      -0.41216828580990506
+    ]
+  },
+  "gee_curve_pass_level": {
+    "formula": "correct ~ semantic_count + C(permutation) + C(dataset) + semantic_count:C(dataset)",
+    "n_observations": 3840,
+    "semantic_count_coef": -0.12787809903321012,
+    "semantic_count_se": 0.025293347386375755,
+    "semantic_count_p": 4.285909029518817e-07,
+    "semantic_count_ci": [
+      -0.1774521489589669,
+      -0.07830404910745334
+    ]
+  },
+  "api_key_persisted": false
+}

@@ -1,0 +1,227 @@
+{
+ "protocol_version": "prospective-evaluation-open-v1",
+ "protocol_hash": "465175099c872282fad19bdfdfd212776a9277534f622c8e3d2610e55493db61",
+ "models": {
+  "reader": "Qwen/Qwen3-8B",
+  "judge": "mistralai/Ministral-8B-Instruct-2410",
+  "selector": "frozen-replay:gpt-4.1-mini",
+  "generator": "frozen-artifacts-only"
+ },
+ "failure_selected": false,
+ "n_rows": 876,
+ "n_complete": 876,
+ "all_evidence_retrieved": 564,
+ "arms": {
+  "no_edit": {
+   "n": 876,
+   "correct": 701,
+   "rate": 0.8002283105022832,
+   "macro_cluster_bootstrap_95": [
+    0.7199721182239911,
+    0.7937471729126065
+   ]
+  },
+  "selection": {
+   "n": 876,
+   "correct": 718,
+   "rate": 0.819634703196347,
+   "macro_cluster_bootstrap_95": [
+    0.731065468142952,
+    0.8058473636833441
+   ]
+  },
+  "enrich": {
+   "n": 876,
+   "correct": 724,
+   "rate": 0.8264840182648402,
+   "macro_cluster_bootstrap_95": [
+    0.7430143549250154,
+    0.8127299567872119
+   ]
+  },
+  "cas": {
+   "n": 876,
+   "correct": 731,
+   "rate": 0.8344748858447488,
+   "macro_cluster_bootstrap_95": [
+    0.7526131420733171,
+    0.8214706026964461
+   ]
+  }
+ },
+ "per_dataset": {
+  "locomo": {
+   "no_edit": {
+    "n": 501,
+    "correct": 440,
+    "rate": 0.8782435129740519
+   },
+   "selection": {
+    "n": 501,
+    "correct": 456,
+    "rate": 0.9101796407185628
+   },
+   "enrich": {
+    "n": 501,
+    "correct": 458,
+    "rate": 0.9141716566866267
+   },
+   "cas": {
+    "n": 501,
+    "correct": 461,
+    "rate": 0.9201596806387226
+   }
+  },
+  "longmemeval": {
+   "no_edit": {
+    "n": 187,
+    "correct": 143,
+    "rate": 0.7647058823529411
+   },
+   "selection": {
+    "n": 187,
+    "correct": 144,
+    "rate": 0.7700534759358288
+   },
+   "enrich": {
+    "n": 187,
+    "correct": 141,
+    "rate": 0.7540106951871658
+   },
+   "cas": {
+    "n": 187,
+    "correct": 146,
+    "rate": 0.7807486631016043
+   }
+  },
+  "longmemeval_m": {
+   "no_edit": {
+    "n": 188,
+    "correct": 118,
+    "rate": 0.6276595744680851
+   },
+   "selection": {
+    "n": 188,
+    "correct": 118,
+    "rate": 0.6276595744680851
+   },
+   "enrich": {
+    "n": 188,
+    "correct": 125,
+    "rate": 0.6648936170212766
+   },
+   "cas": {
+    "n": 188,
+    "correct": 124,
+    "rate": 0.6595744680851063
+   }
+  }
+ },
+ "transitions_before_rows_after_columns": {
+  "selection": [
+   [
+    129,
+    46
+   ],
+   [
+    29,
+    672
+   ]
+  ],
+  "enrich": [
+   [
+    109,
+    66
+   ],
+   [
+    43,
+    658
+   ]
+  ],
+  "cas": [
+   [
+    102,
+    73
+   ],
+   [
+    43,
+    658
+   ]
+  ]
+ },
+ "paired": [
+  {
+   "left": "selection",
+   "right": "no_edit",
+   "n": 876,
+   "n10": 46,
+   "n01": 29,
+   "p_exact": 0.06394991646706695,
+   "p_holm": 0.19184974940120086,
+   "holm_family_size": 5
+  },
+  {
+   "left": "enrich",
+   "right": "no_edit",
+   "n": 876,
+   "n10": 66,
+   "n01": 43,
+   "p_exact": 0.03461537053818671,
+   "p_holm": 0.13846148215274684,
+   "holm_family_size": 5
+  },
+  {
+   "left": "cas",
+   "right": "no_edit",
+   "n": 876,
+   "n10": 73,
+   "n01": 43,
+   "p_exact": 0.006831631268294263,
+   "p_holm": 0.03415815634147132,
+   "holm_family_size": 5
+  },
+  {
+   "left": "cas",
+   "right": "selection",
+   "n": 876,
+   "n10": 62,
+   "n01": 49,
+   "p_exact": 0.25460512309379413,
+   "p_holm": 0.5092102461875883,
+   "holm_family_size": 5
+  },
+  {
+   "left": "cas",
+   "right": "enrich",
+   "n": 876,
+   "n10": 32,
+   "n01": 25,
+   "p_exact": 0.42704285650325524,
+   "p_holm": 0.5092102461875883,
+   "holm_family_size": 5
+  }
+ ],
+ "logged_resource_usage": {
+  "persisted_successful_calls": 677,
+  "token_usage": {
+   "prompt_tokens": 2167047,
+   "completion_tokens": 3024,
+   "total_tokens": 2170071
+  }
+ },
+ "api_key_persisted": false,
+ "reader_backend": "local-vllm-seeded-two-pass",
+ "selector_fallback_full": {
+  "selection": {
+   "fallback_full": 537,
+   "of": 876,
+   "replayed": 876
+  },
+  "cas": {
+   "fallback_full": 538,
+   "of": 876,
+   "replayed": 876
+  }
+ },
+ "too_long_arm_cells": 0
+}

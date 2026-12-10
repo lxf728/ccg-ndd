@@ -1,0 +1,121 @@
+{
+  "protocol_version": "clean-evidence-chain-freeze-v1",
+  "created_without_model_or_network_calls": true,
+  "seed": 13,
+  "historical_full_rerun": {
+    "rows": 299,
+    "subtypes": {
+      "multi_source": 52,
+      "single_source": 247
+    },
+    "arms": [
+      "no_edit",
+      "selection",
+      "enrich",
+      "cas",
+      "each singleton deletion diagnosed in either discovery pass"
+    ],
+    "reader_judge_passes": 2,
+    "planned_api_calls_without_missing_rewrite_generation": 6702,
+    "primary_endpoints": [
+      "overall target accuracy by arm on all 299 frozen rows",
+      "paired rescue and break counts relative to no_edit",
+      "CAS versus selection and CAS versus enrichment by exact McNemar test"
+    ],
+    "integrity_rule": "Every rewrite is keyed by dataset, entry_id, and SHA-256 of source text and timestamp. No post hoc row exclusion is permitted."
+  },
+  "prospective_test": {
+    "eligible_queries": 876,
+    "distribution": {
+      "locomo": 501,
+      "longmemeval": 187,
+      "longmemeval_m": 188
+    },
+    "excluded": {
+      "locomo:abstention": 142,
+      "longmemeval:abstention": 12,
+      "longmemeval_m:abstention": 11
+    },
+    "retrieval_K": 50,
+    "failure_selection": false,
+    "development_on_test_outputs": false,
+    "arms": [
+      "no_edit",
+      "selection",
+      "enrich",
+      "cas"
+    ],
+    "reader_judge_passes": 2,
+    "planned_api_calls_without_retrieval_or_missing_rewrite_generation": 15768,
+    "primary_endpoint": "overall stable target accuracy on every eligible frozen test query",
+    "declared_pairwise_contrasts": [
+      "selection versus no_edit",
+      "enrich versus no_edit",
+      "CAS versus selection",
+      "CAS versus enrichment"
+    ],
+    "reporting": [
+      "2x2 transition table against no_edit for every arm",
+      "query-cluster bootstrap confidence intervals",
+      "dataset-specific rates and a macro-average",
+      "all parse failures and missing retrieval/evidence mappings"
+    ],
+    "decision_rule": "No arm, prompt, threshold, or exclusion rule may change after outputs are read."
+  },
+  "fixed_budget_controls": {
+    "eligible_before_cap": 96,
+    "selected_queries": 96,
+    "trial_blocks": 384,
+    "permutations_per_query": 4,
+    "semantic_counts": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "constant_within_block": [
+      "number of context slots",
+      "whitespace-token budget per candidate slot",
+      "absolute evidence positions",
+      "reader, judge, prompt, and decoding settings"
+    ],
+    "varied_within_block": "number of real retrieved non-evidence records replacing neutral slots",
+    "planned_api_calls": 7680,
+    "primary_model": "query-clustered logistic regression of correctness on semantic-count, with permutation fixed effects and dataset interaction",
+    "declared_limitation": "Content-free placeholders are an artificial control. The experiment isolates content from length and position under this replacement design, not natural incremental retrieval.",
+    "exclusions": {
+      "locomo:evidence_not_in_top5": 11,
+      "locomo:missing_top50_context": 511,
+      "locomo:not_capability_ok": 928,
+      "longmemeval:evidence_not_in_top5": 41,
+      "longmemeval:missing_top50_context": 71,
+      "longmemeval:not_capability_ok": 163,
+      "longmemeval_m:evidence_not_in_top5": 30,
+      "longmemeval_m:missing_top50_context": 72,
+      "longmemeval_m:not_capability_ok": 173
+    }
+  },
+  "input_sha256": {
+    "data/splits/longmemeval_test.json": "146fc8f2156b21bd89a3924a84389d56867991f32527f7f668387784e17cda95",
+    "data/splits/longmemeval_m_test.json": "4ca926305964de7054201379ad697d2f8cbdbe9150b3c7986eba69114e2737d4",
+    "data/splits/locomo_future.json": "3729bfd4d7615240ea8b833989a61637318c19a25e4d11fd128c88fe0f7a2748",
+    "results/longterm/kgrowth_glite_nano_2run/longmemeval_perrow.jsonl": "027a1583fddd83fb1fd623a7962811cf985b14436995bc0d81f616b03dee6e30",
+    "results/longterm/kgrowth_glite_nano_2run/longmemeval_m_perrow.jsonl": "5c489bd8b54ae87c3b018f49cd9b860e30ff2638f4d6149403f7791eeef6c67a",
+    "results/longterm/kgrowth_glite_nano_2run/locomo_perrow.jsonl": "f8fd474fe6629e5d5c9a3f1c4b0625bb65e337a23adb36e0ee04670901c9ef91",
+    "results/longterm/_ctx_cache_v2/longmemeval.jsonl": "b6bea26697e1da965c18eaef8c7842299415cd3c6671b97ed3f9b28dc7a49a9c",
+    "results/longterm/_ctx_cache_v2/longmemeval_m.jsonl": "2f3c84491faefb162fce8732bf1a30441d4c3973b875e9cd7f9fead7a9582982",
+    "results/longterm/_ctx_cache_v2/locomo.jsonl": "9c2f72d7e59edb8863599efb469a02c08b1bcc9c2dc8ff5d9db08d6edb740d5a",
+    "data/longmemeval/processed/evidence_map.json": "6072544d9a29aecb08358a22b66d1af2400270bfd0f683f3639718375234fc38",
+    "data/longmemeval_m/processed/evidence_map.json": "554fec1381394336dfd26e9a1b48f0b769f92fba94ddb3a8192a0613d6adb71f",
+    "data/locomo/processed/evidence_map.json": "e6efc58d91ddc63d41597950666a2acb100479cd7ba7f3586d688780f0bc3e1e",
+    "results/longterm/same_reader_natural_repair/per_case.jsonl": "f074c62c002d64e110b16a697f7d19e7868f9004bcf8abd4123e383a053b1897"
+  },
+  "manifest_sha256": {
+    "historical_full_rerun": "e730df3256be06bf87c6d335e14f647e4c74a9263f5995c5ee472c09d6b3ca7f",
+    "prospective_test": "eaef64f0e3ccc609c27c8874223fcc91e80fd27ce424bc10f0b7eff5715d99cd",
+    "fixed_budget_controls": "37c0eb1a9585af0bacda91aaa958e4857bc89f0ad917322547b9be3ad9af795a"
+  },
+  "status": "frozen_unrun",
+  "protocol_sha256": "fb10319b458d650a6c4b3fb28a1749f43f50cd2f80adee6260e499ece064cddd"
+}

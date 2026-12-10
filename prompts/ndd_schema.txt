@@ -1,0 +1,9 @@
+Two memory entries are BOTH TRUE but confusable. Their confusion schema is: {schema_type}.
+For EACH, write one imperative sidecar (≤{T} tokens) as a full instruction sentence that commands the
+reader WHEN to rely on this memory and WHEN NOT to. Name the memory's CONCRETE role in plain words
+(e.g. "the user's temporary six-week work location" vs "the user's permanent family residence") — never
+the abstract slot names, never any specific question. Form: "Use this as <concrete role>; do not use it
+for <the other concrete role>."
+Memory A ({ts_a}): {text_a}
+Memory B ({ts_b}): {text_b}
+Output: CUE_A: ... / CUE_B: ...

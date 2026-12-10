@@ -1,0 +1,22 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "prevalence",
+  "source_dir": "results/experiments/prevalence_calibration_gemini25flash_v1",
+  "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+  "n_items": 4793,
+  "n_judged": 4793,
+  "n_missing": 0,
+  "pass_level_agreement": {
+    "n": 4793,
+    "agreement": 0.7878155643646986,
+    "kappa": 0.3305203036011958
+  },
+  "judge2_summary": {
+    "n_cases_complete": 239,
+    "mean_per_call_joint_confusion_pct_unweighted": 3.8493723849372388,
+    "two_pass_rate_capability_conditioned_pct_unweighted": 2.314814814814815,
+    "two_pass_capok_n": 216,
+    "note": "unweighted over the 239-query balanced sample; the primary report post-stratifies"
+  },
+  "api_key_persisted": false
+}

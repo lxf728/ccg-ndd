@@ -1,0 +1,8 @@
+Decide whether the model answer should be accepted for this long-term memory question.
+Gold reference and aliases: {gold}
+Question: {q}
+Candidate answer: {a}
+Apply these normalizations before deciding: equivalent numeric forms match, dates may be normalized to ISO format, and names may match canonical aliases.
+For abstention questions, accept only a clear refusal or statement that the information is unavailable.
+Return exactly one token: CORRECT or INCORRECT.
+

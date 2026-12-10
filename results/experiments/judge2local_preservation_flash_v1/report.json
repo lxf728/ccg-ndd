@@ -1,0 +1,61 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "preservation",
+  "source_dir": "results/experiments/natural_preservation_selection_cas_gemini25flash_v1",
+  "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+  "n_items": 1800,
+  "n_judged": 1800,
+  "n_missing": 0,
+  "pass_level_agreement": {
+    "n": 1800,
+    "agreement": 0.8733333333333333,
+    "kappa": 0.49737912114828786
+  },
+  "judge2_summary": {
+    "probe_rates_pct": {
+      "cas": {
+        "n": 180,
+        "rate": 95.55555555555556
+      },
+      "deletion": {
+        "n": 180,
+        "rate": 63.333333333333336
+      },
+      "enrich": {
+        "n": 180,
+        "rate": 98.88888888888889
+      },
+      "no_edit": {
+        "n": 180,
+        "rate": 100.0
+      },
+      "selection": {
+        "n": 180,
+        "rate": 96.11111111111111
+      }
+    },
+    "paired_tests": {
+      "enrich_vs_deletion": {
+        "counts": "65:1",
+        "p_exact": 1.81603863891322e-18
+      },
+      "enrich_vs_no_edit": {
+        "counts": "0:2",
+        "p_exact": 0.5
+      },
+      "selection_vs_no_edit": {
+        "counts": "0:7",
+        "p_exact": 0.015625
+      },
+      "cas_vs_no_edit": {
+        "counts": "0:8",
+        "p_exact": 0.0078125
+      },
+      "deletion_vs_no_edit": {
+        "counts": "0:66",
+        "p_exact": 2.710505431213761e-20
+      }
+    }
+  },
+  "api_key_persisted": false
+}

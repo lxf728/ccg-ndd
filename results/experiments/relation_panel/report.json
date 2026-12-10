@@ -1,0 +1,86 @@
+{
+ "panel_models": [
+  "deepseek-v3.2",
+  "glm-5.2",
+  "qwen3-max"
+ ],
+ "items_complete": 225,
+ "pairwise_cohen_kappa": {
+  "deepseek-v3.2 vs glm-5.2": 0.31,
+  "deepseek-v3.2 vs qwen3-max": 0.378,
+  "glm-5.2 vs qwen3-max": 0.275
+ },
+ "unanimous_items": 64,
+ "unanimity_rate": 0.2844,
+ "no_majority_items": [
+  "REL-09ef4a3f34b80d12",
+  "REL-7526ef20bd5534e6",
+  "REL-d9815633b7f451b3",
+  "REL-04698c1379ade42e",
+  "REL-350fd536a3763600",
+  "REL-78ccea0ab85764a3",
+  "REL-c107cf9502239183",
+  "REL-809c08e51228b5bc",
+  "REL-21f7e70f96647aa7",
+  "REL-1b77a94749c574f7",
+  "REL-5f13e1e394bd176e",
+  "REL-fcbac39b7a676f0d",
+  "REL-06ff32027d82cc85",
+  "REL-71902d6b7f75c335",
+  "REL-b1792ea92fd5c15c",
+  "REL-a05a1d6939c6946e",
+  "REL-2a2a11a355ecf61f",
+  "REL-ab2c3f47e71188f2",
+  "REL-bf8892d22ba072be",
+  "REL-6f04599a1c388e9e",
+  "REL-8a76aee2705e26b2",
+  "REL-45f5b22ebb05955b",
+  "REL-734188796f3041a1",
+  "REL-24d00bf1b0e50e9d",
+  "REL-07a264f86e60ad29",
+  "REL-c489c52c292a0f2e",
+  "REL-fbd57b4ef2a5f9ad",
+  "REL-c1042599a97846a0",
+  "REL-3b8248e5a1369e3d",
+  "REL-adf20858a37424e1"
+ ],
+ "majority_distribution": {
+  "different_event": 66,
+  "compatible_related": 69,
+  "temporal_update": 29,
+  "direct_conflict": 9,
+  "different_subject": 22
+ },
+ "partition": {
+  "mis_binding (different_subject+different_event)": {
+   "k": 88,
+   "n": 195,
+   "rate": 0.4513
+  },
+  "same_slot_competition (direct_conflict+temporal_update)": {
+   "k": 38,
+   "n": 195,
+   "rate": 0.1949
+  },
+  "direct_conflict_only": {
+   "k": 9,
+   "n": 195,
+   "rate": 0.0462
+  },
+  "non_contradictory (everything except direct_conflict)": {
+   "k": 186,
+   "n": 195,
+   "rate": 0.9538
+  }
+ },
+ "both_can_be_true_majority": {
+  "yes": 213,
+  "no": 12
+ },
+ "each_potentially_useful_majority": {
+  "yes": 222,
+  "unclear": 1,
+  "no": 2
+ },
+ "note": "Model panel of three family-diverse annotators following the released codebook; NOT the human annotation the packet is designed for. The blind packet remains available for human labeling."
+}

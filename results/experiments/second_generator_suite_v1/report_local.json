@@ -1,0 +1,133 @@
+{
+ "protocol_version": "second-generator-suite-v1",
+ "backend": "local",
+ "generator_model": "glm-5.2",
+ "reader_model": "Qwen/Qwen3-8B",
+ "judge_model": "deterministic-first-year-scorer",
+ "scorer": "deterministic",
+ "generation": {
+  "n_attempts": 900,
+  "generator_model": "glm-5.2",
+  "n_validated": 441,
+  "funnel": {
+   "validated": 441,
+   "reject_unparseable": 12,
+   "reject_target_unresolvable": 2,
+   "reject_qt_form": 1,
+   "reject_filler_count": 4,
+   "no_output": 440
+  }
+ },
+ "n_validated_clusters": 441,
+ "n_evaluated_ok": 441,
+ "baserate": {
+  "capability_ok": {
+   "k": 388,
+   "n": 441,
+   "pct": 87.98185941043084,
+   "wilson95": [
+    84.61435073332746,
+    90.6933782018551
+   ]
+  },
+  "stable_confusion_over_all_evaluated": {
+   "k": 129,
+   "n": 441,
+   "pct": 29.25170068027211,
+   "wilson95": [
+    25.199623451454134,
+    33.66212462275958
+   ]
+  },
+  "stable_confusion_over_capability_ok": {
+   "k": 129,
+   "n": 388,
+   "pct": 33.24742268041237,
+   "wilson95": [
+    28.744259154788587,
+    38.07905750209234
+   ]
+  }
+ },
+ "api_key_persisted": false,
+ "contrast": {
+  "n_mined": 129,
+  "mining_rule": "capability-ok AND stable two-pass confusion in the base-rate pass",
+  "arms": {
+   "confusers": {
+    "n": 129,
+    "correct": 0,
+    "accuracy_pct": 0.0,
+    "wilson95": [
+     0.0,
+     2.8917619956878258
+    ],
+    "deterministic_year_accuracy_pct": 0.0,
+    "judge_vs_deterministic_agreement_pct": 100.0
+   },
+   "placeholders": {
+    "n": 129,
+    "correct": 108,
+    "accuracy_pct": 83.72093023255815,
+    "wilson95": [
+     76.39263913616078,
+     89.09896323884047
+    ],
+    "deterministic_year_accuracy_pct": 83.72093023255815,
+    "judge_vs_deterministic_agreement_pct": 100.0
+   },
+   "unrelated_natural": {
+    "n": 129,
+    "correct": 105,
+    "accuracy_pct": 81.3953488372093,
+    "wilson95": [
+     73.80801476526885,
+     87.1669253769737
+    ],
+    "deterministic_year_accuracy_pct": 81.3953488372093,
+    "judge_vs_deterministic_agreement_pct": 100.0
+   },
+   "unrelated_template": {
+    "n": 129,
+    "correct": 109,
+    "accuracy_pct": 84.49612403100775,
+    "wilson95": [
+     77.26338105870776,
+     89.7337753938797
+    ],
+    "deterministic_year_accuracy_pct": 84.49612403100775,
+    "judge_vs_deterministic_agreement_pct": 100.0
+   }
+  },
+  "mcnemar_holm": {
+   "confusers_vs_placeholders": {
+    "n": 129,
+    "n10": 0,
+    "n01": 108,
+    "p_exact": 6.162975822039155e-33,
+    "p_holm": 1.232595164407831e-32,
+    "holm_family_size": 3
+   },
+   "confusers_vs_unrelated_natural": {
+    "n": 129,
+    "n10": 0,
+    "n01": 105,
+    "p_exact": 4.930380657631324e-32,
+    "p_holm": 4.930380657631324e-32,
+    "holm_family_size": 3
+   },
+   "confusers_vs_unrelated_template": {
+    "n": 129,
+    "n10": 0,
+    "n01": 109,
+    "p_exact": 3.0814879110195774e-33,
+    "p_holm": 9.244463733058732e-33,
+    "holm_family_size": 3
+   }
+  },
+  "confuser_arm_value_substitution": {
+   "wrong_with_confuser_year": 96,
+   "wrong_total": 129
+  }
+ }
+}

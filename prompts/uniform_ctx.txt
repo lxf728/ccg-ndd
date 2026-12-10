@@ -1,0 +1,3 @@
+Write a ≤{T}-token situating note for this memory based only on its text and timestamp
+(who/when/what kind of record). Memory ({ts}): {text}
+

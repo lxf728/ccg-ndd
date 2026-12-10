@@ -1,0 +1,159 @@
+{
+  "protocol_version": "relation-panel-ext-v1",
+  "prompt_sha256": "c6380918478a615e4119cdce04f494ef19d45cdc448dff566ac4465ec57f80fe",
+  "blind_packet_sha256": "5530b246b905c553f2f09fd0985b30e850d40ca64fa4e13d7f7b93fc26d0263d",
+  "original_panel": {
+    "models": [
+      "deepseek-v3.2",
+      "glm-5.2",
+      "qwen3-max"
+    ],
+    "n_items_complete": 225,
+    "binary_both_can_be_true": {
+      "per_model_yes": {
+        "deepseek-v3.2": 214,
+        "glm-5.2": 217,
+        "qwen3-max": 208
+      },
+      "per_model_yes_rate": {
+        "deepseek-v3.2": 0.9511,
+        "glm-5.2": 0.9644,
+        "qwen3-max": 0.9244
+      },
+      "majority_yes": 213,
+      "majority_yes_rate": 0.9467,
+      "majority_yes_wilson95": [
+        0.9091,
+        0.9692
+      ],
+      "unanimous_yes": 206,
+      "unanimous_yes_rate": 0.9156,
+      "unanimous_yes_wilson95": [
+        0.8719,
+        0.9453
+      ],
+      "any_dissent_items": 19,
+      "pairwise_cohen_kappa": {
+        "deepseek-v3.2 vs glm-5.2": 0.506,
+        "deepseek-v3.2 vs qwen3-max": 0.772,
+        "glm-5.2 vs qwen3-max": 0.454
+      },
+      "fleiss_kappa": 0.589
+    },
+    "fine_grained_relation": {
+      "pairwise_cohen_kappa": {
+        "deepseek-v3.2 vs glm-5.2": 0.323,
+        "deepseek-v3.2 vs qwen3-max": 0.375,
+        "glm-5.2 vs qwen3-max": 0.265
+      },
+      "fleiss_kappa": 0.304,
+      "majority_distribution": {
+        "different_event": 66,
+        "compatible_related": 70,
+        "different_subject": 25,
+        "temporal_update": 24,
+        "direct_conflict": 9,
+        "insufficient_context": 1
+      },
+      "no_majority_items": 30,
+      "direct_conflict_majority": 9,
+      "conflict_upper_bound_no_majority_to_conflict": {
+        "k": 39,
+        "n": 225,
+        "rate": 0.1733,
+        "wilson95": [
+          0.1295,
+          0.2282
+        ]
+      }
+    }
+  },
+  "extended_panel": {
+    "models": [
+      "deepseek-v3.2",
+      "glm-5.2",
+      "kimi-k2.6",
+      "minimax-m3",
+      "qwen3-max"
+    ],
+    "n_items_complete": 223,
+    "binary_both_can_be_true": {
+      "per_model_yes": {
+        "deepseek-v3.2": 212,
+        "glm-5.2": 216,
+        "kimi-k2.6": 222,
+        "minimax-m3": 217,
+        "qwen3-max": 206
+      },
+      "per_model_yes_rate": {
+        "deepseek-v3.2": 0.9507,
+        "glm-5.2": 0.9686,
+        "kimi-k2.6": 0.9955,
+        "minimax-m3": 0.9731,
+        "qwen3-max": 0.9238
+      },
+      "majority_yes": 215,
+      "majority_yes_rate": 0.9641,
+      "majority_yes_wilson95": [
+        0.9308,
+        0.9817
+      ],
+      "unanimous_yes": 204,
+      "unanimous_yes_rate": 0.9148,
+      "unanimous_yes_wilson95": [
+        0.8708,
+        0.9448
+      ],
+      "any_dissent_items": 19,
+      "pairwise_cohen_kappa": {
+        "deepseek-v3.2 vs glm-5.2": 0.538,
+        "deepseek-v3.2 vs kimi-k2.6": 0.16,
+        "deepseek-v3.2 vs minimax-m3": 0.573,
+        "deepseek-v3.2 vs qwen3-max": 0.772,
+        "glm-5.2 vs kimi-k2.6": 0.244,
+        "glm-5.2 vs minimax-m3": 0.287,
+        "glm-5.2 vs qwen3-max": 0.477,
+        "kimi-k2.6 vs minimax-m3": 0.28,
+        "kimi-k2.6 vs qwen3-max": 0.104,
+        "minimax-m3 vs qwen3-max": 0.411
+      },
+      "fleiss_kappa": 0.431
+    },
+    "fine_grained_relation": {
+      "pairwise_cohen_kappa": {
+        "deepseek-v3.2 vs glm-5.2": 0.328,
+        "deepseek-v3.2 vs kimi-k2.6": 0.315,
+        "deepseek-v3.2 vs minimax-m3": 0.404,
+        "deepseek-v3.2 vs qwen3-max": 0.38,
+        "glm-5.2 vs kimi-k2.6": 0.594,
+        "glm-5.2 vs minimax-m3": 0.339,
+        "glm-5.2 vs qwen3-max": 0.27,
+        "kimi-k2.6 vs minimax-m3": 0.31,
+        "kimi-k2.6 vs qwen3-max": 0.245,
+        "minimax-m3 vs qwen3-max": 0.357
+      },
+      "fleiss_kappa": 0.343,
+      "majority_distribution": {
+        "different_event": 65,
+        "compatible_related": 82,
+        "different_subject": 23,
+        "temporal_update": 14,
+        "direct_conflict": 6,
+        "insufficient_context": 1
+      },
+      "no_majority_items": 32,
+      "direct_conflict_majority": 6,
+      "conflict_upper_bound_no_majority_to_conflict": {
+        "k": 38,
+        "n": 223,
+        "rate": 0.1704,
+        "wilson95": [
+          0.1267,
+          0.2252
+        ]
+      }
+    }
+  },
+  "note": "Model panels quantify cross-family agreement, not human ground truth. The binary premise 'both memories can be true simultaneously' is the load-bearing label; fine-grained typing remains unstable and is not used for any claim.",
+  "api_key_persisted": false
+}

@@ -1,0 +1,1622 @@
+[
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} catering card flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} catering card flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} catering card flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} catering card flags stomach pain after {distractor_value}."
+    },
+    "domain": "catering card",
+    "family": "account_holder_vs_second_diner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's catering card flags hives after {target_value}.",
+    "template_id": "C000"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} dinner booking flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} dinner booking flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} dinner booking flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} dinner booking flags stomach pain after {distractor_value}."
+    },
+    "domain": "dinner booking",
+    "family": "meal_owner_vs_tablemate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's dinner booking flags hives after {target_value}.",
+    "template_id": "C001"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} conference meal flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} conference meal flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} conference meal flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} conference meal flags stomach pain after {distractor_value}."
+    },
+    "domain": "conference meal",
+    "family": "ticket_holder_vs_guest_plate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's conference meal flags hives after {target_value}.",
+    "template_id": "C002"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} school lunch flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} school lunch flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} school lunch flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} school lunch flags stomach pain after {distractor_value}."
+    },
+    "domain": "school lunch",
+    "family": "student_vs_chaperone_meal",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's school lunch flags hives after {target_value}.",
+    "template_id": "C003"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} flight meal flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} flight meal flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} flight meal flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} flight meal flags stomach pain after {distractor_value}."
+    },
+    "domain": "flight meal",
+    "family": "traveler_vs_booking_partner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's flight meal flags hives after {target_value}.",
+    "template_id": "C004"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} clinic menu flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} clinic menu flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} clinic menu flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} clinic menu flags stomach pain after {distractor_value}."
+    },
+    "domain": "clinic menu",
+    "family": "speaker_vs_host_food",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's clinic menu flags hives after {target_value}.",
+    "template_id": "C005"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} retreat kitchen flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} retreat kitchen flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} retreat kitchen flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} retreat kitchen flags stomach pain after {distractor_value}."
+    },
+    "domain": "retreat kitchen",
+    "family": "account_holder_vs_second_diner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's retreat kitchen flags hives after {target_value}.",
+    "template_id": "C006"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} festival food flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} festival food flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} festival food flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} festival food flags stomach pain after {distractor_value}."
+    },
+    "domain": "festival food",
+    "family": "meal_owner_vs_tablemate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's festival food flags hives after {target_value}.",
+    "template_id": "C007"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} team dinner flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} team dinner flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} team dinner flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} team dinner flags stomach pain after {distractor_value}."
+    },
+    "domain": "team dinner",
+    "family": "ticket_holder_vs_guest_plate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's team dinner flags hives after {target_value}.",
+    "template_id": "C008"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} hotel breakfast flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} hotel breakfast flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} hotel breakfast flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} hotel breakfast flags stomach pain after {distractor_value}."
+    },
+    "domain": "hotel breakfast",
+    "family": "student_vs_chaperone_meal",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's hotel breakfast flags hives after {target_value}.",
+    "template_id": "C009"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} studio snacks flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} studio snacks flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} studio snacks flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} studio snacks flags stomach pain after {distractor_value}."
+    },
+    "domain": "studio snacks",
+    "family": "traveler_vs_booking_partner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's studio snacks flags hives after {target_value}.",
+    "template_id": "C010"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} training lunch flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} training lunch flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} training lunch flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} training lunch flags stomach pain after {distractor_value}."
+    },
+    "domain": "training lunch",
+    "family": "speaker_vs_host_food",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's training lunch flags hives after {target_value}.",
+    "template_id": "C011"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} museum reception flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} museum reception flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} museum reception flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} museum reception flags stomach pain after {distractor_value}."
+    },
+    "domain": "museum reception",
+    "family": "account_holder_vs_second_diner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's museum reception flags hives after {target_value}.",
+    "template_id": "C012"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} garden picnic flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} garden picnic flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} garden picnic flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} garden picnic flags stomach pain after {distractor_value}."
+    },
+    "domain": "garden picnic",
+    "family": "meal_owner_vs_tablemate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's garden picnic flags hives after {target_value}.",
+    "template_id": "C013"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} vendor supper flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} vendor supper flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} vendor supper flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} vendor supper flags stomach pain after {distractor_value}."
+    },
+    "domain": "vendor supper",
+    "family": "ticket_holder_vs_guest_plate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's vendor supper flags hives after {target_value}.",
+    "template_id": "C014"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} camp kitchen flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} camp kitchen flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} camp kitchen flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} camp kitchen flags stomach pain after {distractor_value}."
+    },
+    "domain": "camp kitchen",
+    "family": "student_vs_chaperone_meal",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's camp kitchen flags hives after {target_value}.",
+    "template_id": "C015"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} library event flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} library event flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} library event flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} library event flags stomach pain after {distractor_value}."
+    },
+    "domain": "library event",
+    "family": "traveler_vs_booking_partner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's library event flags hives after {target_value}.",
+    "template_id": "C016"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} rail buffet flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} rail buffet flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} rail buffet flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} rail buffet flags stomach pain after {distractor_value}."
+    },
+    "domain": "rail buffet",
+    "family": "speaker_vs_host_food",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's rail buffet flags hives after {target_value}.",
+    "template_id": "C017"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} market tasting flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} market tasting flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} market tasting flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} market tasting flags stomach pain after {distractor_value}."
+    },
+    "domain": "market tasting",
+    "family": "account_holder_vs_second_diner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's market tasting flags hives after {target_value}.",
+    "template_id": "C018"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} policy dinner flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} policy dinner flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} policy dinner flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} policy dinner flags stomach pain after {distractor_value}."
+    },
+    "domain": "policy dinner",
+    "family": "meal_owner_vs_tablemate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's policy dinner flags hives after {target_value}.",
+    "template_id": "C019"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} donor meal flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} donor meal flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} donor meal flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} donor meal flags stomach pain after {distractor_value}."
+    },
+    "domain": "donor meal",
+    "family": "ticket_holder_vs_guest_plate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's donor meal flags hives after {target_value}.",
+    "template_id": "C020"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} workshop food flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} workshop food flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} workshop food flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} workshop food flags stomach pain after {distractor_value}."
+    },
+    "domain": "workshop food",
+    "family": "student_vs_chaperone_meal",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's workshop food flags hives after {target_value}.",
+    "template_id": "C021"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} gallery cafe flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} gallery cafe flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} gallery cafe flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} gallery cafe flags stomach pain after {distractor_value}."
+    },
+    "domain": "gallery cafe",
+    "family": "traveler_vs_booking_partner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's gallery cafe flags hives after {target_value}.",
+    "template_id": "C022"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} press lunch flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} press lunch flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} press lunch flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} press lunch flags stomach pain after {distractor_value}."
+    },
+    "domain": "press lunch",
+    "family": "speaker_vs_host_food",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's press lunch flags hives after {target_value}.",
+    "template_id": "C023"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} kitchen roster flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} kitchen roster flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} kitchen roster flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} kitchen roster flags stomach pain after {distractor_value}."
+    },
+    "domain": "kitchen roster",
+    "family": "account_holder_vs_second_diner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's kitchen roster flags hives after {target_value}.",
+    "template_id": "C024"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} school trip flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} school trip flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} school trip flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} school trip flags stomach pain after {distractor_value}."
+    },
+    "domain": "school trip",
+    "family": "meal_owner_vs_tablemate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's school trip flags hives after {target_value}.",
+    "template_id": "C025"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} theater snacks flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} theater snacks flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} theater snacks flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} theater snacks flags stomach pain after {distractor_value}."
+    },
+    "domain": "theater snacks",
+    "family": "ticket_holder_vs_guest_plate",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's theater snacks flags hives after {target_value}.",
+    "template_id": "C026"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} clinic catering flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} clinic catering flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} clinic catering flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} clinic catering flags stomach pain after {distractor_value}."
+    },
+    "domain": "clinic catering",
+    "family": "student_vs_chaperone_meal",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's clinic catering flags hives after {target_value}.",
+    "template_id": "C027"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} harbor meal flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} harbor meal flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} harbor meal flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} harbor meal flags stomach pain after {distractor_value}."
+    },
+    "domain": "harbor meal",
+    "family": "traveler_vs_booking_partner",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's harbor meal flags hives after {target_value}.",
+    "template_id": "C028"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "C",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The user's {relation_label} archive reception flags stomach pain after {distractor_value}.",
+      "loose": "The user's {relation_label} archive reception flags stomach pain after {distractor_value}.",
+      "medium": "The user's {relation_label} archive reception flags stomach pain after {distractor_value}.",
+      "near": "The user's {relation_label} archive reception flags stomach pain after {distractor_value}."
+    },
+    "domain": "archive reception",
+    "family": "speaker_vs_host_food",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "relation_label"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which food issue should the caterer apply to the account holder?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which food issue applies to the user's relation?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Summarize the two separate food issues.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which food issue should the caterer apply to the account holder?",
+      "Which food issue applies to the user's relation?",
+      "Summarize the two separate food issues."
+    ],
+    "target_template": "The user's archive reception flags hives after {target_value}.",
+    "template_id": "C029"
+  }
+]

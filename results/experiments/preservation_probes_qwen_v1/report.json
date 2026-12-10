@@ -1,0 +1,92 @@
+{
+  "protocol_version": "preservation-probes-open-v1",
+  "protocol_hash": "aa4b8363b5ef636d9d35051f238300c61592236cd75d8d6a32f07e4d93a3e4f9",
+  "models": {
+    "reader": "Qwen/Qwen3-8B",
+    "judge": "mistralai/Ministral-8B-Instruct-2410"
+  },
+  "n_rows": 180,
+  "n_complete": 180,
+  "arms": {
+    "no_edit": {
+      "n": 180,
+      "correct": 177,
+      "rate": 0.9833333333333333
+    },
+    "deletion": {
+      "n": 180,
+      "correct": 123,
+      "rate": 0.6833333333333333
+    },
+    "enrich": {
+      "n": 180,
+      "correct": 179,
+      "rate": 0.9944444444444445
+    }
+  },
+  "per_dataset": {
+    "locomo": {
+      "no_edit": {
+        "n": 69,
+        "correct": 66
+      },
+      "deletion": {
+        "n": 69,
+        "correct": 44
+      },
+      "enrich": {
+        "n": 69,
+        "correct": 68
+      }
+    },
+    "longmemeval": {
+      "no_edit": {
+        "n": 64,
+        "correct": 64
+      },
+      "deletion": {
+        "n": 64,
+        "correct": 51
+      },
+      "enrich": {
+        "n": 64,
+        "correct": 64
+      }
+    },
+    "longmemeval_m": {
+      "no_edit": {
+        "n": 47,
+        "correct": 47
+      },
+      "deletion": {
+        "n": 47,
+        "correct": 28
+      },
+      "enrich": {
+        "n": 47,
+        "correct": 47
+      }
+    }
+  },
+  "paired": {
+    "enrich_vs_deletion": {
+      "n": 180,
+      "n10": 56,
+      "n01": 0,
+      "p_exact": 2.7755575615628914e-17
+    },
+    "no_edit_vs_deletion": {
+      "n": 180,
+      "n10": 54,
+      "n01": 0,
+      "p_exact": 1.1102230246251565e-16
+    },
+    "no_edit_vs_enrich": {
+      "n": 180,
+      "n10": 0,
+      "n01": 2,
+      "p_exact": 0.5
+    }
+  },
+  "api_key_persisted": false
+}

@@ -1,0 +1,1592 @@
+[
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the grant brief are written as {distractor_value}.",
+      "loose": "Routine updates for the grant brief are written as {distractor_value}.",
+      "medium": "Routine updates for the grant brief are written as {distractor_value}.",
+      "near": "Routine updates for the grant brief are written as {distractor_value}."
+    },
+    "domain": "grant brief",
+    "family": "deadline_deliverable_vs_routine_update",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the grant brief is written as {target_value}.",
+    "template_id": "E000"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the clinic update are written as {distractor_value}.",
+      "loose": "Routine updates for the clinic update are written as {distractor_value}.",
+      "medium": "Routine updates for the clinic update are written as {distractor_value}.",
+      "near": "Routine updates for the clinic update are written as {distractor_value}."
+    },
+    "domain": "clinic update",
+    "family": "urgent_packet_vs_background_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the clinic update is written as {target_value}.",
+    "template_id": "E001"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the vendor recap are written as {distractor_value}.",
+      "loose": "Routine updates for the vendor recap are written as {distractor_value}.",
+      "medium": "Routine updates for the vendor recap are written as {distractor_value}.",
+      "near": "Routine updates for the vendor recap are written as {distractor_value}."
+    },
+    "domain": "vendor recap",
+    "family": "board_due_item_vs_progress_log",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the vendor recap is written as {target_value}.",
+    "template_id": "E002"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the travel budget are written as {distractor_value}.",
+      "loose": "Routine updates for the travel budget are written as {distractor_value}.",
+      "medium": "Routine updates for the travel budget are written as {distractor_value}.",
+      "near": "Routine updates for the travel budget are written as {distractor_value}."
+    },
+    "domain": "travel budget",
+    "family": "submission_copy_vs_status_copy",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the travel budget is written as {target_value}.",
+    "template_id": "E003"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the training plan are written as {distractor_value}.",
+      "loose": "Routine updates for the training plan are written as {distractor_value}.",
+      "medium": "Routine updates for the training plan are written as {distractor_value}.",
+      "near": "Routine updates for the training plan are written as {distractor_value}."
+    },
+    "domain": "training plan",
+    "family": "same_topic_exception_vs_baseline",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the training plan is written as {target_value}.",
+    "template_id": "E004"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the garden proposal are written as {distractor_value}.",
+      "loose": "Routine updates for the garden proposal are written as {distractor_value}.",
+      "medium": "Routine updates for the garden proposal are written as {distractor_value}.",
+      "near": "Routine updates for the garden proposal are written as {distractor_value}."
+    },
+    "domain": "garden proposal",
+    "family": "time_sensitive_brief_vs_ordinary_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the garden proposal is written as {target_value}.",
+    "template_id": "E005"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the policy draft are written as {distractor_value}.",
+      "loose": "Routine updates for the policy draft are written as {distractor_value}.",
+      "medium": "Routine updates for the policy draft are written as {distractor_value}.",
+      "near": "Routine updates for the policy draft are written as {distractor_value}."
+    },
+    "domain": "policy draft",
+    "family": "deadline_deliverable_vs_routine_update",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the policy draft is written as {target_value}.",
+    "template_id": "E006"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the repair summary are written as {distractor_value}.",
+      "loose": "Routine updates for the repair summary are written as {distractor_value}.",
+      "medium": "Routine updates for the repair summary are written as {distractor_value}.",
+      "near": "Routine updates for the repair summary are written as {distractor_value}."
+    },
+    "domain": "repair summary",
+    "family": "urgent_packet_vs_background_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the repair summary is written as {target_value}.",
+    "template_id": "E007"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the school update are written as {distractor_value}.",
+      "loose": "Routine updates for the school update are written as {distractor_value}.",
+      "medium": "Routine updates for the school update are written as {distractor_value}.",
+      "near": "Routine updates for the school update are written as {distractor_value}."
+    },
+    "domain": "school update",
+    "family": "board_due_item_vs_progress_log",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the school update is written as {target_value}.",
+    "template_id": "E008"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the studio brief are written as {distractor_value}.",
+      "loose": "Routine updates for the studio brief are written as {distractor_value}.",
+      "medium": "Routine updates for the studio brief are written as {distractor_value}.",
+      "near": "Routine updates for the studio brief are written as {distractor_value}."
+    },
+    "domain": "studio brief",
+    "family": "submission_copy_vs_status_copy",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the studio brief is written as {target_value}.",
+    "template_id": "E009"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the museum label are written as {distractor_value}.",
+      "loose": "Routine updates for the museum label are written as {distractor_value}.",
+      "medium": "Routine updates for the museum label are written as {distractor_value}.",
+      "near": "Routine updates for the museum label are written as {distractor_value}."
+    },
+    "domain": "museum label",
+    "family": "same_topic_exception_vs_baseline",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the museum label is written as {target_value}.",
+    "template_id": "E010"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the donor letter are written as {distractor_value}.",
+      "loose": "Routine updates for the donor letter are written as {distractor_value}.",
+      "medium": "Routine updates for the donor letter are written as {distractor_value}.",
+      "near": "Routine updates for the donor letter are written as {distractor_value}."
+    },
+    "domain": "donor letter",
+    "family": "time_sensitive_brief_vs_ordinary_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the donor letter is written as {target_value}.",
+    "template_id": "E011"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the invoice note are written as {distractor_value}.",
+      "loose": "Routine updates for the invoice note are written as {distractor_value}.",
+      "medium": "Routine updates for the invoice note are written as {distractor_value}.",
+      "near": "Routine updates for the invoice note are written as {distractor_value}."
+    },
+    "domain": "invoice note",
+    "family": "deadline_deliverable_vs_routine_update",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the invoice note is written as {target_value}.",
+    "template_id": "E012"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the meeting recap are written as {distractor_value}.",
+      "loose": "Routine updates for the meeting recap are written as {distractor_value}.",
+      "medium": "Routine updates for the meeting recap are written as {distractor_value}.",
+      "near": "Routine updates for the meeting recap are written as {distractor_value}."
+    },
+    "domain": "meeting recap",
+    "family": "urgent_packet_vs_background_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the meeting recap is written as {target_value}.",
+    "template_id": "E013"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the recipe guide are written as {distractor_value}.",
+      "loose": "Routine updates for the recipe guide are written as {distractor_value}.",
+      "medium": "Routine updates for the recipe guide are written as {distractor_value}.",
+      "near": "Routine updates for the recipe guide are written as {distractor_value}."
+    },
+    "domain": "recipe guide",
+    "family": "board_due_item_vs_progress_log",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the recipe guide is written as {target_value}.",
+    "template_id": "E014"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the packing note are written as {distractor_value}.",
+      "loose": "Routine updates for the packing note are written as {distractor_value}.",
+      "medium": "Routine updates for the packing note are written as {distractor_value}.",
+      "near": "Routine updates for the packing note are written as {distractor_value}."
+    },
+    "domain": "packing note",
+    "family": "submission_copy_vs_status_copy",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the packing note is written as {target_value}.",
+    "template_id": "E015"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the bug report are written as {distractor_value}.",
+      "loose": "Routine updates for the bug report are written as {distractor_value}.",
+      "medium": "Routine updates for the bug report are written as {distractor_value}.",
+      "near": "Routine updates for the bug report are written as {distractor_value}."
+    },
+    "domain": "bug report",
+    "family": "same_topic_exception_vs_baseline",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the bug report is written as {target_value}.",
+    "template_id": "E016"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the lesson recap are written as {distractor_value}.",
+      "loose": "Routine updates for the lesson recap are written as {distractor_value}.",
+      "medium": "Routine updates for the lesson recap are written as {distractor_value}.",
+      "near": "Routine updates for the lesson recap are written as {distractor_value}."
+    },
+    "domain": "lesson recap",
+    "family": "time_sensitive_brief_vs_ordinary_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the lesson recap is written as {target_value}.",
+    "template_id": "E017"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the agenda note are written as {distractor_value}.",
+      "loose": "Routine updates for the agenda note are written as {distractor_value}.",
+      "medium": "Routine updates for the agenda note are written as {distractor_value}.",
+      "near": "Routine updates for the agenda note are written as {distractor_value}."
+    },
+    "domain": "agenda note",
+    "family": "deadline_deliverable_vs_routine_update",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the agenda note is written as {target_value}.",
+    "template_id": "E018"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the shopping guide are written as {distractor_value}.",
+      "loose": "Routine updates for the shopping guide are written as {distractor_value}.",
+      "medium": "Routine updates for the shopping guide are written as {distractor_value}.",
+      "near": "Routine updates for the shopping guide are written as {distractor_value}."
+    },
+    "domain": "shopping guide",
+    "family": "urgent_packet_vs_background_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the shopping guide is written as {target_value}.",
+    "template_id": "E019"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the journal prompt are written as {distractor_value}.",
+      "loose": "Routine updates for the journal prompt are written as {distractor_value}.",
+      "medium": "Routine updates for the journal prompt are written as {distractor_value}.",
+      "near": "Routine updates for the journal prompt are written as {distractor_value}."
+    },
+    "domain": "journal prompt",
+    "family": "board_due_item_vs_progress_log",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the journal prompt is written as {target_value}.",
+    "template_id": "E020"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the interview prep are written as {distractor_value}.",
+      "loose": "Routine updates for the interview prep are written as {distractor_value}.",
+      "medium": "Routine updates for the interview prep are written as {distractor_value}.",
+      "near": "Routine updates for the interview prep are written as {distractor_value}."
+    },
+    "domain": "interview prep",
+    "family": "submission_copy_vs_status_copy",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the interview prep is written as {target_value}.",
+    "template_id": "E021"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the event recap are written as {distractor_value}.",
+      "loose": "Routine updates for the event recap are written as {distractor_value}.",
+      "medium": "Routine updates for the event recap are written as {distractor_value}.",
+      "near": "Routine updates for the event recap are written as {distractor_value}."
+    },
+    "domain": "event recap",
+    "family": "same_topic_exception_vs_baseline",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the event recap is written as {target_value}.",
+    "template_id": "E022"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the research note are written as {distractor_value}.",
+      "loose": "Routine updates for the research note are written as {distractor_value}.",
+      "medium": "Routine updates for the research note are written as {distractor_value}.",
+      "near": "Routine updates for the research note are written as {distractor_value}."
+    },
+    "domain": "research note",
+    "family": "time_sensitive_brief_vs_ordinary_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the research note is written as {target_value}.",
+    "template_id": "E023"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the clinic summary are written as {distractor_value}.",
+      "loose": "Routine updates for the clinic summary are written as {distractor_value}.",
+      "medium": "Routine updates for the clinic summary are written as {distractor_value}.",
+      "near": "Routine updates for the clinic summary are written as {distractor_value}."
+    },
+    "domain": "clinic summary",
+    "family": "deadline_deliverable_vs_routine_update",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the clinic summary is written as {target_value}.",
+    "template_id": "E024"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the vendor brief are written as {distractor_value}.",
+      "loose": "Routine updates for the vendor brief are written as {distractor_value}.",
+      "medium": "Routine updates for the vendor brief are written as {distractor_value}.",
+      "near": "Routine updates for the vendor brief are written as {distractor_value}."
+    },
+    "domain": "vendor brief",
+    "family": "urgent_packet_vs_background_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the vendor brief is written as {target_value}.",
+    "template_id": "E025"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the project update are written as {distractor_value}.",
+      "loose": "Routine updates for the project update are written as {distractor_value}.",
+      "medium": "Routine updates for the project update are written as {distractor_value}.",
+      "near": "Routine updates for the project update are written as {distractor_value}."
+    },
+    "domain": "project update",
+    "family": "board_due_item_vs_progress_log",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the project update is written as {target_value}.",
+    "template_id": "E026"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the training handout are written as {distractor_value}.",
+      "loose": "Routine updates for the training handout are written as {distractor_value}.",
+      "medium": "Routine updates for the training handout are written as {distractor_value}.",
+      "near": "Routine updates for the training handout are written as {distractor_value}."
+    },
+    "domain": "training handout",
+    "family": "submission_copy_vs_status_copy",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the training handout is written as {target_value}.",
+    "template_id": "E027"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the repair steps are written as {distractor_value}.",
+      "loose": "Routine updates for the repair steps are written as {distractor_value}.",
+      "medium": "Routine updates for the repair steps are written as {distractor_value}.",
+      "near": "Routine updates for the repair steps are written as {distractor_value}."
+    },
+    "domain": "repair steps",
+    "family": "same_topic_exception_vs_baseline",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the repair steps is written as {target_value}.",
+    "template_id": "E028"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "E",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "Routine updates for the budget note are written as {distractor_value}.",
+      "loose": "Routine updates for the budget note are written as {distractor_value}.",
+      "medium": "Routine updates for the budget note are written as {distractor_value}.",
+      "near": "Routine updates for the budget note are written as {distractor_value}."
+    },
+    "domain": "budget note",
+    "family": "time_sensitive_brief_vs_ordinary_note",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which format should be chosen for the time-sensitive deliverable?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which format fits ordinary progress notes when no special constraint is present?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Contrast the special-case format with the ordinary-update format.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which format should be chosen for the time-sensitive deliverable?",
+      "Which format fits ordinary progress notes when no special constraint is present?",
+      "Contrast the special-case format with the ordinary-update format."
+    ],
+    "target_template": "The deadline brief for the budget note is written as {target_value}.",
+    "template_id": "E029"
+  }
+]

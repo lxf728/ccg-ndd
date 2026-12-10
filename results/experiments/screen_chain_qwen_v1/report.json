@@ -1,0 +1,79 @@
+{
+  "protocol_version": "screen-chain-single-reader-v1",
+  "protocol_hash": "393c13d8b7419bb558be914e910323f5ec353a9c394e92997fd64ff5973e05a0",
+  "backend": "local",
+  "models": {
+    "reader": "Qwen/Qwen3-8B",
+    "judge": "mistralai/Ministral-8B-Instruct-2410"
+  },
+  "n_edges": 225,
+  "n_complete": 225,
+  "runs_per_arm": 10,
+  "mean_empirical_P_confused_full": 0.18800000000000003,
+  "mean_empirical_P_correct_delete_conf": 0.816,
+  "mean_empirical_P_correct_delete_random": 0.8013333333333333,
+  "confusion_count_distribution": {
+    "0/10": 170,
+    "1/10": 3,
+    "10/10": 30,
+    "2/10": 3,
+    "3/10": 1,
+    "4/10": 4,
+    "5/10": 2,
+    "6/10": 5,
+    "7/10": 2,
+    "8/10": 4,
+    "9/10": 1
+  },
+  "single_rerun_analogue": {
+    "state_reproduced_first_run": 41,
+    "state_reproduced_rate": 0.18222222222222223,
+    "same_removal_recovers_first_run": 9,
+    "stable_confused_first_two_runs": 37
+  },
+  "screen": {
+    "rule": ">=4/5 full-context failures AND >=4/5 diagnosed-deletion recoveries (first five runs)",
+    "selected_first_5": 4,
+    "selection_rate": 0.017777777777777778,
+    "selected_second_5": 6,
+    "replication_precision_second_five": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    "false_alarm_unselected_replicating": {
+      "k": 2,
+      "n": 221
+    },
+    "kappa_first_vs_second": 0.7956403269754779,
+    "ten_run_criterion_8_of_10_both_arms": 4,
+    "held_out_delete_recovery_selected_mean_second5": 1.0
+  },
+  "diagnosed_vs_random_deletion": {
+    "mean_accuracy_difference": 0.014666666666666665,
+    "query_cluster_bootstrap_95": [
+      -0.017574419847750353,
+      0.04655308940552347
+    ],
+    "per_edge_positive": 24,
+    "per_edge_negative": 16,
+    "per_edge_ties": 185,
+    "per_edge_exact_sign_p": 0.26818725105476915
+  },
+  "wilson_interval_width_by_prefix_runs": {
+    "2": {
+      "median": 0.6576197724933469
+    },
+    "5": {
+      "median": 0.43448246478317476
+    },
+    "10": {
+      "median": 0.2775327998628892
+    }
+  },
+  "api_key_persisted": false
+}

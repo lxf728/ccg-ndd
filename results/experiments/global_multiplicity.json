@@ -1,0 +1,1107 @@
+{
+ "protocol": "global-multiplicity-v1",
+ "n_confirmatory_tests": 92,
+ "n_exact_p": 87,
+ "n_ci_rule": 5,
+ "alpha_global_bonferroni": 0.0005434782608695652,
+ "bh_fdr_q": 0.05,
+ "n_survive_global_bonferroni": 40,
+ "n_survive_bh_fdr05": 59,
+ "claims": {
+  "competition-specific increment": {
+   "n_tests": 5,
+   "positive_tests_surviving_global_bonferroni": [
+    "competitor type (replications)::gpt-4o-mini (p=7.51e-07)"
+   ],
+   "positive_tests_not_surviving": [
+    "competitor type (primary)::0_vs_competing_8 (p=0.00223)",
+    "competitor type (primary)::noncompeting_8_vs_competing_8 (p=0.000752)",
+    "competitor type (replications)::qwen (p=0.00249)"
+   ],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "constructed near-twin collapse": {
+   "n_tests": 8,
+   "positive_tests_surviving_global_bonferroni": [
+    "similarity contrast (constructed)::confusers_vs_unrelated_natural (p=4.84e-55)",
+    "similarity contrast (constructed)::confusers_vs_unrelated_template (p=8.16e-56)",
+    "similarity contrast (constructed)::confusers_vs_placeholders (p=5.1e-57)",
+    "similarity contrast (constructed)::single_confuser_vs_single_unrelated (p=4.55e-13)",
+    "similarity contrast (constructed)::single_confuser_vs_single_contradiction (p=7.07e-74)",
+    "second-generator contrast::confusers_vs_placeholders (p=6.16e-33)",
+    "second-generator contrast::confusers_vs_unrelated_natural (p=4.93e-32)",
+    "second-generator contrast::confusers_vs_unrelated_template (p=3.08e-33)"
+   ],
+   "positive_tests_not_surviving": [],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "attribution reader-bound (native DvR)": {
+   "n_tests": 4,
+   "positive_tests_surviving_global_bonferroni": [
+    "native screen DvR::qwen (p=5.68e-18)",
+    "native screen DvR::ministral (p=0.000146)",
+    "native screen DvR::primary (p=0.000116)"
+   ],
+   "positive_tests_not_surviving": [],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "e2e deletion loss (benchmark reuse)": {
+   "n_tests": 2,
+   "positive_tests_surviving_global_bonferroni": [
+    "e2e deletion loss, benchmark reuse::primary: diagnosed vs intact (p=4.65e-06)"
+   ],
+   "positive_tests_not_surviving": [],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "e2e deletion loss (probe cohort)": {
+   "n_tests": 8,
+   "positive_tests_surviving_global_bonferroni": [
+    "probe-cohort e2e deletion (primary)::pooled: diagnosed vs intact (p=6.72e-31)",
+    "probe-cohort e2e deletion (primary)::LoCoMo: diagnosed vs intact (p=1.42e-14)",
+    "probe-cohort e2e deletion (primary)::LongMemEval-S: diagnosed vs intact (p=5.53e-10)",
+    "probe-cohort e2e deletion (primary)::LongMemEval-M: diagnosed vs intact (p=1.19e-07)",
+    "probe-cohort e2e deletion (open anchor)::pooled: diagnosed vs intact (p=6.82e-13)",
+    "probe-cohort e2e deletion (open anchor)::LoCoMo: diagnosed vs intact (p=3.81e-06)",
+    "probe-cohort e2e deletion (open anchor)::LongMemEval-S: diagnosed vs intact (p=0.000145)"
+   ],
+   "positive_tests_not_surviving": [
+    "probe-cohort e2e deletion (open anchor)::LongMemEval-M: diagnosed vs intact (p=0.00195)"
+   ],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "deletion trap (conditional probes)": {
+   "n_tests": 5,
+   "positive_tests_surviving_global_bonferroni": [
+    "preservation probes (replications)::qwen (p=2.78e-17)",
+    "preservation probes (replications)::llama (p=4.24e-22)",
+    "preservation probes (replications)::ministral (p=1.26e-29)",
+    "preservation probes (replications)::gpt-4o-mini (p=1.82e-34)",
+    "preservation extension (primary)::enrich_vs_deletion (p=2.05e-33)"
+   ],
+   "positive_tests_not_surviving": [],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "split-pass veto": {
+   "n_tests": 5,
+   "positive_tests_surviving_global_bonferroni": [
+    "veto-rule calibration::primary (p=2.41e-35)",
+    "veto-rule calibration::qwen (p=4.55e-13)",
+    "veto-rule calibration::llama (p=9.09e-13)",
+    "veto-rule calibration::ministral (p=1.06e-16)",
+    "veto-rule calibration::gpt-4o-mini (p=1.93e-34)"
+   ],
+   "positive_tests_not_surviving": [],
+   "all_positive_survive_bh_fdr05": true
+  },
+  "prospective null": {
+   "n_tests": 15,
+   "positive_tests_surviving_global_bonferroni": [],
+   "positive_tests_not_surviving": [],
+   "all_positive_survive_bh_fdr05": null
+  }
+ },
+ "ledger": [
+  {
+   "family": "fixed-budget curve (primary)",
+   "member": "0_vs_1",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:curve_paired_against_zero",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "fixed-budget curve (primary)",
+   "member": "0_vs_2",
+   "p": 0.4613911821367651,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:curve_paired_against_zero",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "fixed-budget curve (primary)",
+   "member": "0_vs_4",
+   "p": 0.5758493477318467,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:curve_paired_against_zero",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "fixed-budget curve (primary)",
+   "member": "0_vs_8",
+   "p": 0.0022275315109880345,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:curve_paired_against_zero",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "competitor type (primary)",
+   "member": "0_vs_competing_8",
+   "p": 0.0022275315109880345,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:competitor_type_tests",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "competitor type (primary)",
+   "member": "0_vs_noncompeting_8",
+   "p": 0.48845566937989204,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:competitor_type_tests",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "competitor type (primary)",
+   "member": "noncompeting_8_vs_competing_8",
+   "p": 0.0007521260646340775,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:competitor_type_tests",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "fixed-budget GEE curve",
+   "member": "primary",
+   "p": 0.0002040686176585787,
+   "kind": "exact_p",
+   "source": "fixed_budget_flash_v2/report.json:gee_curve_pass_level.semantic_count_p",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "fixed-budget GEE curve",
+   "member": "gpt-4o-mini",
+   "p": 4.285909029518817e-07,
+   "kind": "exact_p",
+   "source": "fixed_budget_gpt4omini_v1/report.json:gee_curve_pass_level.semantic_count_p",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "fixed-budget GEE curve",
+   "member": "qwen",
+   "p": 0.0011198568979066059,
+   "kind": "exact_p",
+   "source": "fixed_budget_qwen/report.json:gee_curve_pass_level.semantic_count_p",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "similarity contrast (constructed)",
+   "member": "confusers_vs_unrelated_natural",
+   "p": 4.842999409842655e-55,
+   "kind": "exact_p",
+   "source": "suite_similarity_contrast/report.json:primary_family_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "similarity contrast (constructed)",
+   "member": "confusers_vs_unrelated_template",
+   "p": 8.156630584998156e-56,
+   "kind": "exact_p",
+   "source": "suite_similarity_contrast/report.json:primary_family_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "similarity contrast (constructed)",
+   "member": "confusers_vs_placeholders",
+   "p": 5.0978941156238473e-57,
+   "kind": "exact_p",
+   "source": "suite_similarity_contrast/report.json:primary_family_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "similarity contrast (constructed)",
+   "member": "single_confuser_vs_single_unrelated",
+   "p": 4.547473508864641e-13,
+   "kind": "exact_p",
+   "source": "suite_similarity_contrast/report.json:primary_family_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "similarity contrast (constructed)",
+   "member": "single_confuser_vs_single_contradiction",
+   "p": 7.074749280333369e-74,
+   "kind": "exact_p",
+   "source": "suite_similarity_contrast/report.json:primary_family_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 7.333218396948782e-05,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 0.09887174959294498,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 6.653856846264573e-28,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 2.0549580818052442e-33,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 1.5916548600905782e-22,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 0.018337087779101986,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "unified random-order",
+   "member": "None_vs_None",
+   "p": 6.098637220230962e-20,
+   "kind": "exact_p",
+   "source": "unified_random_order_suite_gpt5nano/report.json:paired_target_comparisons",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "prospective (primary)",
+   "member": "None_vs_None",
+   "p": 0.058307263949770476,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (primary)",
+   "member": "None_vs_None",
+   "p": 0.08240747932752655,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (primary)",
+   "member": "None_vs_None",
+   "p": 0.05697078139259501,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (primary)",
+   "member": "None_vs_None",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (primary)",
+   "member": "None_vs_None",
+   "p": 0.0003424066712364654,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation extension (primary)",
+   "member": "cas_vs_selection",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "natural_preservation_selection_cas_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "preservation extension (primary)",
+   "member": "cas_vs_enrich",
+   "p": 0.006610751152038574,
+   "kind": "exact_p",
+   "source": "natural_preservation_selection_cas_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation extension (primary)",
+   "member": "cas_vs_no_edit",
+   "p": 0.009355306625366211,
+   "kind": "exact_p",
+   "source": "natural_preservation_selection_cas_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation extension (primary)",
+   "member": "selection_vs_no_edit",
+   "p": 0.010622024536132812,
+   "kind": "exact_p",
+   "source": "natural_preservation_selection_cas_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation extension (primary)",
+   "member": "enrich_vs_no_edit",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "natural_preservation_selection_cas_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "preservation extension (primary)",
+   "member": "enrich_vs_deletion",
+   "p": 2.0549580818052442e-33,
+   "kind": "exact_p",
+   "source": "natural_preservation_selection_cas_gemini25flash_v1/report.json:paired",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (discovery)",
+   "member": "longmemeval_s",
+   "p": 0.003,
+   "kind": "exact_p",
+   "source": "TechnicalAppendix Retrieval-Breadth table (retired-endpoint log)",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (discovery)",
+   "member": "longmemeval_m",
+   "p": 0.0001,
+   "kind": "exact_p",
+   "source": "TechnicalAppendix Retrieval-Breadth table (retired-endpoint log)",
+   "note": "reported <1e-4; pinned at upper bound",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (discovery)",
+   "member": "locomo",
+   "p": 0.001,
+   "kind": "exact_p",
+   "source": "TechnicalAppendix Retrieval-Breadth table (retired-endpoint log)",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (replications)",
+   "member": "primary",
+   "p": 0.001332099257090388,
+   "kind": "exact_p",
+   "source": "flash_ktrend/report.json:gee_pooled",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (replications)",
+   "member": "qwen",
+   "p": 0.0016392356518328192,
+   "kind": "exact_p",
+   "source": "open_ktrend/report.json:gee_pooled",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (replications)",
+   "member": "llama",
+   "p": 0.008413245242346852,
+   "kind": "exact_p",
+   "source": "open_ktrend_llama_v1/report.json:gee_pooled",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (replications)",
+   "member": "ministral",
+   "p": 0.0005518915787070064,
+   "kind": "exact_p",
+   "source": "open_ktrend_ministral_v1/report.json:gee_pooled",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "breadth GEE (replications)",
+   "member": "gpt-4o-mini",
+   "p": 0.10514628898070011,
+   "kind": "exact_p",
+   "source": "ktrend_gpt4omini_v1/report.json:gee_pooled",
+   "note": "directional replication; compressed by high floor",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "10-run diagnosed vs random (discovery)",
+   "member": "sign test",
+   "p": 0.007959455422446682,
+   "kind": "exact_p",
+   "source": "edge_calibration_10run/report.json:diagnosed_vs_random_deletion",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "screen split-half (discovery)",
+   "member": "44/44 frozen rule",
+   "p": null,
+   "kind": "ci_rule",
+   "source": "edge_calibration_10run/report.json:split_half_high_confidence",
+   "note": "Wilson [92.0,100]; validated by held-out CI, no exact p",
+   "null_expected": false
+  },
+  {
+   "family": "screen chain transfer",
+   "member": "discovery->flash",
+   "p": 0.12342708698379856,
+   "kind": "exact_p",
+   "source": "screen_chain_flash_v1/report.json:diagnosed_vs_random_deletion",
+   "note": "transfer failure is the reported finding",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "screen chain transfer",
+   "member": "discovery->qwen",
+   "p": 0.26818725105476915,
+   "kind": "exact_p",
+   "source": "screen_chain_qwen_v1/report.json:diagnosed_vs_random_deletion",
+   "note": "transfer failure is the reported finding",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "native screen DvR",
+   "member": "qwen",
+   "p": 5.677139451993253e-18,
+   "kind": "exact_p",
+   "source": "native_screen_qwen_v1/report.json:stage_b.diagnosed_vs_random",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "native screen precision rule",
+   "member": "qwen",
+   "p": null,
+   "kind": "ci_rule",
+   "source": "native_screen_qwen_v1/report.json:stage_b.screen_edge_level",
+   "note": "held-out precision vs false-alarm Wilson CIs",
+   "null_expected": false
+  },
+  {
+   "family": "native screen DvR",
+   "member": "llama",
+   "p": 0.92791079960554,
+   "kind": "exact_p",
+   "source": "native_screen_llama_v1/report.json:stage_b.diagnosed_vs_random",
+   "note": "Llama is the declared boundary condition",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "native screen precision rule",
+   "member": "llama",
+   "p": null,
+   "kind": "ci_rule",
+   "source": "native_screen_llama_v1/report.json:stage_b.screen_edge_level",
+   "note": "held-out precision vs false-alarm Wilson CIs",
+   "null_expected": false
+  },
+  {
+   "family": "native screen DvR",
+   "member": "ministral",
+   "p": 0.00014628394729286523,
+   "kind": "exact_p",
+   "source": "native_screen_ministral_v1/report.json:stage_b.diagnosed_vs_random",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "native screen precision rule",
+   "member": "ministral",
+   "p": null,
+   "kind": "ci_rule",
+   "source": "native_screen_ministral_v1/report.json:stage_b.screen_edge_level",
+   "note": "held-out precision vs false-alarm Wilson CIs",
+   "null_expected": false
+  },
+  {
+   "family": "native screen DvR",
+   "member": "primary",
+   "p": 0.00011616700794547796,
+   "kind": "exact_p",
+   "source": "native_screen_flash_v1/report.json:stage_b.diagnosed_vs_random",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "native screen precision rule",
+   "member": "primary",
+   "p": null,
+   "kind": "ci_rule",
+   "source": "native_screen_flash_v1/report.json:stage_b.screen_edge_level",
+   "note": "held-out precision vs false-alarm Wilson CIs",
+   "null_expected": false
+  },
+  {
+   "family": "competitor type (replications)",
+   "member": "gpt-4o-mini",
+   "p": 7.513043097095995e-07,
+   "kind": "exact_p",
+   "source": "fixed_budget_gpt4omini_v1/report.json:competitor_type_tests.noncompeting_8_vs_competing_8",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "competitor type (replications)",
+   "member": "qwen",
+   "p": 0.002493917942047119,
+   "kind": "exact_p",
+   "source": "fixed_budget_qwen/report.json:competitor_type_tests.noncompeting_8_vs_competing_8",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "prospective (gpt-4o-mini)",
+   "member": "None_vs_None",
+   "p": 0.22637499879272155,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gpt4omini_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (gpt-4o-mini)",
+   "member": "None_vs_None",
+   "p": 0.0001319598471893272,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gpt4omini_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "prospective (gpt-4o-mini)",
+   "member": "None_vs_None",
+   "p": 0.9430808925651977,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gpt4omini_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (gpt-4o-mini)",
+   "member": "None_vs_None",
+   "p": 0.08422157489670003,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gpt4omini_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (gpt-4o-mini)",
+   "member": "None_vs_None",
+   "p": 0.0012406040255824276,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_gpt4omini_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "prospective (qwen)",
+   "member": "None_vs_None",
+   "p": 0.6646454904132143,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_qwen_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (qwen)",
+   "member": "None_vs_None",
+   "p": 0.1250045413258335,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_qwen_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (qwen)",
+   "member": "None_vs_None",
+   "p": 0.027379102500930414,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_qwen_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "prospective (qwen)",
+   "member": "None_vs_None",
+   "p": 0.07983431282819978,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_qwen_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "prospective (qwen)",
+   "member": "None_vs_None",
+   "p": 0.3581433018061379,
+   "kind": "exact_p",
+   "source": "prospective_evaluation_qwen_v1/report.json:paired",
+   "note": "",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "preservation probes (replications)",
+   "member": "qwen",
+   "p": 2.7755575615628914e-17,
+   "kind": "exact_p",
+   "source": "preservation_probes_qwen_v1/report.json:paired.enrich_vs_deletion",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation probes (replications)",
+   "member": "llama",
+   "p": 4.235164736271502e-22,
+   "kind": "exact_p",
+   "source": "preservation_probes_llama_v1/report.json:paired.enrich_vs_deletion",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation probes (replications)",
+   "member": "ministral",
+   "p": 1.262177448353619e-29,
+   "kind": "exact_p",
+   "source": "preservation_probes_ministral_v1/report.json:paired.enrich_vs_deletion",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "preservation probes (replications)",
+   "member": "gpt-4o-mini",
+   "p": 1.8206056505535589e-34,
+   "kind": "exact_p",
+   "source": "natural_preservation_gpt4omini_v1/report.json:paired.enrich_vs_deletion",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "veto-rule calibration",
+   "member": "primary",
+   "p": 2.407412430484045e-35,
+   "kind": "exact_p",
+   "source": "veto_rule_calibration_flash_v1/report.json:primary.policy_vs_always_delete",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "veto-rule calibration",
+   "member": "qwen",
+   "p": 4.547473508864641e-13,
+   "kind": "exact_p",
+   "source": "veto_rule_calibration_qwen_v1/report.json:primary.policy_vs_always_delete",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "veto-rule calibration",
+   "member": "llama",
+   "p": 9.094947017729282e-13,
+   "kind": "exact_p",
+   "source": "veto_rule_calibration_llama_v1/report.json:primary.policy_vs_always_delete",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "veto-rule calibration",
+   "member": "ministral",
+   "p": 1.0581813203458523e-16,
+   "kind": "exact_p",
+   "source": "veto_rule_calibration_ministral_v1/report.json:primary.policy_vs_always_delete",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "veto-rule calibration",
+   "member": "gpt-4o-mini",
+   "p": 1.925929944387236e-34,
+   "kind": "exact_p",
+   "source": "veto_rule_calibration_gpt4omini_v1/report.json:primary.policy_vs_always_delete",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "e2e deletion loss, benchmark reuse",
+   "member": "primary: diagnosed vs intact",
+   "p": 4.649162292480469e-06,
+   "kind": "exact_p",
+   "source": "e2e_deletion_loss_v1/report.json",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "e2e deletion loss, benchmark reuse",
+   "member": "primary: random vs intact",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "e2e_deletion_loss_v1/report.json",
+   "note": "matched-random control; null expected",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "e2e deletion loss, benchmark reuse",
+   "member": "qwen (open): diagnosed vs intact",
+   "p": 0.1796875,
+   "kind": "exact_p",
+   "source": "e2e_deletion_loss_v1/report_local.json",
+   "note": "open replication is direction-only by declaration",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "e2e deletion loss, benchmark reuse",
+   "member": "qwen (open): random vs intact",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "e2e_deletion_loss_v1/report_local.json",
+   "note": "matched-random control; null expected",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "probe-cohort e2e deletion (primary)",
+   "member": "pooled: diagnosed vs intact",
+   "p": 6.717643646022679e-31,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report.json:pooled",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (primary)",
+   "member": "pooled: random vs intact",
+   "p": 0.75390625,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report.json:pooled",
+   "note": "matched-random control; null expected",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "probe-cohort e2e deletion (primary)",
+   "member": "LoCoMo: diagnosed vs intact",
+   "p": 1.4210854715202004e-14,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report.json:per_dataset",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (primary)",
+   "member": "LongMemEval-S: diagnosed vs intact",
+   "p": 5.529727786779404e-10,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report.json:per_dataset",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (primary)",
+   "member": "LongMemEval-M: diagnosed vs intact",
+   "p": 1.1920928955078125e-07,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report.json:per_dataset",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (open anchor)",
+   "member": "pooled: diagnosed vs intact",
+   "p": 6.821210263296962e-13,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report_local.json:pooled",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (open anchor)",
+   "member": "pooled: random vs intact",
+   "p": 1.0,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report_local.json:pooled",
+   "note": "matched-random control; null expected",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  },
+  {
+   "family": "probe-cohort e2e deletion (open anchor)",
+   "member": "LoCoMo: diagnosed vs intact",
+   "p": 3.814697265625e-06,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report_local.json:per_dataset",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (open anchor)",
+   "member": "LongMemEval-S: diagnosed vs intact",
+   "p": 0.00014495849609375,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report_local.json:per_dataset",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "probe-cohort e2e deletion (open anchor)",
+   "member": "LongMemEval-M: diagnosed vs intact",
+   "p": 0.001953125,
+   "kind": "exact_p",
+   "source": "e2e_probe_deletion_v1/report_local.json:per_dataset",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "second-generator contrast",
+   "member": "confusers_vs_placeholders",
+   "p": 6.162975822039155e-33,
+   "kind": "exact_p",
+   "source": "second_generator_suite_v1/report_local.json:contrast.mcnemar_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "second-generator contrast",
+   "member": "confusers_vs_unrelated_natural",
+   "p": 4.930380657631324e-32,
+   "kind": "exact_p",
+   "source": "second_generator_suite_v1/report_local.json:contrast.mcnemar_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "second-generator contrast",
+   "member": "confusers_vs_unrelated_template",
+   "p": 3.0814879110195774e-33,
+   "kind": "exact_p",
+   "source": "second_generator_suite_v1/report_local.json:contrast.mcnemar_holm",
+   "note": "",
+   "null_expected": false,
+   "survives_global_bonferroni": true,
+   "survives_bh_fdr05": true
+  },
+  {
+   "family": "naturalized family",
+   "member": "naturalized vs original",
+   "p": 0.4513808323961257,
+   "kind": "exact_p",
+   "source": "naturalized_trap_family_v1/report.json:paired",
+   "note": "no-difference is the reported finding (not a template artifact)",
+   "null_expected": true,
+   "survives_global_bonferroni": false,
+   "survives_bh_fdr05": false
+  }
+ ]
+}

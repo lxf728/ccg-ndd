@@ -1,0 +1,123 @@
+{
+  "protocol": "prospective-adjudication-v1 (pre-registered)",
+  "n_labeled_by_both": 160,
+  "n_resolved": 160,
+  "inter_annotator": {
+    "raw_agreement": 0.8875,
+    "kappa": 0.7715192383974613
+  },
+  "human_vs_judge_pooled_unweighted": {
+    "n": 160,
+    "raw_agreement": 0.9375,
+    "kappa": 0.875
+  },
+  "human_vs_judge_stratum_weighted_raw_agreement": 0.9458673469387754,
+  "per_stratum": {
+    "no_edit|correct": {
+      "n": 20,
+      "raw_agreement": 0.95,
+      "kappa": 0.0
+    },
+    "no_edit|incorrect": {
+      "n": 20,
+      "raw_agreement": 0.95,
+      "kappa": 0.0
+    },
+    "selection|correct": {
+      "n": 20,
+      "raw_agreement": 1.0,
+      "kappa": null
+    },
+    "selection|incorrect": {
+      "n": 20,
+      "raw_agreement": 0.95,
+      "kappa": 0.0
+    },
+    "enrich|correct": {
+      "n": 20,
+      "raw_agreement": 0.95,
+      "kappa": 0.0
+    },
+    "enrich|incorrect": {
+      "n": 20,
+      "raw_agreement": 0.85,
+      "kappa": 0.0
+    },
+    "cas|correct": {
+      "n": 20,
+      "raw_agreement": 1.0,
+      "kappa": null
+    },
+    "cas|incorrect": {
+      "n": 20,
+      "raw_agreement": 0.85,
+      "kappa": 0.0
+    }
+  },
+  "per_arm_judge_error_rates": {
+    "no_edit": {
+      "judge_correct_but_human_incorrect": [
+        1,
+        20
+      ],
+      "judge_incorrect_but_human_correct": [
+        1,
+        20
+      ]
+    },
+    "selection": {
+      "judge_correct_but_human_incorrect": [
+        0,
+        20
+      ],
+      "judge_incorrect_but_human_correct": [
+        1,
+        20
+      ]
+    },
+    "enrich": {
+      "judge_correct_but_human_incorrect": [
+        1,
+        20
+      ],
+      "judge_incorrect_but_human_correct": [
+        3,
+        20
+      ]
+    },
+    "cas": {
+      "judge_correct_but_human_incorrect": [
+        0,
+        20
+      ],
+      "judge_incorrect_but_human_correct": [
+        3,
+        20
+      ]
+    }
+  },
+  "enrich_vs_no_edit_differential_error": {
+    "judge_correct_but_human_incorrect": {
+      "enrich": [
+        1,
+        20
+      ],
+      "no_edit": [
+        1,
+        20
+      ],
+      "fisher_p": 1.0
+    },
+    "judge_incorrect_but_human_correct": {
+      "enrich": [
+        3,
+        20
+      ],
+      "no_edit": [
+        1,
+        20
+      ],
+      "fisher_p": 0.6049896049896051
+    }
+  }
+}

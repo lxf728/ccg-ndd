@@ -1,0 +1,11 @@
+# Frozen Ministral reader manifest for the Ministral-reader chain.
+role: reader_ministral
+model_id: mistralai/Ministral-8B-Instruct-2410
+revision: 2f494a194c5b980dfb9772cb92d26cbb671fce5a
+local_path: models/hub/mistralai--Ministral-8B-Instruct-2410
+endpoint: http://127.0.0.1:8002/v1
+served_model_name: mistralai/Ministral-8B-Instruct-2410
+temperature: 0.7
+top_p: 0.8
+seed: 13
+max_num_seqs: 64

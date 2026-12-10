@@ -1,0 +1,50 @@
+{
+ "protocol": "calibrated-screen-v1 (derived from frozen 10-run calibration + preservation probes)",
+ "screen_rule": ">=4/5 full-context failures AND >=4/5 diagnosed-deletion recoveries in five paired runs",
+ "action_rule": "delete only when the record's preservation probe survives its deletion; otherwise enrich",
+ "n_records": 225,
+ "selected": 44,
+ "selection_rate": 0.19555555555555557,
+ "replication_precision_second_five": {
+  "k": 44,
+  "n": 44,
+  "rate": 1.0,
+  "wilson95": [
+   0.9197043962415193,
+   1.0
+  ]
+ },
+ "recall_vs_ten_run_criterion": {
+  "ten_run_positives": 44,
+  "selected_among_them": 44,
+  "recall": 1.0,
+  "wilson95": [
+   0.9197043962415193,
+   1.0
+  ]
+ },
+ "false_alarm_rate_unselected_replicating": {
+  "k": 1,
+  "n": 181
+ },
+ "preservation_veto": {
+  "selected_with_probe_row": 42,
+  "probe_intact_evaluable": 37,
+  "delete_allowed": 12,
+  "vetoed_to_enrich": 25,
+  "veto_rate_among_evaluable": 0.6756756756756757,
+  "enrich_preserves_probe_among_vetoed": {
+   "k": 24,
+   "n": 25
+  }
+ },
+ "held_out_recovery_if_deleted": {
+  "selected_mean_second5": 0.9954545454545454,
+  "delete_allowed_mean_second5": 1.0
+ },
+ "caveats": [
+  "Conditional on the audited (reader, context, question); not a store-wide policy.",
+  "Preservation probes measure conditional risk when the record is needed, not future-traffic frequency.",
+  "The screen costs 10 paired reader/judge calls per candidate record (5 discovery + 5 confirmation)."
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "protocol_version": "naturalized-trap-family-v1",
+ "seed": 20260716,
+ "n_sampled": 150,
+ "n_ok": 137,
+ "n_excluded_rewrite_audit": 13,
+ "reader_model": "gpt-4o-mini",
+ "judge_model": "gpt-5-nano",
+ "rewriter_model": "deepseek-chat",
+ "capability_ok_both": 136,
+ "confusion_original": {
+  "k": 92,
+  "n": 136,
+  "pct": 67.6470588235294,
+  "wilson95": [
+   59.39340919973468,
+   74.93117551555065
+  ]
+ },
+ "confusion_naturalized": {
+  "k": 86,
+  "n": 136,
+  "pct": 63.23529411764706,
+  "wilson95": [
+   54.872005777156474,
+   70.87143275930751
+  ]
+ },
+ "paired": {
+  "orig_only_b": 25,
+  "nat_only_c": 19,
+  "mcnemar_exact_p": 0.4513808323961257
+ },
+ "naturalized_substitution": {
+  "k": 85,
+  "n": 86,
+  "pct": 98.83720930232558
+ },
+ "api_key_persisted": false
+}

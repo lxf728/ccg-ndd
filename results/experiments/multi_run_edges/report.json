@@ -1,0 +1,10 @@
+{
+ "n_edges": 225,
+ "n_runs": 5,
+ "mean_P_confused_full": 0.7404,
+ "mean_soft_weight_delete_conf": 0.1609,
+ "mean_soft_weight_delete_random": 0.0444,
+ "median_soft_weight_delete_conf": 0.0,
+ "high_confidence_edges_(conf>=4of5_and_deleteok>=4of5)": 44,
+ "hi_frac": 0.1956
+}

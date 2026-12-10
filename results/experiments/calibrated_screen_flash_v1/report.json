@@ -1,0 +1,60 @@
+{
+  "protocol": "calibrated-screen-v2 (scripted derivation from frozen per-edge runs + preservation probes)",
+  "screen_rule": ">=4/5 full-context failures AND >=4/5 diagnosed-deletion recoveries in five paired runs",
+  "action_rule": "delete only when the record's preservation probe survives its deletion; otherwise enrich",
+  "screen_reader": "gemini-2.5-flash",
+  "veto_reader": "gemini-2.5-flash",
+  "single_reader_pipeline": true,
+  "inputs": {
+    "per_edge": "results/experiments/screen_chain_flash_v1/per_edge_10run.jsonl",
+    "per_edge_sha256": "d9ea58c3b0e75c84f6ff70b36b7d4217e1943a85374b5a1434dc424675152ee0",
+    "preservation_per_case": "results/experiments/natural_preservation_selection_cas_gemini25flash_v1/per_case.jsonl",
+    "preservation_per_case_sha256": "972d7cac1fe6853ef99744bea1310b3a23c404b0d5c027d37daee4714cf0622b"
+  },
+  "n_records": 225,
+  "selected": 8,
+  "selection_rate": 0.035555555555555556,
+  "replication_precision_second_five": {
+    "k": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson95": [
+      0.21521606221387757,
+      0.7847839377861224
+    ]
+  },
+  "recall_vs_ten_run_criterion": {
+    "ten_run_positives": 4,
+    "selected_among_them": 4,
+    "recall": 1.0,
+    "wilson95": [
+      0.5101091635454027,
+      1.0
+    ]
+  },
+  "false_alarm_rate_unselected_replicating": {
+    "k": 8,
+    "n": 217
+  },
+  "preservation_veto": {
+    "selected_with_probe_row": 8,
+    "probe_intact_evaluable": 8,
+    "veto_arm_known": 8,
+    "delete_allowed": 2,
+    "vetoed_to_enrich": 6,
+    "veto_rate_among_evaluable": 0.75,
+    "enrich_preserves_probe_among_vetoed": {
+      "k": 6,
+      "n": 6
+    }
+  },
+  "held_out_recovery_if_deleted": {
+    "selected_mean_second5": 0.8,
+    "delete_allowed_mean_second5": 0.8
+  },
+  "caveats": [
+    "Conditional on the audited (reader, context, question); not a store-wide policy.",
+    "Preservation probes measure conditional risk when the record is needed, not future-traffic frequency.",
+    "The screen costs 10 paired reader/judge calls per candidate record (5 discovery + 5 confirmation)."
+  ]
+}

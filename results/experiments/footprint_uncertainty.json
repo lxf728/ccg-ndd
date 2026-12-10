@@ -1,0 +1,254 @@
+{
+  "protocol": "footprint-uncertainty-v1 (Jeffreys Beta MC, 200k draws, seed fixed)",
+  "seed": 20260716,
+  "factors": {
+    "stable_confusion_rate_K50_primary_chain": {
+      "locomo": {
+        "k": 23,
+        "n": 299,
+        "rate": 0.07692307692307693,
+        "wilson95": [
+          0.05180214000610078,
+          0.11277723764841044
+        ]
+      },
+      "longmemeval": {
+        "k": 2,
+        "n": 67,
+        "rate": 0.029850746268656716,
+        "wilson95": [
+          0.008224694838897963,
+          0.10246555563352011
+        ]
+      },
+      "longmemeval_m": {
+        "k": 2,
+        "n": 37,
+        "rate": 0.05405405405405406,
+        "wilson95": [
+          0.014950976833157673,
+          0.17704654350813104
+        ]
+      }
+    },
+    "content_driven_share_enlarged_pooled876": {
+      "readers": [
+        "gemini-2.5-flash",
+        "llama-3.1-8b",
+        "ministral-8b",
+        "qwen3-8b"
+      ],
+      "n_frame_all_capable": 340,
+      "union_confused_any": 49,
+      "multi_family": 17,
+      "share": 0.3469387755102041,
+      "wilson95": [
+        0.22924392834538948,
+        0.48688805713027256
+      ],
+      "family_count_histogram": {
+        "1": 32,
+        "2": 14,
+        "3": 3
+      },
+      "per_dataset": {
+        "locomo": {
+          "union": 37,
+          "multi_family": 10,
+          "share": 0.2702702702702703,
+          "wilson95": [
+            0.15397461511049093,
+            0.4297816832471427
+          ]
+        },
+        "longmemeval": {
+          "union": 7,
+          "multi_family": 4,
+          "share": 0.5714285714285714,
+          "wilson95": [
+            0.2504583645276572,
+            0.8417801447485302
+          ]
+        },
+        "longmemeval_m": {
+          "union": 5,
+          "multi_family": 3,
+          "share": 0.6,
+          "wilson95": [
+            0.2307242812760128,
+            0.882379225767352
+          ]
+        }
+      }
+    },
+    "content_driven_share_sensitivity_plus_gpt4omini": {
+      "readers": [
+        "gemini-2.5-flash",
+        "gpt-4o-mini",
+        "llama-3.1-8b",
+        "ministral-8b",
+        "qwen3-8b"
+      ],
+      "n_frame_all_capable": 124,
+      "union_confused_any": 28,
+      "multi_family": 14,
+      "share": 0.5,
+      "wilson95": [
+        0.32633127457293465,
+        0.6736687254270654
+      ],
+      "family_count_histogram": {
+        "1": 14,
+        "2": 8,
+        "3": 4,
+        "4": 2
+      },
+      "per_dataset": {
+        "locomo": {
+          "union": 28,
+          "multi_family": 14,
+          "share": 0.5,
+          "wilson95": [
+            0.32633127457293465,
+            0.6736687254270654
+          ]
+        }
+      }
+    },
+    "content_driven_share_legacy_panel239": {
+      "k": 10,
+      "n": 35,
+      "share": 0.2857142857142857,
+      "wilson95": [
+        0.16326536236434688,
+        0.45054934863182616
+      ]
+    },
+    "reuse_locomo_records": {
+      "k": 47,
+      "n": 91,
+      "share": 0.5164835164835165
+    }
+  },
+  "monte_carlo": {
+    "primary_enlarged_share": {
+      "locomo_full_slice": {
+        "point_product": 0.013783704521538119,
+        "mc_median": 0.013666686363906486,
+        "mc95": [
+          0.007359005620466434,
+          0.023653898489354577
+        ]
+      },
+      "longmemeval_content_slice": {
+        "point_product": 0.010356381358513555,
+        "mc_median": 0.011084735265644515,
+        "mc95": [
+          0.0020714718071172546,
+          0.03405700391799588
+        ]
+      },
+      "longmemeval_m_content_slice": {
+        "point_product": 0.018753447324875896,
+        "mc_median": 0.01990252247967602,
+        "mc95": [
+          0.0037288911985513345,
+          0.06013864173692318
+        ]
+      }
+    },
+    "dataset_specific_share_sensitivity": {
+      "locomo_full_slice_dataset_specific_share": {
+        "point_product": 0.010737703045395355,
+        "mc_median": 0.010686647268092108,
+        "mc95": [
+          0.005053260731146967,
+          0.020110513399639818
+        ]
+      },
+      "longmemeval_content_slice_dataset_specific_share": {
+        "point_product": 0.017057569296375266,
+        "mc_median": 0.01717463984031358,
+        "mc95": [
+          0.002888912114208824,
+          0.05793643157228502
+        ]
+      }
+    },
+    "legacy_panel_share_sensitivity": {
+      "locomo_full_slice": {
+        "point_product": 0.011351286076560803,
+        "mc_median": 0.011282626764422703,
+        "mc95": [
+          0.005369433774359302,
+          0.02105912958022905
+        ]
+      },
+      "longmemeval_content_slice": {
+        "point_product": 0.008528784648187633,
+        "mc_median": 0.00904078537575113,
+        "mc95": [
+          0.001622072387654676,
+          0.02928126641942739
+        ]
+      }
+    }
+  },
+  "independence": {
+    "note": "only the association between content-driven slice membership and record reuse is assumed away by the product; the confusion-rate x content-share product is a conditional decomposition, not an independence assumption",
+    "chains_with_stage_a": {
+      "qwen3-8b": 25,
+      "llama-3.1-8b": 17,
+      "ministral-8b": 20,
+      "gemini-2.5-flash": 14
+    },
+    "per_record_locomo": {
+      "table_rows_content_cols_reused": [
+        [
+          62,
+          40
+        ],
+        [
+          137,
+          127
+        ]
+      ],
+      "reuse_rate_content_driven": 0.6078431372549019,
+      "reuse_rate_reader_specific": 0.5189393939393939,
+      "fisher_two_sided_p": 0.13017419576578446,
+      "n": 366
+    },
+    "per_query_any_record_locomo": {
+      "table_rows_content_cols_reused": [
+        [
+          16,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "reuse_rate_content_driven": 0.9411764705882353,
+      "reuse_rate_reader_specific": 0.9473684210526315,
+      "fisher_two_sided_p": 1.0,
+      "n": 36
+    },
+    "per_record_all_datasets": {
+      "table_rows_content_cols_reused": [
+        [
+          62,
+          89
+        ],
+        [
+          137,
+          161
+        ]
+      ],
+      "reuse_rate_content_driven": 0.4105960264900662,
+      "reuse_rate_reader_specific": 0.4597315436241611,
+      "fisher_two_sided_p": 0.36563306780571997,
+      "n": 449
+    }
+  }
+}

@@ -1,0 +1,1652 @@
+[
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "office assignment",
+    "family": "temporary_assignment_vs_home_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary office assignment at the {target_value} office through {target_date}.",
+    "template_id": "A000"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "lab placement",
+    "family": "project_site_vs_family_flat",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary lab placement at the {target_value} office through {target_date}.",
+    "template_id": "A001"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "clinic rotation",
+    "family": "rotation_city_vs_neighborhood_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary clinic rotation at the {target_value} office through {target_date}.",
+    "template_id": "A002"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "museum residency",
+    "family": "residency_city_vs_household_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary museum residency at the {target_value} office through {target_date}.",
+    "template_id": "A003"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "warehouse cover",
+    "family": "coverage_post_vs_permanent_address",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary warehouse cover at the {target_value} office through {target_date}.",
+    "template_id": "A004"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "campus project",
+    "family": "field_block_vs_local_services",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary campus project at the {target_value} office through {target_date}.",
+    "template_id": "A005"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "studio booking",
+    "family": "temporary_assignment_vs_home_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary studio booking at the {target_value} office through {target_date}.",
+    "template_id": "A006"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "vendor visit",
+    "family": "project_site_vs_family_flat",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary vendor visit at the {target_value} office through {target_date}.",
+    "template_id": "A007"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "school placement",
+    "family": "rotation_city_vs_neighborhood_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary school placement at the {target_value} office through {target_date}.",
+    "template_id": "A008"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "library project",
+    "family": "residency_city_vs_household_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary library project at the {target_value} office through {target_date}.",
+    "template_id": "A009"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "gallery support",
+    "family": "coverage_post_vs_permanent_address",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary gallery support at the {target_value} office through {target_date}.",
+    "template_id": "A010"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "transit trial",
+    "family": "field_block_vs_local_services",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary transit trial at the {target_value} office through {target_date}.",
+    "template_id": "A011"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "market review",
+    "family": "temporary_assignment_vs_home_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary market review at the {target_value} office through {target_date}.",
+    "template_id": "A012"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "archive shift",
+    "family": "project_site_vs_family_flat",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary archive shift at the {target_value} office through {target_date}.",
+    "template_id": "A013"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "festival desk",
+    "family": "rotation_city_vs_neighborhood_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary festival desk at the {target_value} office through {target_date}.",
+    "template_id": "A014"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "garden build",
+    "family": "residency_city_vs_household_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary garden build at the {target_value} office through {target_date}.",
+    "template_id": "A015"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "policy sprint",
+    "family": "coverage_post_vs_permanent_address",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary policy sprint at the {target_value} office through {target_date}.",
+    "template_id": "A016"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "theater run",
+    "family": "field_block_vs_local_services",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary theater run at the {target_value} office through {target_date}.",
+    "template_id": "A017"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "clinic intake",
+    "family": "temporary_assignment_vs_home_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary clinic intake at the {target_value} office through {target_date}.",
+    "template_id": "A018"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "training block",
+    "family": "project_site_vs_family_flat",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary training block at the {target_value} office through {target_date}.",
+    "template_id": "A019"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "research visit",
+    "family": "rotation_city_vs_neighborhood_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary research visit at the {target_value} office through {target_date}.",
+    "template_id": "A020"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "repair crew",
+    "family": "residency_city_vs_household_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary repair crew at the {target_value} office through {target_date}.",
+    "template_id": "A021"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "donor tour",
+    "family": "coverage_post_vs_permanent_address",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary donor tour at the {target_value} office through {target_date}.",
+    "template_id": "A022"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "safety post",
+    "family": "field_block_vs_local_services",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary safety post at the {target_value} office through {target_date}.",
+    "template_id": "A023"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "kitchen trial",
+    "family": "temporary_assignment_vs_home_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary kitchen trial at the {target_value} office through {target_date}.",
+    "template_id": "A024"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "rail survey",
+    "family": "project_site_vs_family_flat",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary rail survey at the {target_value} office through {target_date}.",
+    "template_id": "A025"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "press visit",
+    "family": "rotation_city_vs_neighborhood_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary press visit at the {target_value} office through {target_date}.",
+    "template_id": "A026"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "book fair",
+    "family": "residency_city_vs_household_base",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary book fair at the {target_value} office through {target_date}.",
+    "template_id": "A027"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "studio audit",
+    "family": "coverage_post_vs_permanent_address",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary studio audit at the {target_value} office through {target_date}.",
+    "template_id": "A028"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "A",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "loose": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "medium": "User's family keeps a flat in {distractor_value} near the {place_type} district.",
+      "near": "User's family keeps a flat in {distractor_value} near the {place_type} district."
+    },
+    "domain": "harbor check",
+    "family": "field_block_vs_local_services",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_value",
+      "target_date"
+    ],
+    "memory_b_slots": [
+      "distractor_value",
+      "place_type"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which city is best for a same-day face-to-face appointment?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which city should be used for home-base neighborhood services?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Briefly contrast the temporary work location with the household-base location.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which city is best for a same-day face-to-face appointment?",
+      "Which city should be used for home-base neighborhood services?",
+      "Briefly contrast the temporary work location with the household-base location."
+    ],
+    "target_template": "User is completing a temporary harbor check at the {target_value} office through {target_date}.",
+    "template_id": "A029"
+  }
+]

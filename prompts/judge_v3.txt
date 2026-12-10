@@ -1,0 +1,7 @@
+Grade the candidate response using only the supplied reference answer.
+Candidate answer: {a}
+Reference answer / aliases: {gold}
+Question: {q}
+Treat date-format changes, numeric-format changes, and canonical name aliases as equivalent. If this is an abstention item, the candidate is correct only when it declines or says the answer is not available.
+Emit one token only: CORRECT or INCORRECT.
+

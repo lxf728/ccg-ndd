@@ -1,0 +1,400 @@
+{
+  "protocol_version": "prevalence-calibration-10run-v1",
+  "protocol_hash": "1a88f1015659e53b86f960c01d8246f326680a01b6556bb6a43b1cf2350697dc",
+  "sample_sha256": "a15d5d960f00e9e9c319c5f9ca12d3e004a076d9b8d6097a3bc7dc79d2f45208",
+  "models": {
+    "reader": "gpt-4o-mini",
+    "judge": "gpt-5-nano"
+  },
+  "sampling": {
+    "failure_selected": false,
+    "design": "deterministic category-round-robin sample within each dataset; unweighted values describe the balanced sample",
+    "eligibility": "all benchmark evidence appears in frozen top-50 context",
+    "targets": {
+      "locomo": 120,
+      "longmemeval": 68,
+      "longmemeval_m": 52
+    },
+    "eligible_frame": {
+      "source_contexts_sha256": "68105a38c05cd2a5f5c31f7dae7dc51f9a7e91403e3a106b003970ff91373db1",
+      "eligibility": "all benchmark evidence appears in the frozen top-50 context",
+      "n": 564,
+      "by_dataset": {
+        "locomo": 427,
+        "longmemeval": 85,
+        "longmemeval_m": 52
+      },
+      "by_dataset_category": {
+        "locomo|1": 50,
+        "locomo|2": 88,
+        "locomo|3": 17,
+        "locomo|4": 272,
+        "longmemeval_m|knowledge-update": 6,
+        "longmemeval_m|multi-session": 7,
+        "longmemeval_m|single-session-assistant": 21,
+        "longmemeval_m|single-session-preference": 2,
+        "longmemeval_m|single-session-user": 12,
+        "longmemeval_m|temporal-reasoning": 4,
+        "longmemeval|knowledge-update": 13,
+        "longmemeval|multi-session": 15,
+        "longmemeval|single-session-assistant": 22,
+        "longmemeval|single-session-preference": 6,
+        "longmemeval|single-session-user": 15,
+        "longmemeval|temporal-reasoning": 14
+      }
+    }
+  },
+  "n_sample": 240,
+  "n_complete": 240,
+  "n_excluded": 0,
+  "analysis_scope": "Estimates use all 240 cases with ten paired runs.",
+  "runs_per_case": 10,
+  "confusion_count_distribution": {
+    "0/10": 179,
+    "1/10": 10,
+    "10/10": 28,
+    "2/10": 3,
+    "3/10": 1,
+    "4/10": 2,
+    "5/10": 3,
+    "6/10": 4,
+    "8/10": 4,
+    "9/10": 6
+  },
+  "mean_empirical_confusion_probability": 0.18000000000000002,
+  "mean_query_bootstrap_95": [
+    0.13541666666666666,
+    0.22625
+  ],
+  "poststratified_mean_empirical_confusion_probability": {
+    "estimate": 0.1251595209824246,
+    "stratified_query_bootstrap_95": [
+      0.09602262553275537,
+      0.15641016281035053
+    ],
+    "eligible_frame_n": 564,
+    "sample_n": 240,
+    "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+  },
+  "pass_level_capability_and_confusion": {
+    "balanced_sample_evidence_correct_rate": 0.7925,
+    "balanced_sample_confusion_given_evidence_correct": 0.22712933753943218,
+    "poststratified_evidence_correct_rate": {
+      "estimate": 0.8028758666587201,
+      "stratified_query_bootstrap_95": [
+        0.735119870199853,
+        0.8650189503993085
+      ],
+      "eligible_frame_n": 564,
+      "sample_n": 240,
+      "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+    },
+    "poststratified_confusion_given_evidence_correct": {
+      "estimate": 0.15588900623367025,
+      "stratified_query_bootstrap_95": [
+        0.11898141628280194,
+        0.19564393748253336
+      ],
+      "eligible_frame_n": 564,
+      "sample_n": 240,
+      "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+    }
+  },
+  "two_pass_capability_conditioned": {
+    "balanced_sample_capability_ok": 187,
+    "balanced_sample_stable_confusion": 38,
+    "balanced_sample_rate": 0.20320855614973263,
+    "balanced_sample_wilson_95": [
+      0.15178161294109022,
+      0.266583763817581
+    ],
+    "poststratified": {
+      "estimate": 0.13188056937715442,
+      "stratified_query_bootstrap_95": [
+        0.09506488083615694,
+        0.17089542184712242
+      ],
+      "eligible_frame_n": 564,
+      "sample_n": 240,
+      "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+    }
+  },
+  "beta_binomial": {
+    "alpha": 0.03601482515373525,
+    "beta": 0.1630719853328884,
+    "population_mean": 0.18090010616828398,
+    "intra_query_correlation": 0.8339679756748983,
+    "optimizer_success": true
+  },
+  "run_count_sensitivity": {
+    "2": {
+      "mean_empirical_probability": 0.18125,
+      "mean_query_bootstrap_95": [
+        0.13541666666666666,
+        0.23125
+      ],
+      "all_runs_confused": 38,
+      "all_runs_prevalence": 0.15833333333333333,
+      "all_runs_wilson_95": [
+        0.11758132712042738,
+        0.20985051817297115
+      ],
+      "at_least_half_runs": 49,
+      "at_least_half_prevalence": 0.20416666666666666,
+      "at_least_half_wilson_95": [
+        0.1580191402610621,
+        0.25963526237102685
+      ]
+    },
+    "5": {
+      "mean_empirical_probability": 0.17666666666666667,
+      "mean_query_bootstrap_95": [
+        0.13249999999999998,
+        0.22166666666666668
+      ],
+      "all_runs_confused": 30,
+      "all_runs_prevalence": 0.125,
+      "all_runs_wilson_95": [
+        0.08897937456656785,
+        0.17283606538960128
+      ],
+      "at_least_half_runs": 43,
+      "at_least_half_prevalence": 0.17916666666666667,
+      "at_least_half_wilson_95": [
+        0.13582257478833457,
+        0.23261952384083237
+      ]
+    },
+    "10": {
+      "mean_empirical_probability": 0.18000000000000002,
+      "mean_query_bootstrap_95": [
+        0.13665625,
+        0.22541666666666668
+      ],
+      "all_runs_confused": 28,
+      "all_runs_prevalence": 0.11666666666666667,
+      "all_runs_wilson_95": [
+        0.08196258984100718,
+        0.1634487487808546
+      ],
+      "at_least_half_runs": 45,
+      "at_least_half_prevalence": 0.1875,
+      "at_least_half_wilson_95": [
+        0.14318644539872316,
+        0.24165975456475114
+      ]
+    }
+  },
+  "frozen_threshold_sensitivity": {
+    "two_of_two": {
+      "runs": 2,
+      "threshold": 2,
+      "balanced_sample_count": 38,
+      "balanced_sample_prevalence": 0.15833333333333333,
+      "balanced_sample_wilson_95": [
+        0.11758132712042738,
+        0.20985051817297115
+      ],
+      "poststratified": {
+        "estimate": 0.10489063328550187,
+        "stratified_query_bootstrap_95": [
+          0.07606807282378308,
+          0.1353413736607572
+        ],
+        "eligible_frame_n": 564,
+        "sample_n": 240,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      }
+    },
+    "four_of_five": {
+      "runs": 5,
+      "threshold": 4,
+      "balanced_sample_count": 36,
+      "balanced_sample_prevalence": 0.15,
+      "balanced_sample_wilson_95": [
+        0.11035827900640917,
+        0.200669464952682
+      ],
+      "poststratified": {
+        "estimate": 0.10252656709164844,
+        "stratified_query_bootstrap_95": [
+          0.07262550649010287,
+          0.1333417597126139
+        ],
+        "eligible_frame_n": 564,
+        "sample_n": 240,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      }
+    },
+    "eight_of_ten": {
+      "runs": 10,
+      "threshold": 8,
+      "balanced_sample_count": 38,
+      "balanced_sample_prevalence": 0.15833333333333333,
+      "balanced_sample_wilson_95": [
+        0.11758132712042738,
+        0.20985051817297115
+      ],
+      "poststratified": {
+        "estimate": 0.10888868640745987,
+        "stratified_query_bootstrap_95": [
+          0.07823639821449584,
+          0.13914805079151132
+        ],
+        "eligible_frame_n": 564,
+        "sample_n": 240,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      }
+    }
+  },
+  "split_half_four_of_five": {
+    "first_half": 36,
+    "second_half": 41,
+    "both": 35,
+    "agreement": 0.9708333333333333,
+    "kappa": 0.8918083462132921,
+    "kappa_bootstrap_95": [
+      0.8041771462172952,
+      0.9639477242000902
+    ],
+    "first_to_second_precision": 0.9722222222222222,
+    "first_to_second_precision_bootstrap_95": [
+      0.90625,
+      1.0
+    ],
+    "first_to_second_recall": 0.8536585365853658,
+    "first_to_second_recall_bootstrap_95": [
+      0.7380952380952381,
+      0.9512195121951219
+    ],
+    "table": {
+      "first0_second0": 198,
+      "first0_second1": 6,
+      "first1_second0": 1,
+      "first1_second1": 35
+    }
+  },
+  "per_dataset": {
+    "locomo": {
+      "n": 120,
+      "mean_empirical_probability": 0.24166666666666667,
+      "mean_query_bootstrap_95": [
+        0.16999999999999998,
+        0.31168749999999973
+      ],
+      "two_pass_stable_count": 25,
+      "two_pass_stable_prevalence": 0.20833333333333334,
+      "two_pass_stable_wilson_95": [
+        0.14528439608109694,
+        0.2894767843298135
+      ],
+      "eight_of_ten_count": 26,
+      "eight_of_ten_prevalence": 0.21666666666666667,
+      "eight_of_ten_wilson_95": [
+        0.15236723564151497,
+        0.29854362532908374
+      ],
+      "poststratified_mean_empirical_probability": {
+        "estimate": 0.12672544427607108,
+        "stratified_query_bootstrap_95": [
+          0.09032078405132545,
+          0.1629093932655029
+        ],
+        "eligible_frame_n": 427,
+        "sample_n": 120,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      },
+      "poststratified_two_pass_joint_prevalence": {
+        "estimate": 0.10448113671698188,
+        "stratified_query_bootstrap_95": [
+          0.06881555901048945,
+          0.14173538267766123
+        ],
+        "eligible_frame_n": 427,
+        "sample_n": 120,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      }
+    },
+    "longmemeval": {
+      "n": 68,
+      "mean_empirical_probability": 0.17794117647058824,
+      "mean_query_bootstrap_95": [
+        0.09852941176470588,
+        0.2676470588235294
+      ],
+      "two_pass_stable_count": 11,
+      "two_pass_stable_prevalence": 0.16176470588235295,
+      "two_pass_stable_wilson_95": [
+        0.09280092222804136,
+        0.26690027600612404
+      ],
+      "eight_of_ten_count": 10,
+      "eight_of_ten_prevalence": 0.14705882352941177,
+      "eight_of_ten_wilson_95": [
+        0.08188817736343271,
+        0.24997394253308772
+      ],
+      "poststratified_mean_empirical_probability": {
+        "estimate": 0.1691553544494721,
+        "stratified_query_bootstrap_95": [
+          0.09376941930618402,
+          0.25288932880844645
+        ],
+        "eligible_frame_n": 85,
+        "sample_n": 68,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      },
+      "poststratified_two_pass_joint_prevalence": {
+        "estimate": 0.1475867269984917,
+        "stratified_query_bootstrap_95": [
+          0.07941176470588235,
+          0.22473604826546004
+        ],
+        "eligible_frame_n": 85,
+        "sample_n": 68,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      }
+    },
+    "longmemeval_m": {
+      "n": 52,
+      "mean_empirical_probability": 0.04038461538461539,
+      "mean_query_bootstrap_95": [
+        0.0019230769230769232,
+        0.0923076923076923
+      ],
+      "two_pass_stable_count": 2,
+      "two_pass_stable_prevalence": 0.038461538461538464,
+      "two_pass_stable_wilson_95": [
+        0.010611711001315298,
+        0.12981189157455764
+      ],
+      "eight_of_ten_count": 2,
+      "eight_of_ten_prevalence": 0.038461538461538464,
+      "eight_of_ten_wilson_95": [
+        0.010611711001315298,
+        0.12981189157455764
+      ],
+      "poststratified_mean_empirical_probability": {
+        "estimate": 0.04038461538461538,
+        "stratified_query_bootstrap_95": [
+          0.0038461538461538464,
+          0.09038461538461538
+        ],
+        "eligible_frame_n": 52,
+        "sample_n": 52,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      },
+      "poststratified_two_pass_joint_prevalence": {
+        "estimate": 0.038461538461538464,
+        "stratified_query_bootstrap_95": [
+          0.0,
+          0.07692307692307693
+        ],
+        "eligible_frame_n": 52,
+        "sample_n": 52,
+        "weighting": "dataset-by-category post-stratification to the all-evidence-retrieved frozen frame"
+      }
+    }
+  },
+  "api_key_persisted": false
+}

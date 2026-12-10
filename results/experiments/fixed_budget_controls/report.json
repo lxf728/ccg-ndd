@@ -1,0 +1,147 @@
+{
+  "protocol_version": "fixed-budget-controls-v1",
+  "protocol_hash": "e037f4ba7138116885eb1f62a243cedf5ce0c487790aae4d18caaf5e43b3ace0",
+  "models": {
+    "reader": "gemini-2.5-flash-lite",
+    "judge": "gpt-5-nano"
+  },
+  "n_blocks": 384,
+  "n_complete": 384,
+  "stable_rates": {
+    "0": {
+      "n": 384,
+      "correct": 347,
+      "rate": 0.9036458333333334
+    },
+    "1": {
+      "n": 384,
+      "correct": 337,
+      "rate": 0.8776041666666666
+    },
+    "2": {
+      "n": 384,
+      "correct": 326,
+      "rate": 0.8489583333333334
+    },
+    "4": {
+      "n": 384,
+      "correct": 315,
+      "rate": 0.8203125
+    },
+    "8": {
+      "n": 384,
+      "correct": 304,
+      "rate": 0.7916666666666666
+    }
+  },
+  "paired_against_zero": {
+    "0_vs_1": {
+      "n": 384,
+      "n10": 25,
+      "n01": 15,
+      "p_exact": 0.1538599441628321,
+      "p_holm": 0.1538599441628321,
+      "holm_family_size": 4
+    },
+    "0_vs_2": {
+      "n": 384,
+      "n10": 34,
+      "n01": 13,
+      "p_exact": 0.0030876764615186403,
+      "p_holm": 0.0061753529230372806,
+      "holm_family_size": 4
+    },
+    "0_vs_4": {
+      "n": 384,
+      "n10": 46,
+      "n01": 14,
+      "p_exact": 4.223704562267977e-05,
+      "p_holm": 0.0001267111368680393,
+      "holm_family_size": 4
+    },
+    "0_vs_8": {
+      "n": 384,
+      "n10": 59,
+      "n01": 16,
+      "p_exact": 6.114156572521502e-07,
+      "p_holm": 2.4456626290086008e-06,
+      "holm_family_size": 4
+    }
+  },
+  "gee_pass_level": {
+    "formula": "correct ~ semantic_count + C(permutation) + C(dataset) + semantic_count:C(dataset)",
+    "n_observations": 3840,
+    "parameters": {
+      "Intercept": 2.1644998550288492,
+      "C(permutation)[T.1]": 0.3146473486016813,
+      "C(permutation)[T.2]": 0.11788205338281803,
+      "C(permutation)[T.3]": 0.10914771685739091,
+      "C(dataset)[T.longmemeval]": -0.961135508316166,
+      "C(dataset)[T.longmemeval_m]": -0.8448397621565749,
+      "semantic_count": -0.10231825425749437,
+      "semantic_count:C(dataset)[T.longmemeval]": -0.05738204154016944,
+      "semantic_count:C(dataset)[T.longmemeval_m]": 0.14502045642070063
+    },
+    "standard_errors": {
+      "Intercept": 0.2709965147183442,
+      "C(permutation)[T.1]": 0.15583746083716032,
+      "C(permutation)[T.2]": 0.1650388327936658,
+      "C(permutation)[T.3]": 0.15863149006152633,
+      "C(dataset)[T.longmemeval]": 0.6077979456108908,
+      "C(dataset)[T.longmemeval_m]": 0.9506358399579503,
+      "semantic_count": 0.028660938427924637,
+      "semantic_count:C(dataset)[T.longmemeval]": 0.0999637277751758,
+      "semantic_count:C(dataset)[T.longmemeval_m]": 0.11400876030908759
+    },
+    "p_values": {
+      "Intercept": 1.3805253680313901e-15,
+      "C(permutation)[T.1]": 0.04347953995821346,
+      "C(permutation)[T.2]": 0.4750611146707444,
+      "C(permutation)[T.3]": 0.491416055006086,
+      "C(dataset)[T.longmemeval]": 0.11380020365108266,
+      "C(dataset)[T.longmemeval_m]": 0.3741588508417407,
+      "semantic_count": 0.00035704285132175085,
+      "semantic_count:C(dataset)[T.longmemeval]": 0.5659484286652854,
+      "semantic_count:C(dataset)[T.longmemeval_m]": 0.20336902643343235
+    },
+    "confidence_intervals": {
+      "Intercept": [
+        1.633356446245016,
+        2.6956432638126824
+      ],
+      "C(permutation)[T.1]": [
+        0.00921153791867596,
+        0.6200831592846867
+      ],
+      "C(permutation)[T.2]": [
+        -0.20558811494329493,
+        0.441352221708931
+      ],
+      "C(permutation)[T.3]": [
+        -0.20176429047712421,
+        0.42005972419190607
+      ],
+      "C(dataset)[T.longmemeval]": [
+        -2.1523975915909466,
+        0.23012657495861466
+      ],
+      "C(dataset)[T.longmemeval_m]": [
+        -2.70805177088714,
+        1.0183722465739906
+      ],
+      "semantic_count": [
+        -0.1584926613393467,
+        -0.046143847175642044
+      ],
+      "semantic_count:C(dataset)[T.longmemeval]": [
+        -0.2533073477398803,
+        0.1385432646595414
+      ],
+      "semantic_count:C(dataset)[T.longmemeval_m]": [
+        -0.07843260770717064,
+        0.3684735205485719
+      ]
+    }
+  },
+  "api_key_persisted": false
+}

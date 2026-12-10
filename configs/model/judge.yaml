@@ -1,0 +1,14 @@
+# Frozen judge manifest. `revision` documents the exact snapshot the
+# experiments used. Override the endpoint with CCG_NDD_JUDGE_ENDPOINT.
+role: judge
+model_id: mistralai/Ministral-8B-Instruct-2410
+fallback_model_ids:
+  - THUDM/glm-4-9b-chat
+revision: 2f494a194c5b980dfb9772cb92d26cbb671fce5a
+local_path: models/hub/mistralai--Ministral-8B-Instruct-2410
+endpoint: http://127.0.0.1:8002/v1
+served_model_name: mistralai/Ministral-8B-Instruct-2410
+temperature: 0
+top_p: 1
+seed: 13
+max_num_seqs: 64

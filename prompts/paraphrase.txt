@@ -1,0 +1,3 @@
+Paraphrase the question, preserving meaning, entities, and time references exactly.
+Question: {q}  → one paraphrase, no answer.
+

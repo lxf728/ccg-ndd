@@ -1,0 +1,208 @@
+{
+  "protocol_version": "suite-similarity-contrast-open-v1",
+  "protocol_hash": "97edfe322121fca11af0be16891f0718b4fb3827ad55b4d78151772eb9200a67",
+  "manifest_sha256": "5f8ae31f7999a2d100ee61effaa03926bb97918c4041e1e7fdb17a6c8cecf8a5",
+  "models": {
+    "reader": "Qwen/Qwen3-8B",
+    "judge": "mistralai/Ministral-8B-Instruct-2410"
+  },
+  "n_cases": 300,
+  "n_complete": 300,
+  "arm_accuracy": {
+    "confusers": {
+      "n": 300,
+      "correct": 36,
+      "accuracy": 0.12,
+      "wilson95": [
+        0.0879508443036389,
+        0.16165781382701605
+      ],
+      "skipped": 0
+    },
+    "placeholders": {
+      "n": 300,
+      "correct": 235,
+      "accuracy": 0.7833333333333333,
+      "wilson95": [
+        0.7332901513759227,
+        0.8262121649301679
+      ],
+      "skipped": 0
+    },
+    "unrelated_natural": {
+      "n": 300,
+      "correct": 216,
+      "accuracy": 0.72,
+      "wilson95": [
+        0.666656114789153,
+        0.7677809778720466
+      ],
+      "skipped": 0
+    },
+    "unrelated_template": {
+      "n": 300,
+      "correct": 268,
+      "accuracy": 0.8933333333333333,
+      "wilson95": [
+        0.8532967116826325,
+        0.9234241509540578
+      ],
+      "skipped": 0
+    },
+    "single_confuser": {
+      "n": 300,
+      "correct": 228,
+      "accuracy": 0.76,
+      "wilson95": [
+        0.7085788119154636,
+        0.8048468430477725
+      ],
+      "skipped": 0
+    },
+    "single_unrelated": {
+      "n": 300,
+      "correct": 229,
+      "accuracy": 0.7633333333333333,
+      "wilson95": [
+        0.7120967390716028,
+        0.8079112960834695
+      ],
+      "skipped": 0
+    },
+    "single_contradiction": {
+      "n": 291,
+      "correct": 1,
+      "accuracy": 0.003436426116838488,
+      "wilson95": [
+        0.0006068713706492129,
+        0.01920533158092609
+      ],
+      "skipped": 9
+    }
+  },
+  "primary_family_holm": {
+    "confusers_vs_unrelated_natural": {
+      "n": 300,
+      "n10": 7,
+      "n01": 187,
+      "p_exact": 1.521359597118545e-46,
+      "p_holm": 3.04271919423709e-46,
+      "holm_family_size": 5
+    },
+    "confusers_vs_unrelated_template": {
+      "n": 300,
+      "n10": 2,
+      "n01": 234,
+      "p_exact": 5.065203535950933e-67,
+      "p_holm": 2.5326017679754666e-66,
+      "holm_family_size": 5
+    },
+    "confusers_vs_placeholders": {
+      "n": 300,
+      "n10": 7,
+      "n01": 206,
+      "p_exact": 5.61656212731833e-52,
+      "p_holm": 1.684968638195499e-51,
+      "holm_family_size": 5
+    },
+    "single_confuser_vs_single_unrelated": {
+      "n": 300,
+      "n10": 53,
+      "n01": 54,
+      "p_exact": 1.0,
+      "p_holm": 1.0,
+      "holm_family_size": 5
+    },
+    "single_confuser_vs_single_contradiction": {
+      "n": 291,
+      "n10": 219,
+      "n01": 0,
+      "p_exact": 2.3738919364399497e-66,
+      "p_holm": 9.495567745759799e-66,
+      "holm_family_size": 5
+    }
+  },
+  "secondary_descriptive": {
+    "unrelated_natural_vs_placeholders": {
+      "n": 300,
+      "n10": 18,
+      "n01": 37,
+      "p_exact": 0.014453833533827731
+    },
+    "unrelated_template_vs_placeholders": {
+      "n": 300,
+      "n10": 54,
+      "n01": 21,
+      "p_exact": 0.00017630923003028782
+    },
+    "unrelated_template_vs_unrelated_natural": {
+      "n": 300,
+      "n10": 71,
+      "n01": 19,
+      "p_exact": 3.1271822773404575e-08
+    },
+    "single_contradiction_vs_placeholders": {
+      "n": 291,
+      "n10": 1,
+      "n01": 228,
+      "p_exact": 5.331983841613168e-67
+    },
+    "single_confuser_vs_confusers": {
+      "n": 300,
+      "n10": 199,
+      "n01": 7,
+      "p_exact": 5.677205882862376e-50
+    }
+  },
+  "unified_no_edit_replication": {
+    "n": 300,
+    "agree": 211,
+    "unified_accuracy": 0.35,
+    "rerun_accuracy": 0.12,
+    "mcnemar": {
+      "n": 300,
+      "n10": 79,
+      "n01": 10,
+      "p_exact": 1.87368886800412e-14
+    }
+  },
+  "wrong_answer_value_source": {
+    "confusers": {
+      "wrong": 264,
+      "confuser_year": 264,
+      "contradiction_alt": 89
+    },
+    "single_contradiction": {
+      "wrong": 290,
+      "confuser_year": 289,
+      "contradiction_alt": 290
+    },
+    "placeholders": {
+      "wrong": 65,
+      "confuser_year": 10,
+      "contradiction_alt": 2
+    },
+    "unrelated_natural": {
+      "wrong": 84,
+      "confuser_year": 22,
+      "contradiction_alt": 5
+    },
+    "single_unrelated": {
+      "wrong": 71,
+      "confuser_year": 16,
+      "contradiction_alt": 3
+    },
+    "single_confuser": {
+      "wrong": 72,
+      "confuser_year": 68,
+      "contradiction_alt": 60
+    },
+    "unrelated_template": {
+      "wrong": 32,
+      "confuser_year": 21,
+      "contradiction_alt": 6
+    }
+  },
+  "api_key_persisted": false,
+  "note": "open-weight single-pass replication; unified_no_edit_replication block is cross-reader and descriptive only"
+}

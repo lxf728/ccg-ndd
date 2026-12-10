@@ -1,0 +1,79 @@
+{
+ "protocol": "deletion-expected-loss-v1 (deterministic; evidence_map.json over full per-dataset question sets)",
+ "question_set_sizes": {
+  "LongMemEval-S": 500,
+  "LongMemEval-M": 500,
+  "LoCoMo": 1986
+ },
+ "all_225_audit_entries": {
+  "label": "all diagnosed singleton removals",
+  "n_records": 225,
+  "reused_by_at_least_one_other_question": 47,
+  "reuse_share": 0.2088888888888889,
+  "reuse_histogram": {
+   "0": 178,
+   "1": 21,
+   "2": 8,
+   "3": 7,
+   "4": 9,
+   "5": 2
+  },
+  "mean_other_questions_per_record": 0.4622222222222222,
+  "max_other_questions": 5
+ },
+ "screen_selected_44": {
+  "label": ">=4/5 + >=4/5 first-five screen",
+  "n_records": 44,
+  "reused_by_at_least_one_other_question": 7,
+  "reuse_share": 0.1590909090909091,
+  "reuse_histogram": {
+   "0": 37,
+   "1": 2,
+   "2": 2,
+   "4": 3
+  },
+  "mean_other_questions_per_record": 0.4090909090909091,
+  "max_other_questions": 4
+ },
+ "per_dataset": {
+  "LongMemEval-S": {
+   "label": "LongMemEval-S",
+   "n_records": 73,
+   "reused_by_at_least_one_other_question": 0,
+   "reuse_share": 0.0,
+   "reuse_histogram": {
+    "0": 73
+   },
+   "mean_other_questions_per_record": 0.0,
+   "max_other_questions": 0
+  },
+  "LongMemEval-M": {
+   "label": "LongMemEval-M",
+   "n_records": 61,
+   "reused_by_at_least_one_other_question": 0,
+   "reuse_share": 0.0,
+   "reuse_histogram": {
+    "0": 61
+   },
+   "mean_other_questions_per_record": 0.0,
+   "max_other_questions": 0
+  },
+  "LoCoMo": {
+   "label": "LoCoMo",
+   "n_records": 91,
+   "reused_by_at_least_one_other_question": 47,
+   "reuse_share": 0.5164835164835165,
+   "reuse_histogram": {
+    "0": 44,
+    "1": 21,
+    "2": 8,
+    "3": 7,
+    "4": 9,
+    "5": 2
+   },
+   "mean_other_questions_per_record": 1.1428571428571428,
+   "max_other_questions": 5
+  }
+ },
+ "note": "Reuse counts are lower bounds on future need: benchmark question sets are a finite sample of the queries a store must keep serving. The preservation extension estimates the conditional damage when a deleted record is needed (deletion preserves 26.7% of probes); expected benchmark loss per deletion = reuse count x (1 - 0.267) under that conditional estimate."
+}

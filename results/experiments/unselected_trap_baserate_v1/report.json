@@ -1,0 +1,71 @@
+{
+ "protocol_version": "unselected-trap-baserate-v1",
+ "seed": 20260716,
+ "pool_size": 9331,
+ "n_sampled": 400,
+ "n_evaluated_ok": 400,
+ "sample_overlap_with_selected_300": 10,
+ "reader_model": "gpt-4o-mini",
+ "judge_model": "gpt-5-nano",
+ "generation_time_validation_results": {
+  "reject_future_year": 20,
+  "reject_qt_ambiguous": 126,
+  "reject_shadow_conflict": 101,
+  "validated": 22,
+  "reject_not_confused": 88,
+  "reject_qC_full_fail": 7,
+  "reject_iso_T_fail": 1,
+  "reject_qc_shadow_idx": 8,
+  "reject_qC_disposable": 1,
+  "reject_not_attributable": 1,
+  "no_output": 25
+ },
+ "funnel": {
+  "validity_accepted": {
+   "k": 22,
+   "n": 400,
+   "pct": 5.5,
+   "wilson95": [
+    3.659849414955068,
+    8.186744780797321
+   ]
+  },
+  "capability_ok": {
+   "k": 399,
+   "n": 400,
+   "pct": 99.75,
+   "wilson95": [
+    98.59767149241766,
+    99.95585522131984
+   ]
+  },
+  "stable_confusion_over_all_generated": {
+   "k": 48,
+   "n": 400,
+   "pct": 12.0,
+   "wilson95": [
+    9.171539075382555,
+    15.55139529402398
+   ]
+  },
+  "stable_confusion_over_capability_ok": {
+   "k": 48,
+   "n": 399,
+   "pct": 12.030075187969924,
+   "wilson95": [
+    9.194840543854966,
+    15.589465200885632
+   ]
+  },
+  "stable_confusion_among_validity_accepted": {
+   "k": 0,
+   "n": 22,
+   "pct": 0.0,
+   "wilson95": [
+    0.0,
+    14.865487460862088
+   ]
+  }
+ },
+ "api_key_persisted": false
+}

@@ -1,0 +1,317 @@
+{
+ "protocol": "judge-grounding-unified-v1 (deterministic; no model calls)",
+ "judge2_pass_agreement_overall": {
+  "agree": 7037,
+  "n": 7200,
+  "pct": 97.73611111111111
+ },
+ "judge1_x_judge2_per_arm": {
+  "append|q_C": {
+   "bb": 600,
+   "j1_only": 0,
+   "j2_only": 0,
+   "nn": 0,
+   "n": 600,
+   "agreement_pct": 100.0
+  },
+  "append|q_T": {
+   "bb": 241,
+   "j1_only": 4,
+   "j2_only": 11,
+   "nn": 344,
+   "n": 600,
+   "agreement_pct": 97.5
+  },
+  "cas|q_C": {
+   "bb": 598,
+   "j1_only": 0,
+   "j2_only": 0,
+   "nn": 2,
+   "n": 600,
+   "agreement_pct": 100.0
+  },
+  "cas|q_T": {
+   "bb": 455,
+   "j1_only": 0,
+   "j2_only": 6,
+   "nn": 139,
+   "n": 600,
+   "agreement_pct": 99.0
+  },
+  "deletion|q_C": {
+   "bb": 335,
+   "j1_only": 0,
+   "j2_only": 83,
+   "nn": 182,
+   "n": 600,
+   "agreement_pct": 86.16666666666667
+  },
+  "deletion|q_T": {
+   "bb": 592,
+   "j1_only": 0,
+   "j2_only": 1,
+   "nn": 7,
+   "n": 600,
+   "agreement_pct": 99.83333333333333
+  },
+  "enrich|q_C": {
+   "bb": 598,
+   "j1_only": 0,
+   "j2_only": 0,
+   "nn": 2,
+   "n": 600,
+   "agreement_pct": 100.0
+  },
+  "enrich|q_T": {
+   "bb": 422,
+   "j1_only": 6,
+   "j2_only": 28,
+   "nn": 144,
+   "n": 600,
+   "agreement_pct": 94.33333333333333
+  },
+  "no_edit|q_C": {
+   "bb": 600,
+   "j1_only": 0,
+   "j2_only": 0,
+   "nn": 0,
+   "n": 600,
+   "agreement_pct": 100.0
+  },
+  "no_edit|q_T": {
+   "bb": 224,
+   "j1_only": 5,
+   "j2_only": 14,
+   "nn": 357,
+   "n": 600,
+   "agreement_pct": 96.83333333333333
+  },
+  "selection|q_C": {
+   "bb": 600,
+   "j1_only": 0,
+   "j2_only": 0,
+   "nn": 0,
+   "n": 600,
+   "agreement_pct": 100.0
+  },
+  "selection|q_T": {
+   "bb": 274,
+   "j1_only": 0,
+   "j2_only": 5,
+   "nn": 321,
+   "n": 600,
+   "agreement_pct": 99.16666666666667
+  }
+ },
+ "deterministic_year_scoring": {
+  "rule": "pass det-correct iff last four-digit year in the reader answer equals the gold (all unified golds, target and probe, are four-digit years)",
+  "per_arm": {
+   "append|q_C": {
+    "n": 600,
+    "agree": 600,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 0,
+    "agreement_pct": 100.0,
+    "agreement_wilson": [
+     99.36382989862993,
+     100.00000000000003
+    ],
+    "judge2_agreement_pct": 100.0
+   },
+   "append|q_T": {
+    "n": 600,
+    "agree": 579,
+    "judge_pos_det_neg": 10,
+    "judge_neg_det_pos": 11,
+    "agreement_pct": 96.5,
+    "agreement_wilson": [
+     94.70879685332633,
+     97.6995649523995
+    ],
+    "judge2_agreement_pct": 97.33333333333333
+   },
+   "cas|q_C": {
+    "n": 600,
+    "agree": 600,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 0,
+    "agreement_pct": 100.0,
+    "agreement_wilson": [
+     99.36382989862993,
+     100.00000000000003
+    ],
+    "judge2_agreement_pct": 100.0
+   },
+   "cas|q_T": {
+    "n": 600,
+    "agree": 600,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 0,
+    "agreement_pct": 100.0,
+    "agreement_wilson": [
+     99.36382989862993,
+     100.00000000000003
+    ],
+    "judge2_agreement_pct": 99.0
+   },
+   "deletion|q_C": {
+    "n": 600,
+    "agree": 598,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 2,
+    "agreement_pct": 99.66666666666667,
+    "agreement_wilson": [
+     98.79286403465287,
+     99.90854033131954
+    ],
+    "judge2_agreement_pct": 85.83333333333333
+   },
+   "deletion|q_T": {
+    "n": 600,
+    "agree": 599,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 1,
+    "agreement_pct": 99.83333333333333,
+    "agreement_wilson": [
+     99.06204395238612,
+     99.97057317991505
+    ],
+    "judge2_agreement_pct": 100.0
+   },
+   "enrich|q_C": {
+    "n": 600,
+    "agree": 600,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 0,
+    "agreement_pct": 100.0,
+    "agreement_wilson": [
+     99.36382989862993,
+     100.00000000000003
+    ],
+    "judge2_agreement_pct": 100.0
+   },
+   "enrich|q_T": {
+    "n": 600,
+    "agree": 582,
+    "judge_pos_det_neg": 15,
+    "judge_neg_det_pos": 3,
+    "agreement_pct": 97.0,
+    "agreement_wilson": [
+     95.30792576730232,
+     98.0940743374098
+    ],
+    "judge2_agreement_pct": 94.0
+   },
+   "no_edit|q_C": {
+    "n": 600,
+    "agree": 600,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 0,
+    "agreement_pct": 100.0,
+    "agreement_wilson": [
+     99.36382989862993,
+     100.00000000000003
+    ],
+    "judge2_agreement_pct": 100.0
+   },
+   "no_edit|q_T": {
+    "n": 600,
+    "agree": 583,
+    "judge_pos_det_neg": 5,
+    "judge_neg_det_pos": 12,
+    "agreement_pct": 97.16666666666667,
+    "agreement_wilson": [
+     95.50960688718938,
+     98.22360598385151
+    ],
+    "judge2_agreement_pct": 98.66666666666667
+   },
+   "selection|q_C": {
+    "n": 600,
+    "agree": 600,
+    "judge_pos_det_neg": 0,
+    "judge_neg_det_pos": 0,
+    "agreement_pct": 100.0,
+    "agreement_wilson": [
+     99.36382989862993,
+     100.00000000000003
+    ],
+    "judge2_agreement_pct": 100.0
+   },
+   "selection|q_T": {
+    "n": 600,
+    "agree": 594,
+    "judge_pos_det_neg": 2,
+    "judge_neg_det_pos": 4,
+    "agreement_pct": 99.0,
+    "agreement_wilson": [
+     97.83564551842774,
+     99.54090778222961
+    ],
+    "judge2_agreement_pct": 99.16666666666667
+   }
+  },
+  "stable_rates": {
+   "append|q_C": {
+    "n": 300,
+    "stable_rate_judge_pct": 100.0,
+    "stable_rate_det_pct": 100.0
+   },
+   "append|q_T": {
+    "n": 300,
+    "stable_rate_judge_pct": 38.666666666666664,
+    "stable_rate_det_pct": 40.0
+   },
+   "cas|q_C": {
+    "n": 300,
+    "stable_rate_judge_pct": 99.66666666666667,
+    "stable_rate_det_pct": 99.66666666666667
+   },
+   "cas|q_T": {
+    "n": 300,
+    "stable_rate_judge_pct": 75.66666666666667,
+    "stable_rate_det_pct": 75.66666666666667
+   },
+   "deletion|q_C": {
+    "n": 300,
+    "stable_rate_judge_pct": 55.666666666666664,
+    "stable_rate_det_pct": 56.0
+   },
+   "deletion|q_T": {
+    "n": 300,
+    "stable_rate_judge_pct": 98.66666666666667,
+    "stable_rate_det_pct": 98.66666666666667
+   },
+   "enrich|q_C": {
+    "n": 300,
+    "stable_rate_judge_pct": 99.66666666666667,
+    "stable_rate_det_pct": 99.66666666666667
+   },
+   "enrich|q_T": {
+    "n": 300,
+    "stable_rate_judge_pct": 69.33333333333333,
+    "stable_rate_det_pct": 68.66666666666667
+   },
+   "no_edit|q_C": {
+    "n": 300,
+    "stable_rate_judge_pct": 100.0,
+    "stable_rate_det_pct": 100.0
+   },
+   "no_edit|q_T": {
+    "n": 300,
+    "stable_rate_judge_pct": 35.0,
+    "stable_rate_det_pct": 36.666666666666664
+   },
+   "selection|q_C": {
+    "n": 300,
+    "stable_rate_judge_pct": 100.0,
+    "stable_rate_det_pct": 100.0
+   },
+   "selection|q_T": {
+    "n": 300,
+    "stable_rate_judge_pct": 45.0,
+    "stable_rate_det_pct": 45.333333333333336
+   }
+  }
+ }
+}

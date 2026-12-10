@@ -1,0 +1,26 @@
+{
+ "protocol": "fixed-budget-competitor-type-v1 (perm-0 blocks; reader gemini-2.5-flash under the outage deviation; rendering token-exact-verified at k=0/k=8 vs stored run)",
+ "n_paired_blocks": 96,
+ "competing_8": {
+  "k": 72,
+  "n": 96,
+  "rate": 0.75
+ },
+ "noncompeting_8": {
+  "k": 75,
+  "n": 96,
+  "rate": 0.78125
+ },
+ "paired_discordant_noncompeting_only_vs_competing_only": [
+  12,
+  9
+ ],
+ "exact_mcnemar_p": 0.6636238098144531,
+ "context_original_reader_same_blocks": {
+  "placeholders_k0": 0.9167,
+  "competing_k8": 0.7708
+ },
+ "noncompeting_source": "whitespace-token-matched records from other haystacks, CRC32-stable pick, truncated to slot budget",
+ "conclusion": "Most of the fixed-budget drop persists with certified non-competing real records; competition-specific increment ~3 points, not significant at n=96.",
+ "api_key_persisted": false
+}

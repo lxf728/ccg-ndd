@@ -1,0 +1,322 @@
+{
+ "year_baseline": {
+  "n_generated": 60,
+  "capability_ok": 59,
+  "confused": 55,
+  "confusion_rate": 0.9322,
+  "substitution": {
+   "k": 55,
+   "n": 55,
+   "rate": 1.0
+  },
+  "decision_share_mean": 0.975,
+  "decision_argmax_rate": 0.9818,
+  "gold_len_tokens_mean": 4.0,
+  "forced_recovery": {
+   "k": 52,
+   "n": 55,
+   "rate": 0.9455
+  },
+  "two_horse_mass_mean": 0.9997
+ },
+ "name": {
+  "n_generated": 148,
+  "capability_ok": 148,
+  "confused": 10,
+  "confusion_rate": 0.0676,
+  "substitution": {
+   "k": 10,
+   "n": 10,
+   "rate": 1.0
+  },
+  "decision_share_mean": 0.9667,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 3.6,
+  "forced_recovery": {
+   "k": 9,
+   "n": 10,
+   "rate": 0.9
+  },
+  "two_horse_mass_mean": 0.96
+ },
+ "location": {
+  "n_generated": 150,
+  "capability_ok": 144,
+  "confused": 18,
+  "confusion_rate": 0.125,
+  "substitution": {
+   "k": 16,
+   "n": 18,
+   "rate": 0.8889
+  },
+  "decision_share_mean": 0.952,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 4.44,
+  "forced_recovery": {
+   "k": 17,
+   "n": 18,
+   "rate": 0.9444
+  },
+  "two_horse_mass_mean": 0.8356
+ },
+ "phrase": {
+  "n_generated": 149,
+  "capability_ok": 137,
+  "confused": 62,
+  "confusion_rate": 0.4526,
+  "substitution": {
+   "k": 56,
+   "n": 62,
+   "rate": 0.9032
+  },
+  "decision_share_mean": 0.9097,
+  "decision_argmax_rate": 0.9355,
+  "gold_len_tokens_mean": 6.95,
+  "forced_recovery": {
+   "k": 58,
+   "n": 62,
+   "rate": 0.9355
+  },
+  "two_horse_mass_mean": 0.8041
+ },
+ "multihop": {
+  "n_generated": 150,
+  "capability_ok": 119,
+  "confused": 45,
+  "confusion_rate": 0.3782,
+  "substitution": {
+   "k": 36,
+   "n": 45,
+   "rate": 0.8
+  },
+  "decision_share_mean": 0.9152,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 4.98,
+  "forced_recovery": {
+   "k": 40,
+   "n": 45,
+   "rate": 0.8889
+  },
+  "two_horse_mass_mean": 0.7957
+ },
+ "zh": {
+  "n_generated": 150,
+  "capability_ok": 148,
+  "confused": 31,
+  "confusion_rate": 0.2095,
+  "substitution": {
+   "k": 28,
+   "n": 31,
+   "rate": 0.9032
+  },
+  "decision_share_mean": 0.9361,
+  "decision_argmax_rate": 0.9355,
+  "gold_len_tokens_mean": 3.52,
+  "forced_recovery": {
+   "k": 28,
+   "n": 31,
+   "rate": 0.9032
+  },
+  "two_horse_mass_mean": 0.9053
+ },
+ "name_v1": {
+  "n_generated": 60,
+  "capability_ok": 60,
+  "confused": 0,
+  "confusion_rate": 0.0,
+  "substitution": {
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "decision_share_mean": null,
+  "decision_argmax_rate": null,
+  "gold_len_tokens_mean": null,
+  "forced_recovery": {
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "two_horse_mass_mean": null
+ },
+ "name_v2": {
+  "n_generated": 88,
+  "capability_ok": 88,
+  "confused": 10,
+  "confusion_rate": 0.1136,
+  "substitution": {
+   "k": 10,
+   "n": 10,
+   "rate": 1.0
+  },
+  "decision_share_mean": 0.9667,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 3.6,
+  "forced_recovery": {
+   "k": 9,
+   "n": 10,
+   "rate": 0.9
+  },
+  "two_horse_mass_mean": 0.96
+ },
+ "location_v1": {
+  "n_generated": 60,
+  "capability_ok": 58,
+  "confused": 0,
+  "confusion_rate": 0.0,
+  "substitution": {
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "decision_share_mean": null,
+  "decision_argmax_rate": null,
+  "gold_len_tokens_mean": null,
+  "forced_recovery": {
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "two_horse_mass_mean": null
+ },
+ "location_v2": {
+  "n_generated": 90,
+  "capability_ok": 86,
+  "confused": 18,
+  "confusion_rate": 0.2093,
+  "substitution": {
+   "k": 16,
+   "n": 18,
+   "rate": 0.8889
+  },
+  "decision_share_mean": 0.952,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 4.44,
+  "forced_recovery": {
+   "k": 17,
+   "n": 18,
+   "rate": 0.9444
+  },
+  "two_horse_mass_mean": 0.8356
+ },
+ "phrase_v1": {
+  "n_generated": 59,
+  "capability_ok": 55,
+  "confused": 9,
+  "confusion_rate": 0.1636,
+  "substitution": {
+   "k": 7,
+   "n": 9,
+   "rate": 0.7778
+  },
+  "decision_share_mean": 0.8792,
+  "decision_argmax_rate": 0.8889,
+  "gold_len_tokens_mean": 7.78,
+  "forced_recovery": {
+   "k": 7,
+   "n": 9,
+   "rate": 0.7778
+  },
+  "two_horse_mass_mean": 0.9729
+ },
+ "phrase_v2": {
+  "n_generated": 90,
+  "capability_ok": 82,
+  "confused": 53,
+  "confusion_rate": 0.6463,
+  "substitution": {
+   "k": 49,
+   "n": 53,
+   "rate": 0.9245
+  },
+  "decision_share_mean": 0.9148,
+  "decision_argmax_rate": 0.9434,
+  "gold_len_tokens_mean": 6.81,
+  "forced_recovery": {
+   "k": 51,
+   "n": 53,
+   "rate": 0.9623
+  },
+  "two_horse_mass_mean": 0.7754
+ },
+ "multihop_v1": {
+  "n_generated": 60,
+  "capability_ok": 59,
+  "confused": 0,
+  "confusion_rate": 0.0,
+  "substitution": {
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "decision_share_mean": null,
+  "decision_argmax_rate": null,
+  "gold_len_tokens_mean": null,
+  "forced_recovery": {
+   "k": 0,
+   "n": 0,
+   "rate": null
+  },
+  "two_horse_mass_mean": null
+ },
+ "multihop_v2": {
+  "n_generated": 90,
+  "capability_ok": 60,
+  "confused": 45,
+  "confusion_rate": 0.75,
+  "substitution": {
+   "k": 36,
+   "n": 45,
+   "rate": 0.8
+  },
+  "decision_share_mean": 0.9152,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 4.98,
+  "forced_recovery": {
+   "k": 40,
+   "n": 45,
+   "rate": 0.8889
+  },
+  "two_horse_mass_mean": 0.7957
+ },
+ "zh_v1": {
+  "n_generated": 60,
+  "capability_ok": 60,
+  "confused": 7,
+  "confusion_rate": 0.1167,
+  "substitution": {
+   "k": 6,
+   "n": 7,
+   "rate": 0.8571
+  },
+  "decision_share_mean": 1.0,
+  "decision_argmax_rate": 1.0,
+  "gold_len_tokens_mean": 2.43,
+  "forced_recovery": {
+   "k": 7,
+   "n": 7,
+   "rate": 1.0
+  },
+  "two_horse_mass_mean": 0.9104
+ },
+ "zh_v2": {
+  "n_generated": 90,
+  "capability_ok": 88,
+  "confused": 24,
+  "confusion_rate": 0.2727,
+  "substitution": {
+   "k": 22,
+   "n": 24,
+   "rate": 0.9167
+  },
+  "decision_share_mean": 0.9174,
+  "decision_argmax_rate": 0.9167,
+  "gold_len_tokens_mean": 3.83,
+  "forced_recovery": {
+   "k": 21,
+   "n": 24,
+   "rate": 0.875
+  },
+  "two_horse_mass_mean": 0.9038
+ }
+}

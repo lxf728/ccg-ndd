@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0",
+  "analysis_note": "Deterministic reconstruction; no model or network calls.",
+  "audit_call_cost": {
+    "scope": "Completed natural retrieval-breadth audit; smoke checks excluded.",
+    "counting_rule": "Each capability, full-context, or removal test is one reader call and one judge call. Counts reconstruct early stopping and the recorded confuser position for each of the two passes.",
+    "audit_rows": 8384,
+    "reader_calls_lower": 32121,
+    "reader_calls_upper": 42568,
+    "judge_calls_lower": 32121,
+    "judge_calls_upper": 42568,
+    "reader_plus_judge_calls_lower": 64242,
+    "reader_plus_judge_calls_upper": 85136,
+    "mean_reader_calls_per_row_lower": 3.8312261450381677,
+    "mean_reader_calls_per_row_upper": 5.077290076335878,
+    "latency_seconds": null,
+    "monetary_cost": null,
+    "missing_cost_note": "Historical runs do not log provider-normalized latency, billed tokens, or contemporaneous prices, so dollar and latency estimates are not recoverable.",
+    "by_dataset": {
+      "longmemeval": {
+        "label": "LongMemEval-S",
+        "audit_rows": 1132,
+        "rows_with_exact_call_count": 1106,
+        "reader_calls_lower": 5948,
+        "reader_calls_upper": 6621,
+        "judge_calls_lower": 5948,
+        "judge_calls_upper": 6621,
+        "reader_plus_judge_calls_lower": 11896,
+        "reader_plus_judge_calls_upper": 13242,
+        "mean_reader_calls_per_row_lower": 5.254416961130742,
+        "mean_reader_calls_per_row_upper": 5.848939929328622,
+        "max_reader_calls_upper_for_one_row": 103,
+        "by_K": {
+          "5": {
+            "rows": 283,
+            "reader_calls_lower": 855,
+            "reader_calls_upper": 866,
+            "mean_reader_calls_per_row_lower": 3.021201413427562,
+            "mean_reader_calls_per_row_upper": 3.060070671378092
+          },
+          "10": {
+            "rows": 283,
+            "reader_calls_lower": 1073,
+            "reader_calls_upper": 1112,
+            "mean_reader_calls_per_row_lower": 3.791519434628975,
+            "mean_reader_calls_per_row_upper": 3.929328621908127
+          },
+          "20": {
+            "rows": 283,
+            "reader_calls_lower": 1460,
+            "reader_calls_upper": 1603,
+            "mean_reader_calls_per_row_lower": 5.159010600706714,
+            "mean_reader_calls_per_row_upper": 5.6643109540636045
+          },
+          "50": {
+            "rows": 283,
+            "reader_calls_lower": 2560,
+            "reader_calls_upper": 3040,
+            "mean_reader_calls_per_row_lower": 9.045936395759718,
+            "mean_reader_calls_per_row_upper": 10.742049469964664
+          }
+        },
+        "by_final_label": {
+          "capability_failure": {
+            "rows": 467,
+            "reader_calls_lower": 1118,
+            "reader_calls_upper": 1337,
+            "mean_reader_calls_per_row_lower": 2.394004282655246,
+            "mean_reader_calls_per_row_upper": 2.862955032119914
+          },
+          "confusion": {
+            "rows": 104,
+            "reader_calls_lower": 2669,
+            "reader_calls_upper": 2669,
+            "mean_reader_calls_per_row_lower": 25.66346153846154,
+            "mean_reader_calls_per_row_upper": 25.66346153846154
+          },
+          "no_failure": {
+            "rows": 505,
+            "reader_calls_lower": 2161,
+            "reader_calls_upper": 2615,
+            "mean_reader_calls_per_row_lower": 4.2792079207920795,
+            "mean_reader_calls_per_row_upper": 5.178217821782178
+          },
+          "retrieval_failure": {
+            "rows": 56,
+            "reader_calls_lower": 0,
+            "reader_calls_upper": 0,
+            "mean_reader_calls_per_row_lower": 0.0,
+            "mean_reader_calls_per_row_upper": 0.0
+          }
+        },
+        "sources": {
+          "perrow": "results/longterm/kgrowth_glite_nano_2run/longmemeval_perrow.jsonl",
+          "perrow_sha256": "027a1583fddd83fb1fd623a7962811cf985b14436995bc0d81f616b03dee6e30",
+          "contexts": "results/longterm/_ctx_cache_v2/longmemeval.jsonl",
+          "contexts_sha256": "b6bea26697e1da965c18eaef8c7842299415cd3c6671b97ed3f9b28dc7a49a9c"
+        }
+      },
+      "longmemeval_m": {
+        "label": "LongMemEval-M",
+        "audit_rows": 1128,
+        "rows_with_exact_call_count": 1097,
+        "reader_calls_lower": 4637,
+        "reader_calls_upper": 5819,
+        "judge_calls_lower": 4637,
+        "judge_calls_upper": 5819,
+        "reader_plus_judge_calls_lower": 9274,
+        "reader_plus_judge_calls_upper": 11638,
+        "mean_reader_calls_per_row_lower": 4.11081560283688,
+        "mean_reader_calls_per_row_upper": 5.158687943262412,
+        "max_reader_calls_upper_for_one_row": 104,
+        "by_K": {
+          "5": {
+            "rows": 282,
+            "reader_calls_lower": 713,
+            "reader_calls_upper": 721,
+            "mean_reader_calls_per_row_lower": 2.528368794326241,
+            "mean_reader_calls_per_row_upper": 2.5567375886524824
+          },
+          "10": {
+            "rows": 282,
+            "reader_calls_lower": 893,
+            "reader_calls_upper": 953,
+            "mean_reader_calls_per_row_lower": 3.1666666666666665,
+            "mean_reader_calls_per_row_upper": 3.379432624113475
+          },
+          "20": {
+            "rows": 282,
+            "reader_calls_lower": 1208,
+            "reader_calls_upper": 1420,
+            "mean_reader_calls_per_row_lower": 4.283687943262412,
+            "mean_reader_calls_per_row_upper": 5.035460992907802
+          },
+          "50": {
+            "rows": 282,
+            "reader_calls_lower": 1823,
+            "reader_calls_upper": 2725,
+            "mean_reader_calls_per_row_lower": 6.464539007092198,
+            "mean_reader_calls_per_row_upper": 9.663120567375886
+          }
+        },
+        "by_final_label": {
+          "capability_failure": {
+            "rows": 401,
+            "reader_calls_lower": 930,
+            "reader_calls_upper": 1154,
+            "mean_reader_calls_per_row_lower": 2.319201995012469,
+            "mean_reader_calls_per_row_upper": 2.8778054862842892
+          },
+          "confusion": {
+            "rows": 88,
+            "reader_calls_lower": 1717,
+            "reader_calls_upper": 2291,
+            "mean_reader_calls_per_row_lower": 19.511363636363637,
+            "mean_reader_calls_per_row_upper": 26.03409090909091
+          },
+          "no_failure": {
+            "rows": 469,
+            "reader_calls_lower": 1990,
+            "reader_calls_upper": 2374,
+            "mean_reader_calls_per_row_lower": 4.243070362473348,
+            "mean_reader_calls_per_row_upper": 5.061833688699361
+          },
+          "retrieval_failure": {
+            "rows": 170,
+            "reader_calls_lower": 0,
+            "reader_calls_upper": 0,
+            "mean_reader_calls_per_row_lower": 0.0,
+            "mean_reader_calls_per_row_upper": 0.0
+          }
+        },
+        "sources": {
+          "perrow": "results/longterm/kgrowth_glite_nano_2run/longmemeval_m_perrow.jsonl",
+          "perrow_sha256": "5c489bd8b54ae87c3b018f49cd9b860e30ff2638f4d6149403f7791eeef6c67a",
+          "contexts": "results/longterm/_ctx_cache_v2/longmemeval_m.jsonl",
+          "contexts_sha256": "2f3c84491faefb162fce8732bf1a30441d4c3973b875e9cd7f9fead7a9582982"
+        }
+      },
+      "locomo": {
+        "label": "LoCoMo",
+        "audit_rows": 6124,
+        "rows_with_exact_call_count": 5861,
+        "reader_calls_lower": 21536,
+        "reader_calls_upper": 30128,
+        "judge_calls_lower": 21536,
+        "judge_calls_upper": 30128,
+        "reader_plus_judge_calls_lower": 43072,
+        "reader_plus_judge_calls_upper": 60256,
+        "mean_reader_calls_per_row_lower": 3.5166557805355976,
+        "mean_reader_calls_per_row_upper": 4.919660352710647,
+        "max_reader_calls_upper_for_one_row": 104,
+        "by_K": {
+          "5": {
+            "rows": 1531,
+            "reader_calls_lower": 3791,
+            "reader_calls_upper": 3994,
+            "mean_reader_calls_per_row_lower": 2.4761593729588505,
+            "mean_reader_calls_per_row_upper": 2.6087524493794905
+          },
+          "10": {
+            "rows": 1531,
+            "reader_calls_lower": 4397,
+            "reader_calls_upper": 5064,
+            "mean_reader_calls_per_row_lower": 2.8719790986283473,
+            "mean_reader_calls_per_row_upper": 3.3076420640104507
+          },
+          "20": {
+            "rows": 1531,
+            "reader_calls_lower": 5328,
+            "reader_calls_upper": 7035,
+            "mean_reader_calls_per_row_lower": 3.4800783801436967,
+            "mean_reader_calls_per_row_upper": 4.595035924232528
+          },
+          "50": {
+            "rows": 1531,
+            "reader_calls_lower": 8020,
+            "reader_calls_upper": 14035,
+            "mean_reader_calls_per_row_lower": 5.238406270411495,
+            "mean_reader_calls_per_row_upper": 9.167210973220117
+          }
+        },
+        "by_final_label": {
+          "capability_failure": {
+            "rows": 2185,
+            "reader_calls_lower": 5214,
+            "reader_calls_upper": 7040,
+            "mean_reader_calls_per_row_lower": 2.3862700228832954,
+            "mean_reader_calls_per_row_upper": 3.2219679633867275
+          },
+          "confusion": {
+            "rows": 278,
+            "reader_calls_lower": 5245,
+            "reader_calls_upper": 10485,
+            "mean_reader_calls_per_row_lower": 18.866906474820144,
+            "mean_reader_calls_per_row_upper": 37.71582733812949
+          },
+          "no_failure": {
+            "rows": 2669,
+            "reader_calls_lower": 11077,
+            "reader_calls_upper": 12603,
+            "mean_reader_calls_per_row_lower": 4.150243536905208,
+            "mean_reader_calls_per_row_upper": 4.721993255901086
+          },
+          "retrieval_failure": {
+            "rows": 992,
+            "reader_calls_lower": 0,
+            "reader_calls_upper": 0,
+            "mean_reader_calls_per_row_lower": 0.0,
+            "mean_reader_calls_per_row_upper": 0.0
+          }
+        },
+        "sources": {
+          "perrow": "results/longterm/kgrowth_glite_nano_2run/locomo_perrow.jsonl",
+          "perrow_sha256": "f8fd474fe6629e5d5c9a3f1c4b0625bb65e337a23adb36e0ee04670901c9ef91",
+          "contexts": "results/longterm/_ctx_cache_v2/locomo.jsonl",
+          "contexts_sha256": "9c2f72d7e59edb8863599efb469a02c08b1bcc9c2dc8ff5d9db08d6edb740d5a"
+        }
+      }
+    }
+  },
+  "evidence_provenance": {
+    "longmemeval": {
+      "label": "LongMemEval-S",
+      "annotation_origin": "Benchmark answer_session_ids plus per-turn has_answer flags; deterministically mapped to session/round chunks.",
+      "model_inference_used": false,
+      "non_abstention_queries": 470,
+      "unmapped_non_abstention": 0,
+      "unmapped_fraction": 0.0,
+      "mapped_evidence_chunks": {
+        "min": 1,
+        "mean": 5.402922755741128,
+        "median": 5,
+        "max": 22
+      },
+      "mapping_risk": "Benchmark annotations are deterministically projected to chunk IDs; incorrect or incomplete benchmark annotations and chunk-boundary projection can still affect retrieval and capability gates.",
+      "sources": {
+        "evidence_map": "data/longmemeval/processed/evidence_map.json",
+        "evidence_map_sha256": "6072544d9a29aecb08358a22b66d1af2400270bfd0f683f3639718375234fc38",
+        "store_stats": "data/longmemeval/processed/store_stats.json",
+        "store_stats_sha256": "c1cfb8fab2ff420ecf8f76eae878f16dc05e1158152fd6bd0190d74827a3e90d"
+      }
+    },
+    "longmemeval_m": {
+      "label": "LongMemEval-M",
+      "annotation_origin": "Benchmark answer_session_ids plus per-turn has_answer flags; deterministically mapped to session/round chunks.",
+      "model_inference_used": false,
+      "non_abstention_queries": 470,
+      "unmapped_non_abstention": 0,
+      "unmapped_fraction": 0.0,
+      "mapped_evidence_chunks": {
+        "min": 1,
+        "mean": 4.960334029227558,
+        "median": 5,
+        "max": 19
+      },
+      "mapping_risk": "Benchmark annotations are deterministically projected to chunk IDs; incorrect or incomplete benchmark annotations and chunk-boundary projection can still affect retrieval and capability gates.",
+      "sources": {
+        "evidence_map": "data/longmemeval_m/processed/evidence_map.json",
+        "evidence_map_sha256": "554fec1381394336dfd26e9a1b48f0b769f92fba94ddb3a8192a0613d6adb71f",
+        "store_stats": "data/longmemeval_m/processed/store_stats.json",
+        "store_stats_sha256": "d71d736121b384dbda2456708ae103b4a2ebed57960bdb4a59ed2f74a8ad560d"
+      }
+    },
+    "locomo": {
+      "label": "LoCoMo",
+      "annotation_origin": "Benchmark QA dialogue evidence identifiers; deterministically matched to stored source_ids.",
+      "model_inference_used": false,
+      "non_abstention_queries": 1540,
+      "unmapped_non_abstention": 9,
+      "unmapped_fraction": 0.005844155844155844,
+      "mapped_evidence_chunks": {
+        "min": 1,
+        "mean": 1.4051593323216995,
+        "median": 1,
+        "max": 19
+      },
+      "mapping_risk": "Benchmark annotations are deterministically projected to chunk IDs; incorrect or incomplete benchmark annotations and chunk-boundary projection can still affect retrieval and capability gates.",
+      "sources": {
+        "evidence_map": "data/locomo/processed/evidence_map.json",
+        "evidence_map_sha256": "e6efc58d91ddc63d41597950666a2acb100479cd7ba7f3586d688780f0bc3e1e",
+        "store_stats": "data/locomo/processed/store_stats.json",
+        "store_stats_sha256": "31bc062f58a23e854ce98df60dc2408849bae91d5f2a697495690c6b730ae2e9"
+      }
+    }
+  },
+  "privacy_surface_proxies": {
+    "scope": "Unique exact source variants in the 268-row matched natural sensitivity cohort, excluding every row exposed to a wrong-source rewrite.",
+    "n_exact_source_variants": 4607,
+    "character_length_ratio_rewrite_over_original": {
+      "mean": 1.0331307411041033,
+      "median": 1.005868544600939,
+      "p90": 1.1029023746701847
+    },
+    "new_explicit_year": {
+      "successes": 1964,
+      "trials": 4607,
+      "fraction": 0.4263077924896896,
+      "wilson_95": [
+        0.41209461518501544,
+        0.44064376108228154
+      ]
+    },
+    "new_explicit_month_name": {
+      "successes": 664,
+      "trials": 4607,
+      "fraction": 0.1441285001085305,
+      "wilson_95": [
+        0.1342830067266059,
+        0.1545669723315196
+      ]
+    },
+    "new_email_surface": {
+      "successes": 0,
+      "trials": 4607,
+      "fraction": 0.0,
+      "wilson_95": [
+        5.421010862427522e-20,
+        0.0008331361759024017
+      ]
+    },
+    "new_phone_like_surface": {
+      "successes": 9,
+      "trials": 4607,
+      "fraction": 0.0019535489472541786,
+      "wilson_95": [
+        0.0010281281725328117,
+        0.0037088507532792407
+      ]
+    },
+    "new_capitalized_token_proxy": {
+      "successes": 377,
+      "trials": 4607,
+      "fraction": 0.08183199479053614,
+      "wilson_95": [
+        0.07426082158306391,
+        0.09009994978349828
+      ]
+    },
+    "interpretation": "These lexical proxies measure additional explicit surface forms, not privacy harm, identity correctness, or attack success. They motivate a privacy evaluation but cannot establish privacy safety."
+  }
+}

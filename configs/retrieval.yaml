@@ -1,0 +1,8 @@
+# Retrieval settings used by every experiment: BM25 + BGE-M3 dense retrieval
+# fused by reciprocal-rank fusion. K is the retrieved-context size.
+method: hybrid
+K: 50
+dense_top_k: 50
+bm25_top_k: 50
+rrf_k: 60
+bm25_backend: local_lucene_style

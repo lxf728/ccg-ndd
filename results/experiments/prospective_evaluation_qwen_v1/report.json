@@ -1,0 +1,227 @@
+{
+ "protocol_version": "prospective-evaluation-open-v1",
+ "protocol_hash": "330084e6c6ee3a324ef424e233487607edc6b977acfe58cf7c7f9cf68b693089",
+ "models": {
+  "reader": "Qwen/Qwen3-8B",
+  "judge": "mistralai/Ministral-8B-Instruct-2410",
+  "selector": "gpt-4.1-mini",
+  "generator": "frozen-artifacts-only"
+ },
+ "failure_selected": false,
+ "n_rows": 876,
+ "n_complete": 876,
+ "all_evidence_retrieved": 564,
+ "arms": {
+  "no_edit": {
+   "n": 876,
+   "correct": 705,
+   "rate": 0.8047945205479452,
+   "macro_cluster_bootstrap_95": [
+    0.7286427914610057,
+    0.8013926487382742
+   ]
+  },
+  "selection": {
+   "n": 876,
+   "correct": 710,
+   "rate": 0.8105022831050228,
+   "macro_cluster_bootstrap_95": [
+    0.7237877272360089,
+    0.7990861128401403
+   ]
+  },
+  "enrich": {
+   "n": 876,
+   "correct": 722,
+   "rate": 0.8242009132420092,
+   "macro_cluster_bootstrap_95": [
+    0.7436310155053418,
+    0.8118071858817774
+   ]
+  },
+  "cas": {
+   "n": 876,
+   "correct": 730,
+   "rate": 0.8333333333333334,
+   "macro_cluster_bootstrap_95": [
+    0.7516462261959453,
+    0.8206275689647607
+   ]
+  }
+ },
+ "per_dataset": {
+  "locomo": {
+   "no_edit": {
+    "n": 501,
+    "correct": 439,
+    "rate": 0.8762475049900199
+   },
+   "selection": {
+    "n": 501,
+    "correct": 450,
+    "rate": 0.8982035928143712
+   },
+   "enrich": {
+    "n": 501,
+    "correct": 455,
+    "rate": 0.908183632734531
+   },
+   "cas": {
+    "n": 501,
+    "correct": 460,
+    "rate": 0.9181636726546906
+   }
+  },
+  "longmemeval": {
+   "no_edit": {
+    "n": 187,
+    "correct": 144,
+    "rate": 0.7700534759358288
+   },
+   "selection": {
+    "n": 187,
+    "correct": 141,
+    "rate": 0.7540106951871658
+   },
+   "enrich": {
+    "n": 187,
+    "correct": 144,
+    "rate": 0.7700534759358288
+   },
+   "cas": {
+    "n": 187,
+    "correct": 147,
+    "rate": 0.786096256684492
+   }
+  },
+  "longmemeval_m": {
+   "no_edit": {
+    "n": 188,
+    "correct": 122,
+    "rate": 0.648936170212766
+   },
+   "selection": {
+    "n": 188,
+    "correct": 119,
+    "rate": 0.6329787234042553
+   },
+   "enrich": {
+    "n": 188,
+    "correct": 123,
+    "rate": 0.6542553191489362
+   },
+   "cas": {
+    "n": 188,
+    "correct": 123,
+    "rate": 0.6542553191489362
+   }
+  }
+ },
+ "transitions_before_rows_after_columns": {
+  "selection": [
+   [
+    126,
+    45
+   ],
+   [
+    40,
+    665
+   ]
+  ],
+  "enrich": [
+   [
+    108,
+    63
+   ],
+   [
+    46,
+    659
+   ]
+  ],
+  "cas": [
+   [
+    99,
+    72
+   ],
+   [
+    47,
+    658
+   ]
+  ]
+ },
+ "paired": [
+  {
+   "left": "selection",
+   "right": "no_edit",
+   "n": 876,
+   "n10": 45,
+   "n01": 40,
+   "p_exact": 0.6646454904132143,
+   "p_holm": 0.7162866036122758,
+   "holm_family_size": 5
+  },
+  {
+   "left": "enrich",
+   "right": "no_edit",
+   "n": 876,
+   "n10": 63,
+   "n01": 46,
+   "p_exact": 0.1250045413258335,
+   "p_holm": 0.3750136239775005,
+   "holm_family_size": 5
+  },
+  {
+   "left": "cas",
+   "right": "no_edit",
+   "n": 876,
+   "n10": 72,
+   "n01": 47,
+   "p_exact": 0.027379102500930414,
+   "p_holm": 0.13689551250465207,
+   "holm_family_size": 5
+  },
+  {
+   "left": "cas",
+   "right": "selection",
+   "n": 876,
+   "n10": 69,
+   "n01": 49,
+   "p_exact": 0.07983431282819978,
+   "p_holm": 0.3193372513127991,
+   "holm_family_size": 5
+  },
+  {
+   "left": "cas",
+   "right": "enrich",
+   "n": 876,
+   "n10": 33,
+   "n01": 25,
+   "p_exact": 0.3581433018061379,
+   "p_holm": 0.7162866036122758,
+   "holm_family_size": 5
+  }
+ ],
+ "logged_resource_usage": {
+  "persisted_successful_calls": 677,
+  "token_usage": {
+   "prompt_tokens": 2167047,
+   "completion_tokens": 3024,
+   "total_tokens": 2170071
+  }
+ },
+ "api_key_persisted": false,
+ "reader_backend": "local-vllm-seeded-two-pass",
+ "selector_fallback_full": {
+  "selection": {
+   "fallback_full": 537,
+   "of": 876,
+   "replayed": 0
+  },
+  "cas": {
+   "fallback_full": 538,
+   "of": 876,
+   "replayed": 0
+  }
+ },
+ "too_long_arm_cells": 0
+}

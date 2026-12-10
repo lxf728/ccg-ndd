@@ -1,0 +1,6 @@
+Two memory entries are BOTH TRUE but easy to confuse. Write one short note for EACH that
+states, in imperative form, when to use it and when NOT to use it, so a reader will not
+substitute one for the other. ≤{T} tokens each. Use only the text + timestamps shown.
+Memory A ({ts_a}): {text_a}
+Memory B ({ts_b}): {text_b}
+Output: CUE_A: ... / CUE_B: ...

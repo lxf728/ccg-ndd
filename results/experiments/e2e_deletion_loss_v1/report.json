@@ -1,0 +1,380 @@
+{
+ "protocol_version": "e2e-deletion-loss-v1",
+ "backend": "hosted",
+ "reader_model": "gemini-2.5-flash",
+ "judge_model": "gpt-5-nano",
+ "materialize_manifest": {
+  "protocol_version": "e2e-deletion-loss-v1",
+  "edges_sha256": "b496f2ddd0a7bf9da3f41bd05512a07ed18523d03a3d304a6f743fcf3fb7c9dc",
+  "store_sha256": "806c63b1baf39a8acba8c51636838d78480ec48ebcfefc35259c704cc4994b86",
+  "contexts_sha256": "86e69c548ac0b9cdffc35a0616db97bbfb23c017aeac04570ed9c1f47f8f2dec",
+  "top_k": 50,
+  "structural_reuse": {
+   "LoCoMo": {
+    "n_diagnosed_records": 86,
+    "n_dependent_pairs": 104
+   },
+   "LongMemEval-S": {
+    "n_diagnosed_records": 73,
+    "n_dependent_pairs": 0
+   },
+   "LongMemEval-M": {
+    "n_diagnosed_records": 61,
+    "n_dependent_pairs": 0
+   }
+  },
+  "n_pairs": 102,
+  "n_records": 45,
+  "retrieval": "HybridRetriever (BM25 top-50 + BGE-M3 top-50, RRF k=60); edited-store conditions rebuild BM25 statistics and the dense pool on the filtered store",
+  "random_rule": "seeded rng over intact-context entry ids excluding the diagnosed record and the dependent question's evidence records"
+ },
+ "n_pairs_total": 102,
+ "n_pairs_complete": 102,
+ "headline_non_abstention": {
+  "label": "non-abstention dependent pairs",
+  "n_pairs": 81,
+  "n_records": 45,
+  "acc_intact": {
+   "k": 41,
+   "n": 81,
+   "pct": 50.617283950617285,
+   "wilson95_pct": [
+    39.95078470731793,
+    61.22788432301242
+   ]
+  },
+  "acc_delete_diag": {
+   "k": 16,
+   "n": 81,
+   "pct": 19.753086419753085,
+   "wilson95_pct": [
+    12.540826818701111,
+    29.704390695111655
+   ]
+  },
+  "acc_delete_random": {
+   "k": 42,
+   "n": 81,
+   "pct": 51.851851851851855,
+   "wilson95_pct": [
+    41.13564870387572,
+    62.40035838711534
+   ]
+  },
+  "delete_diag_vs_intact": {
+   "lost_b": 28,
+   "gained_c": 3,
+   "mcnemar_exact_p": 4.649162292480469e-06,
+   "diff_pts": -30.864197530864203,
+   "diff_ci95_pts": [
+    -43.75,
+    -18.749999999999996
+   ]
+  },
+  "delete_random_vs_intact": {
+   "lost_b": 5,
+   "gained_c": 6,
+   "mcnemar_exact_p": 1.0,
+   "diff_pts": 1.2345679012345623,
+   "diff_ci95_pts": [
+    -6.0975609756097615,
+    8.433734939759036
+   ]
+  }
+ },
+ "abstention_pairs": {
+  "label": "abstention (adversarial) dependent pairs",
+  "n_pairs": 21,
+  "n_records": 16,
+  "acc_intact": {
+   "k": 2,
+   "n": 21,
+   "pct": 9.523809523809524,
+   "wilson95_pct": [
+    2.6518767438074518,
+    28.91413907391826
+   ]
+  },
+  "acc_delete_diag": {
+   "k": 9,
+   "n": 21,
+   "pct": 42.857142857142854,
+   "wilson95_pct": [
+    24.46996892537596,
+    63.45344563069328
+   ]
+  },
+  "acc_delete_random": {
+   "k": 7,
+   "n": 21,
+   "pct": 33.333333333333336,
+   "wilson95_pct": [
+    17.194752605083476,
+    54.62654802574476
+   ]
+  },
+  "delete_diag_vs_intact": {
+   "lost_b": 1,
+   "gained_c": 8,
+   "mcnemar_exact_p": 0.0390625,
+   "diff_pts": 33.33333333333333,
+   "diff_ci95_pts": [
+    10.0,
+    56.52173913043479
+   ]
+  },
+  "delete_random_vs_intact": {
+   "lost_b": 0,
+   "gained_c": 5,
+   "mcnemar_exact_p": 0.0625,
+   "diff_pts": 23.809523809523807,
+   "diff_ci95_pts": [
+    8.0,
+    45.0
+   ]
+  }
+ },
+ "subgroups": {
+  "sole_evidence": {
+   "label": "sole evidence",
+   "n_pairs": 44,
+   "n_records": 30,
+   "acc_intact": {
+    "k": 28,
+    "n": 44,
+    "pct": 63.63636363636363,
+    "wilson95_pct": [
+     48.86637687904344,
+     76.2164702911798
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 5,
+    "n": 44,
+    "pct": 11.363636363636363,
+    "wilson95_pct": [
+     4.952780601092493,
+     23.979152416608283
+    ]
+   },
+   "acc_delete_random": {
+    "k": 28,
+    "n": 44,
+    "pct": 63.63636363636363,
+    "wilson95_pct": [
+     48.86637687904344,
+     76.2164702911798
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 23,
+    "gained_c": 0,
+    "mcnemar_exact_p": 2.384185791015625e-07,
+    "diff_pts": -52.27272727272727,
+    "diff_ci95_pts": [
+     -68.57142857142857,
+     -36.95652173913043
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 3,
+    "gained_c": 3,
+    "mcnemar_exact_p": 1.0,
+    "diff_pts": 0.0,
+    "diff_ci95_pts": [
+     -11.363636363636365,
+     10.63829787234043
+    ]
+   }
+  },
+  "redundant_evidence": {
+   "label": "redundant evidence",
+   "n_pairs": 37,
+   "n_records": 26,
+   "acc_intact": {
+    "k": 13,
+    "n": 37,
+    "pct": 35.13513513513514,
+    "wilson95_pct": [
+     21.82560713392713,
+     51.24097687744917
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 11,
+    "n": 37,
+    "pct": 29.72972972972973,
+    "wilson95_pct": [
+     17.489478649832016,
+     45.78313591113566
+    ]
+   },
+   "acc_delete_random": {
+    "k": 14,
+    "n": 37,
+    "pct": 37.83783783783784,
+    "wilson95_pct": [
+     24.063999175798266,
+     53.899569560782346
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 5,
+    "gained_c": 3,
+    "mcnemar_exact_p": 0.7265625,
+    "diff_pts": -5.405405405405405,
+    "diff_ci95_pts": [
+     -22.580645161290324,
+     8.108108108108109
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 2,
+    "gained_c": 3,
+    "mcnemar_exact_p": 1.0,
+    "diff_pts": 2.7027027027027026,
+    "diff_ci95_pts": [
+     -9.375,
+     13.88888888888889
+    ]
+   }
+  },
+  "evidence_lost": {
+   "label": "all evidence gone after deletion",
+   "n_pairs": 52,
+   "n_records": 33,
+   "acc_intact": {
+    "k": 29,
+    "n": 52,
+    "pct": 55.76923076923077,
+    "wilson95_pct": [
+     42.33976178720288,
+     68.4049431805987
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 6,
+    "n": 52,
+    "pct": 11.538461538461538,
+    "wilson95_pct": [
+     5.396969203087297,
+     22.971664344902113
+    ]
+   },
+   "acc_delete_random": {
+    "k": 29,
+    "n": 52,
+    "pct": 55.76923076923077,
+    "wilson95_pct": [
+     42.33976178720288,
+     68.4049431805987
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 23,
+    "gained_c": 0,
+    "mcnemar_exact_p": 2.384185791015625e-07,
+    "diff_pts": -44.230769230769226,
+    "diff_ci95_pts": [
+     -57.6923076923077,
+     -31.372549019607842
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 3,
+    "gained_c": 3,
+    "mcnemar_exact_p": 1.0,
+    "diff_pts": 0.0,
+    "diff_ci95_pts": [
+     -9.80392156862745,
+     9.090909090909088
+    ]
+   }
+  },
+  "evidence_retained": {
+   "label": "some evidence still retrieved",
+   "n_pairs": 29,
+   "n_records": 22,
+   "acc_intact": {
+    "k": 12,
+    "n": 29,
+    "pct": 41.37931034482759,
+    "wilson95_pct": [
+     25.5131773413224,
+     59.26216401212141
+    ]
+   },
+   "acc_delete_diag": {
+    "k": 10,
+    "n": 29,
+    "pct": 34.48275862068966,
+    "wilson95_pct": [
+     19.940718526674996,
+     52.65489590952386
+    ]
+   },
+   "acc_delete_random": {
+    "k": 13,
+    "n": 29,
+    "pct": 44.827586206896555,
+    "wilson95_pct": [
+     28.4131680230372,
+     62.45203678902907
+    ]
+   },
+   "delete_diag_vs_intact": {
+    "lost_b": 5,
+    "gained_c": 3,
+    "mcnemar_exact_p": 0.7265625,
+    "diff_pts": -6.896551724137928,
+    "diff_ci95_pts": [
+     -28.57142857142857,
+     10.3448275862069
+    ]
+   },
+   "delete_random_vs_intact": {
+    "lost_b": 2,
+    "gained_c": 3,
+    "mcnemar_exact_p": 1.0,
+    "diff_pts": 3.448275862068967,
+    "diff_ci95_pts": [
+     -12.0,
+     17.857142857142854
+    ]
+   }
+  }
+ },
+ "retrieval_decomposition": {
+  "diag_record_retrieved_for_dependent_q": 94,
+  "context_changed_delete_diag": 95,
+  "context_changed_delete_random": 102,
+  "evidence_lost_delete_diag": 72
+ },
+ "per_deletion_expected_loss": {
+  "denominator_records": 86,
+  "note": "mean over ALL diagnosed LoCoMo records (zero-reuse records contribute 0); non-abstention dependent questions only",
+  "mean_lost_answers_per_deleted_record": 0.32558139534883723,
+  "mean_net_lost_answers_per_deleted_record": 0.29069767441860467,
+  "records_with_any_loss": 23,
+  "loss_histogram": {
+   "0": 63,
+   "1": 18,
+   "2": 5
+  }
+ },
+ "structural_reuse": {
+  "LoCoMo": {
+   "n_diagnosed_records": 86,
+   "n_dependent_pairs": 104
+  },
+  "LongMemEval-S": {
+   "n_diagnosed_records": 73,
+   "n_dependent_pairs": 0
+  },
+  "LongMemEval-M": {
+   "n_diagnosed_records": 61,
+   "n_dependent_pairs": 0
+  }
+ },
+ "api_key_persisted": false
+}

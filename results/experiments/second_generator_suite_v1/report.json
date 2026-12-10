@@ -1,0 +1,51 @@
+{
+ "protocol_version": "second-generator-suite-v1",
+ "generator_model": "glm-5.2",
+ "reader_model": "gpt-4o-mini",
+ "judge_model": "gpt-5-nano",
+ "generation": {
+  "n_attempts": 900,
+  "generator_model": "glm-5.2",
+  "n_validated": 441,
+  "funnel": {
+   "validated": 441,
+   "reject_unparseable": 12,
+   "reject_target_unresolvable": 2,
+   "reject_qt_form": 1,
+   "reject_filler_count": 4,
+   "no_output": 440
+  }
+ },
+ "n_validated_clusters": 441,
+ "n_evaluated_ok": 0,
+ "baserate": {
+  "capability_ok": {
+   "k": 0,
+   "n": 0,
+   "pct": null,
+   "wilson95": [
+    NaN,
+    NaN
+   ]
+  },
+  "stable_confusion_over_all_evaluated": {
+   "k": 0,
+   "n": 0,
+   "pct": null,
+   "wilson95": [
+    NaN,
+    NaN
+   ]
+  },
+  "stable_confusion_over_capability_ok": {
+   "k": 0,
+   "n": 0,
+   "pct": null,
+   "wilson95": [
+    NaN,
+    NaN
+   ]
+  }
+ },
+ "api_key_persisted": false
+}

@@ -1,0 +1,61 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "prospective",
+  "source_dir": "results/experiments/prospective_evaluation_gemini25flash_v1",
+  "judge2_model": "deepseek-chat",
+  "source_population_n": 3358,
+  "agreement_sample_n": 487,
+  "pass_level_agreement": {
+    "n": 487,
+    "agreement": 0.9158110882956879,
+    "kappa": 0.8134918781583643
+  },
+  "judge2_summary": {
+    "stable_rates_pct": {
+      "no_edit": {
+        "n": 61,
+        "rate": 63.9344262295082
+      },
+      "selection": {
+        "n": 61,
+        "rate": 62.295081967213115
+      },
+      "enrich": {
+        "n": 60,
+        "rate": 65.0
+      },
+      "cas": {
+        "n": 61,
+        "rate": 60.65573770491803
+      }
+    },
+    "paired_tests": {
+      "selection_vs_no_edit": {
+        "counts": "4:5",
+        "p_exact": 1.0,
+        "p_holm": 1.0
+      },
+      "enrich_vs_no_edit": {
+        "counts": "2:2",
+        "p_exact": 1.0,
+        "p_holm": 1.0
+      },
+      "cas_vs_no_edit": {
+        "counts": "5:7",
+        "p_exact": 0.7744140625,
+        "p_holm": 1.0
+      },
+      "cas_vs_selection": {
+        "counts": "5:6",
+        "p_exact": 1.0,
+        "p_holm": 1.0
+      },
+      "cas_vs_enrich": {
+        "counts": "3:5",
+        "p_exact": 0.7265625,
+        "p_holm": 1.0
+      }
+    }
+  },
+  "api_key_persisted": false
+}

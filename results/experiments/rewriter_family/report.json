@@ -1,0 +1,9 @@
+{
+ "n": 100,
+ "repair_gen2_deepseek": 0.59,
+ "repair_orig_gpt54mini_same_subset": 0.63,
+ "mcnemar_n10_gen2_only": 11,
+ "mcnemar_n01_orig_only": 15,
+ "p_two_sided": 0.5572,
+ "enrich_ok_rate": 0.98
+}

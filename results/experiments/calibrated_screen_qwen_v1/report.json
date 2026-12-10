@@ -1,0 +1,60 @@
+{
+  "protocol": "calibrated-screen-v2 (scripted derivation from frozen per-edge runs + preservation probes)",
+  "screen_rule": ">=4/5 full-context failures AND >=4/5 diagnosed-deletion recoveries in five paired runs",
+  "action_rule": "delete only when the record's preservation probe survives its deletion; otherwise enrich",
+  "screen_reader": "Qwen3-8B",
+  "veto_reader": "Qwen3-8B",
+  "single_reader_pipeline": true,
+  "inputs": {
+    "per_edge": "results/experiments/screen_chain_qwen_v1/per_edge_10run.jsonl",
+    "per_edge_sha256": "412d59ec51a23eaaa235ee959dccab65ccfe479af40568f9c194c75c99f6674b",
+    "preservation_per_case": "results/experiments/preservation_probes_qwen_v1/per_case.jsonl",
+    "preservation_per_case_sha256": "597c4ce098dccde1a87c90f5995173f85f6e4ae43e18e1c26569bb21da859b52"
+  },
+  "n_records": 225,
+  "selected": 4,
+  "selection_rate": 0.017777777777777778,
+  "replication_precision_second_five": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson95": [
+      0.5101091635454027,
+      1.0
+    ]
+  },
+  "recall_vs_ten_run_criterion": {
+    "ten_run_positives": 4,
+    "selected_among_them": 4,
+    "recall": 1.0,
+    "wilson95": [
+      0.5101091635454027,
+      1.0
+    ]
+  },
+  "false_alarm_rate_unselected_replicating": {
+    "k": 2,
+    "n": 221
+  },
+  "preservation_veto": {
+    "selected_with_probe_row": 2,
+    "probe_intact_evaluable": 1,
+    "veto_arm_known": 1,
+    "delete_allowed": 0,
+    "vetoed_to_enrich": 1,
+    "veto_rate_among_evaluable": 1.0,
+    "enrich_preserves_probe_among_vetoed": {
+      "k": 1,
+      "n": 1
+    }
+  },
+  "held_out_recovery_if_deleted": {
+    "selected_mean_second5": 1.0,
+    "delete_allowed_mean_second5": null
+  },
+  "caveats": [
+    "Conditional on the audited (reader, context, question); not a store-wide policy.",
+    "Preservation probes measure conditional risk when the record is needed, not future-traffic frequency.",
+    "The screen costs 10 paired reader/judge calls per candidate record (5 discovery + 5 confirmation)."
+  ]
+}

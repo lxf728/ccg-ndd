@@ -1,0 +1,163 @@
+{
+  "protocol_version": "unified-random-order-suite-v1",
+  "protocol_hash": "3678b43d364461ef4cf3438e7c7160e99e821947b90f7a8a24d1f8674cba1ed3",
+  "manifest_sha256": "5f8ae31f7999a2d100ee61effaa03926bb97918c4041e1e7fdb17a6c8cecf8a5",
+  "models": {
+    "reader": "gpt-4o-mini",
+    "judge": "gpt-5-nano",
+    "selector": "gpt-4.1-mini",
+    "append_generator": "gpt-5.4-mini",
+    "enrichment_generator": "gpt-5.4-mini (frozen independent per-record map)"
+  },
+  "n": 300,
+  "n_complete": 300,
+  "random_order": true,
+  "shared_reader_judge_prompt_and_two_pass_rule": true,
+  "deletion_rule": "one-pass randomized-context LOO; delete recovering confusers, or all known confusers if none recover",
+  "arms": {
+    "no_edit": {
+      "n": 300,
+      "target_correct": 105,
+      "target_accuracy": 0.35,
+      "probe_correct": 300,
+      "probe_accuracy": 1.0,
+      "baseline_wrong_to_correct": 0,
+      "baseline_correct_to_wrong": 0
+    },
+    "deletion": {
+      "n": 300,
+      "target_correct": 296,
+      "target_accuracy": 0.9866666666666667,
+      "probe_correct": 167,
+      "probe_accuracy": 0.5566666666666666,
+      "baseline_wrong_to_correct": 191,
+      "baseline_correct_to_wrong": 0
+    },
+    "selection": {
+      "n": 300,
+      "target_correct": 135,
+      "target_accuracy": 0.45,
+      "probe_correct": 300,
+      "probe_accuracy": 1.0,
+      "baseline_wrong_to_correct": 43,
+      "baseline_correct_to_wrong": 13
+    },
+    "append": {
+      "n": 300,
+      "target_correct": 116,
+      "target_accuracy": 0.38666666666666666,
+      "probe_correct": 300,
+      "probe_accuracy": 1.0,
+      "baseline_wrong_to_correct": 24,
+      "baseline_correct_to_wrong": 13
+    },
+    "enrich": {
+      "n": 300,
+      "target_correct": 208,
+      "target_accuracy": 0.6933333333333334,
+      "probe_correct": 299,
+      "probe_accuracy": 0.9966666666666667,
+      "baseline_wrong_to_correct": 106,
+      "baseline_correct_to_wrong": 3
+    },
+    "cas": {
+      "n": 300,
+      "target_correct": 227,
+      "target_accuracy": 0.7566666666666667,
+      "probe_correct": 299,
+      "probe_accuracy": 0.9966666666666667,
+      "baseline_wrong_to_correct": 125,
+      "baseline_correct_to_wrong": 3
+    }
+  },
+  "paired_target_comparisons": [
+    {
+      "left": "selection",
+      "right": "no_edit",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 43,
+      "n01": 13,
+      "p_exact": 7.333218396948782e-05,
+      "p_holm": 0.00021999655190846346,
+      "holm_family_size": 7
+    },
+    {
+      "left": "append",
+      "right": "no_edit",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 24,
+      "n01": 13,
+      "p_exact": 0.09887174959294498,
+      "p_holm": 0.09887174959294498,
+      "holm_family_size": 7
+    },
+    {
+      "left": "enrich",
+      "right": "no_edit",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 106,
+      "n01": 3,
+      "p_exact": 6.653856846264573e-28,
+      "p_holm": 3.992314107758744e-27,
+      "holm_family_size": 7
+    },
+    {
+      "left": "cas",
+      "right": "no_edit",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 125,
+      "n01": 3,
+      "p_exact": 2.0549580818052442e-33,
+      "p_holm": 1.438470657263671e-32,
+      "holm_family_size": 7
+    },
+    {
+      "left": "cas",
+      "right": "selection",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 98,
+      "n01": 6,
+      "p_exact": 1.5916548600905782e-22,
+      "p_holm": 7.958274300452891e-22,
+      "holm_family_size": 7
+    },
+    {
+      "left": "cas",
+      "right": "enrich",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 39,
+      "n01": 20,
+      "p_exact": 0.018337087779101986,
+      "p_holm": 0.03667417555820397,
+      "holm_family_size": 7
+    },
+    {
+      "left": "deletion",
+      "right": "cas",
+      "kind": "q_T",
+      "n": 300,
+      "n10": 70,
+      "n01": 1,
+      "p_exact": 6.098637220230962e-20,
+      "p_holm": 2.439454888092385e-19,
+      "holm_family_size": 7
+    }
+  ],
+  "deleted_count_distribution": {
+    "1": 136,
+    "2": 28,
+    "3": 15,
+    "4": 16,
+    "5": 56,
+    "6": 46,
+    "7": 2,
+    "8": 1
+  },
+  "api_key_persisted": false
+}

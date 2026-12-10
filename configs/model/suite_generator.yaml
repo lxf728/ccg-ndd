@@ -1,0 +1,13 @@
+# Optional local suite-generator manifest for the generic construction code.
+# The paper's declared constructed suite uses the hosted generator recorded in
+# its experiment report, not this optional local model.
+role: optional_local_suite_generator
+model_id: Qwen/Qwen2.5-14B-Instruct
+revision: cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8
+local_path: models/hub/Qwen--Qwen2.5-14B-Instruct
+endpoint: http://127.0.0.1:8003/v1
+served_model_name: Qwen/Qwen2.5-14B-Instruct
+temperature: 0
+top_p: 1
+seed: 13
+max_num_seqs: 64

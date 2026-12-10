@@ -1,0 +1,19 @@
+{
+  "status": "frozen_before_intervention_calls",
+  "input_manifest_sha256": "eaef64f0e3ccc609c27c8874223fcc91e80fd27ce424bc10f0b7eff5715d99cd",
+  "contexts_sha256": "68105a38c05cd2a5f5c31f7dae7dc51f9a7e91403e3a106b003970ff91373db1",
+  "n_queries": 876,
+  "distribution": {
+    "locomo": 501,
+    "longmemeval": 187,
+    "longmemeval_m": 188
+  },
+  "all_evidence_retrieved": {
+    "locomo": 427,
+    "longmemeval": 85,
+    "longmemeval_m": 52
+  },
+  "contexts_shorter_than_50": {},
+  "retriever": "BM25 + BGE-M3, reciprocal-rank fusion with rrf_k=60",
+  "api_or_language_model_calls": 0
+}

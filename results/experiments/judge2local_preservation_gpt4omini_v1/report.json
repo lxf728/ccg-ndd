@@ -1,0 +1,61 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "preservation",
+  "source_dir": "results/experiments/natural_preservation_gpt4omini_v1",
+  "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+  "n_items": 1800,
+  "n_judged": 1800,
+  "n_missing": 0,
+  "pass_level_agreement": {
+    "n": 1800,
+    "agreement": 0.8888888888888888,
+    "kappa": 0.5284946405557472
+  },
+  "judge2_summary": {
+    "probe_rates_pct": {
+      "cas": {
+        "n": 180,
+        "rate": 97.22222222222223
+      },
+      "deletion": {
+        "n": 180,
+        "rate": 67.22222222222223
+      },
+      "enrich": {
+        "n": 180,
+        "rate": 99.44444444444444
+      },
+      "no_edit": {
+        "n": 180,
+        "rate": 99.44444444444444
+      },
+      "selection": {
+        "n": 180,
+        "rate": 96.11111111111111
+      }
+    },
+    "paired_tests": {
+      "enrich_vs_deletion": {
+        "counts": "58:0",
+        "p_exact": 6.938893903907228e-18
+      },
+      "enrich_vs_no_edit": {
+        "counts": "0:0",
+        "p_exact": 1.0
+      },
+      "selection_vs_no_edit": {
+        "counts": "0:6",
+        "p_exact": 0.03125
+      },
+      "cas_vs_no_edit": {
+        "counts": "0:4",
+        "p_exact": 0.125
+      },
+      "deletion_vs_no_edit": {
+        "counts": "0:58",
+        "p_exact": 6.938893903907228e-18
+      }
+    }
+  },
+  "api_key_persisted": false
+}

@@ -1,0 +1,94 @@
+{
+ "protocol": "confuser-order-analysis-v1 (deterministic re-analysis of the frozen unified random-order suite)",
+ "n_traps": 300,
+ "no_edit_correct": 105,
+ "no_edit_acc": 0.35,
+ "logistic_correct_on_evidence_position": {
+  "coef": -0.053856517528766294,
+  "se": 0.05217615127365495,
+  "or": 0.9475680561547282,
+  "or_ci95": [
+   0.855456618666032,
+   1.0495976084035445
+  ],
+  "p": 0.30197579429682087
+ },
+ "logistic_correct_on_confusers_before_evidence": {
+  "coef": -0.06023283361715246,
+  "se": 0.06368966922345481,
+  "or": 0.9415452846666381,
+  "or_ci95": [
+   0.8310525139283786,
+   1.0667286461687802
+  ],
+  "p": 0.34428949911967277
+ },
+ "evidence_before_all_confusers": {
+  "n": 51,
+  "correct": 17,
+  "acc": 0.3333333333333333,
+  "acc_ci95": [
+   0.21969931777999718,
+   0.4703162225287243
+  ]
+ },
+ "evidence_after_all_confusers": {
+  "n": 39,
+  "correct": 11,
+  "acc": 0.28205128205128205,
+  "acc_ci95": [
+   0.16543492017128975,
+   0.43775319610871005
+  ]
+ },
+ "before_vs_after_fisher_p": 0.6515373855083261,
+ "per_evidence_position": {
+  "0": {
+   "n": 47,
+   "correct": 15,
+   "acc": 0.3191489361702128
+  },
+  "1": {
+   "n": 41,
+   "correct": 16,
+   "acc": 0.3902439024390244
+  },
+  "2": {
+   "n": 27,
+   "correct": 11,
+   "acc": 0.4074074074074074
+  },
+  "3": {
+   "n": 37,
+   "correct": 14,
+   "acc": 0.3783783783783784
+  },
+  "4": {
+   "n": 50,
+   "correct": 17,
+   "acc": 0.34
+  },
+  "5": {
+   "n": 35,
+   "correct": 17,
+   "acc": 0.4857142857142857
+  },
+  "6": {
+   "n": 37,
+   "correct": 9,
+   "acc": 0.24324324324324326
+  },
+  "7": {
+   "n": 18,
+   "correct": 6,
+   "acc": 0.3333333333333333
+  }
+ },
+ "cross_protocol_anchor": {
+  "evidence_first_no_edit_acc": 0.42,
+  "evidence_first_n": 300,
+  "random_order_no_edit_acc": 0.35,
+  "note": "same 300 traps, same reader family (gpt-4o-mini); the legacy protocol places the evidence record FIRST in the context, the unified run uses one frozen random permutation per trap; different judges/runs, so descriptive"
+ },
+ "interpretation": "If harmful confusion were an order phenomenon (proactive-style: earlier competitors impair a later target; retroactive-style: the reverse), no-edit correctness should track the evidence record's position relative to its confusers."
+}

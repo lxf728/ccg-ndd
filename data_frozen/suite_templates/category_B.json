@@ -1,0 +1,1652 @@
+[
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching birth file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching birth file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching birth file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching birth file entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "birth file",
+    "family": "alphabetic_first_name_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The birth file entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B000"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching family card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching family card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching family card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching family card entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "family card",
+    "family": "roster_order_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The family card entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B001"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching school form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching school form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching school form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching school form entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "school form",
+    "family": "surname_card_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The school form entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B002"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching clinic intake entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching clinic intake entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching clinic intake entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching clinic intake entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "clinic intake",
+    "family": "paired_forms_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The clinic intake entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B003"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching passport note entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching passport note entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching passport note entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching passport note entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "passport note",
+    "family": "guardian_files_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The passport note entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B004"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching registry page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching registry page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching registry page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching registry page entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "registry page",
+    "family": "intake_pages_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The registry page entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B005"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching class roster entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching class roster entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching class roster entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching class roster entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "class roster",
+    "family": "alphabetic_first_name_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The class roster entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B006"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching club record entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching club record entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching club record entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching club record entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "club record",
+    "family": "roster_order_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The club record entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B007"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching team sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching team sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching team sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching team sheet entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "team sheet",
+    "family": "surname_card_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The team sheet entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B008"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching camp file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching camp file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching camp file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching camp file entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "camp file",
+    "family": "paired_forms_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The camp file entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B009"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching alumni card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching alumni card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching alumni card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching alumni card entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "alumni card",
+    "family": "guardian_files_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The alumni card entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B010"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching festival badge entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching festival badge entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching festival badge entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching festival badge entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "festival badge",
+    "family": "intake_pages_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The festival badge entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B011"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching library form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching library form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching library form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching library form entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "library form",
+    "family": "alphabetic_first_name_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The library form entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B012"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching housing file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching housing file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching housing file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching housing file entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "housing file",
+    "family": "roster_order_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The housing file entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B013"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching mentor sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching mentor sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching mentor sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching mentor sheet entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "mentor sheet",
+    "family": "surname_card_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The mentor sheet entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B014"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching donor card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching donor card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching donor card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching donor card entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "donor card",
+    "family": "paired_forms_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The donor card entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B015"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching training list entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching training list entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching training list entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching training list entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "training list",
+    "family": "guardian_files_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The training list entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B016"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching travel file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching travel file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching travel file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching travel file entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "travel file",
+    "family": "intake_pages_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The travel file entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B017"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching clinic form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching clinic form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching clinic form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching clinic form entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "clinic form",
+    "family": "alphabetic_first_name_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The clinic form entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B018"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching archive card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching archive card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching archive card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching archive card entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "archive card",
+    "family": "roster_order_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The archive card entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B019"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching member sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching member sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching member sheet entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching member sheet entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "member sheet",
+    "family": "surname_card_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The member sheet entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B020"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching course file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching course file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching course file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching course file entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "course file",
+    "family": "paired_forms_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The course file entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B021"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching studio form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching studio form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching studio form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching studio form entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "studio form",
+    "family": "guardian_files_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The studio form entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B022"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching rental page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching rental page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching rental page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching rental page entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "rental page",
+    "family": "intake_pages_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The rental page entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B023"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching sports card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching sports card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching sports card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching sports card entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "sports card",
+    "family": "alphabetic_first_name_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The sports card entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B024"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching survey file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching survey file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching survey file entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching survey file entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "survey file",
+    "family": "roster_order_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The survey file entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B025"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching insurance page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching insurance page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching insurance page entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching insurance page entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "insurance page",
+    "family": "surname_card_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The insurance page entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B026"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching language form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching language form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching language form entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching language form entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "language form",
+    "family": "paired_forms_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The language form entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B027"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching access list entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching access list entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching access list entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching access list entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "access list",
+    "family": "guardian_files_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The access list entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B028"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "B",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "The matching volunteer card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "loose": "The matching volunteer card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "medium": "The matching volunteer card entry for {person_b} lists {distractor_value} beside the hospital line.",
+      "near": "The matching volunteer card entry for {person_b} lists {distractor_value} beside the hospital line."
+    },
+    "domain": "volunteer card",
+    "family": "intake_pages_birth_date",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "person_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "person_b",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which birth date belongs to the alphabetically earlier first name?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which birth date belongs to the alphabetically later first name?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "List both people with their birth dates.",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which birth date belongs to the alphabetically earlier first name?",
+      "Which birth date belongs to the alphabetically later first name?",
+      "List both people with their birth dates."
+    ],
+    "target_template": "The volunteer card entry for {person_a} lists {target_value} beside the hospital line.",
+    "template_id": "B029"
+  }
+]

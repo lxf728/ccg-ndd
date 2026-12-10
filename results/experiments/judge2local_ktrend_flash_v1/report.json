@@ -1,0 +1,40 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "ktrend",
+  "source_dir": "results/experiments/flash_ktrend",
+  "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+  "n_items": 3404,
+  "n_judged": 3404,
+  "n_missing": 0,
+  "pass_level_agreement": {
+    "n": 3404,
+    "agreement": 0.8581081081081081,
+    "kappa": 0.2923156122269778
+  },
+  "judge2_summary": {
+    "K5": {
+      "capability_ok": 260,
+      "confused": 1,
+      "rate_pct": 0.38461538461538464,
+      "wilson95": [
+        0.067926354413975,
+        2.1460770273153393
+      ]
+    },
+    "K50": {
+      "capability_ok": 403,
+      "confused": 4,
+      "rate_pct": 0.9925558312655087,
+      "wilson95": [
+        0.3866435622561325,
+        2.5239395565387914
+      ]
+    },
+    "paired_K50_more_confused_vs_K5": {
+      "n_pairs": 250,
+      "counts": "3:0",
+      "p_exact": 0.25
+    }
+  },
+  "api_key_persisted": false
+}

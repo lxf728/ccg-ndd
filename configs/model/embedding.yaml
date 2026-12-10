@@ -1,0 +1,9 @@
+# Frozen embedding model manifest. `revision` documents the exact snapshot the
+# experiments used; `local_path` is preferred when present, otherwise the hub
+# id resolves through HF_HOME.
+role: embedding
+model_id: BAAI/bge-m3
+revision: 5617a9f61b028005a4858fdac845db406aefb181
+local_path: models/hub/BAAI--bge-m3
+device: cuda:0
+batch_size: 256

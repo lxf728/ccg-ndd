@@ -1,0 +1,8 @@
+You are grading an answer against a gold reference for a long-term memory QA task.
+Question: {q}
+Gold answer (with acceptable aliases): {gold}
+Model answer: {a}
+Normalization rules: dates to ISO; numbers numeric-equal; names match on canonical alias list.
+Output exactly one token: CORRECT or INCORRECT.
+(For abstention-type questions: CORRECT iff the model declines/states the information is unavailable.)
+

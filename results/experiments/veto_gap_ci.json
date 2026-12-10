@@ -1,0 +1,57 @@
+{
+  "protocol": "veto-gap-bootstrap-v1",
+  "seed": 20260716,
+  "n_boot": 10000,
+  "per_reader": {
+    "gemini-2.5-flash": {
+      "n_eligible": 170,
+      "policy_rate": 0.9647058823529412,
+      "always_delete_rate": 0.2823529411764706,
+      "gap_points": 68.23529411764706,
+      "gap_bootstrap95_points": [
+        61.1764705882353,
+        75.29411764705883
+      ]
+    },
+    "qwen3-8b": {
+      "n_eligible": 177,
+      "policy_rate": 0.9717514124293786,
+      "always_delete_rate": 0.7344632768361582,
+      "gap_points": 23.728813559322038,
+      "gap_bootstrap95_points": [
+        17.514124293785315,
+        29.943502824858758
+      ]
+    },
+    "llama-3.1-8b": {
+      "n_eligible": 176,
+      "policy_rate": 0.9204545454545454,
+      "always_delete_rate": 0.6875,
+      "gap_points": 23.29545454545454,
+      "gap_bootstrap95_points": [
+        17.045454545454554,
+        29.545454545454554
+      ]
+    },
+    "ministral-8b": {
+      "n_eligible": 176,
+      "policy_rate": 0.875,
+      "always_delete_rate": 0.5454545454545454,
+      "gap_points": 32.95454545454546,
+      "gap_bootstrap95_points": [
+        26.136363636363637,
+        40.34090909090908
+      ]
+    },
+    "gpt-4o-mini": {
+      "n_eligible": 176,
+      "policy_rate": 0.9659090909090909,
+      "always_delete_rate": 0.32386363636363635,
+      "gap_points": 64.20454545454545,
+      "gap_bootstrap95_points": [
+        56.81818181818182,
+        71.02272727272727
+      ]
+    }
+  }
+}

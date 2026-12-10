@@ -1,0 +1,62 @@
+{
+  "protocol_version": "second-judge-rescore-v2",
+  "run": "prospective",
+  "source_dir": "results/experiments/prospective_evaluation_gpt4omini_v1",
+  "judge2_model": "mistralai/Ministral-8B-Instruct-2410",
+  "n_items": 7008,
+  "n_judged": 7008,
+  "n_missing": 0,
+  "pass_level_agreement": {
+    "n": 7008,
+    "agreement": 0.7414383561643836,
+    "kappa": 0.3855767229283766
+  },
+  "judge2_summary": {
+    "stable_rates_pct": {
+      "no_edit": {
+        "n": 876,
+        "rate": 87.32876712328768
+      },
+      "selection": {
+        "n": 876,
+        "rate": 82.76255707762557
+      },
+      "enrich": {
+        "n": 876,
+        "rate": 87.89954337899543
+      },
+      "cas": {
+        "n": 876,
+        "rate": 83.10502283105023
+      }
+    },
+    "paired_tests": {
+      "selection_vs_no_edit": {
+        "counts": "43:83",
+        "p_exact": 0.0004639397870064149,
+        "p_holm": 0.0018557591480256597
+      },
+      "enrich_vs_no_edit": {
+        "counts": "39:34",
+        "p_exact": 0.6399729317539424,
+        "p_holm": 1.0
+      },
+      "cas_vs_no_edit": {
+        "counts": "42:79",
+        "p_exact": 0.000983028497126898,
+        "p_holm": 0.0029490854913806937
+      },
+      "cas_vs_selection": {
+        "counts": "47:44",
+        "p_exact": 0.834081039304942,
+        "p_holm": 1.0
+      },
+      "cas_vs_enrich": {
+        "counts": "32:74",
+        "p_exact": 5.541979465701251e-05,
+        "p_holm": 0.00027709897328506255
+      }
+    }
+  },
+  "api_key_persisted": false
+}

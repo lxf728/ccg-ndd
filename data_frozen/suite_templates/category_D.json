@@ -1,0 +1,1712 @@
+[
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} client briefing for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} client briefing for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} client briefing for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} client briefing for {distractor_value}."
+    },
+    "domain": "client briefing",
+    "family": "earlier_visit_vs_later_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} client briefing for {target_value}.",
+    "template_id": "D000"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} site inspection for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} site inspection for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} site inspection for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} site inspection for {distractor_value}."
+    },
+    "domain": "site inspection",
+    "family": "first_stop_vs_return_stop",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} site inspection for {target_value}.",
+    "template_id": "D001"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} handoff rehearsal for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} handoff rehearsal for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} handoff rehearsal for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} handoff rehearsal for {distractor_value}."
+    },
+    "domain": "handoff rehearsal",
+    "family": "spring_visit_vs_autumn_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} handoff rehearsal for {target_value}.",
+    "template_id": "D002"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} archive review for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} archive review for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} archive review for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} archive review for {distractor_value}."
+    },
+    "domain": "archive review",
+    "family": "opening_slot_vs_closing_slot",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} archive review for {target_value}.",
+    "template_id": "D003"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} training visit for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} training visit for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} training visit for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} training visit for {distractor_value}."
+    },
+    "domain": "training visit",
+    "family": "morning_record_vs_evening_record",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} training visit for {target_value}.",
+    "template_id": "D004"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} vendor meeting for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} vendor meeting for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} vendor meeting for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} vendor meeting for {distractor_value}."
+    },
+    "domain": "vendor meeting",
+    "family": "prior_meeting_vs_followup_meeting",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} vendor meeting for {target_value}.",
+    "template_id": "D005"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} gallery walk for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} gallery walk for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} gallery walk for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} gallery walk for {distractor_value}."
+    },
+    "domain": "gallery walk",
+    "family": "earlier_visit_vs_later_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} gallery walk for {target_value}.",
+    "template_id": "D006"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} prototype demo for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} prototype demo for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} prototype demo for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} prototype demo for {distractor_value}."
+    },
+    "domain": "prototype demo",
+    "family": "first_stop_vs_return_stop",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} prototype demo for {target_value}.",
+    "template_id": "D007"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} grant interview for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} grant interview for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} grant interview for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} grant interview for {distractor_value}."
+    },
+    "domain": "grant interview",
+    "family": "spring_visit_vs_autumn_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} grant interview for {target_value}.",
+    "template_id": "D008"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} lab tour for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} lab tour for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} lab tour for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} lab tour for {distractor_value}."
+    },
+    "domain": "lab tour",
+    "family": "opening_slot_vs_closing_slot",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} lab tour for {target_value}.",
+    "template_id": "D009"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} press preview for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} press preview for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} press preview for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} press preview for {distractor_value}."
+    },
+    "domain": "press preview",
+    "family": "morning_record_vs_evening_record",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} press preview for {target_value}.",
+    "template_id": "D010"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} school visit for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} school visit for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} school visit for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} school visit for {distractor_value}."
+    },
+    "domain": "school visit",
+    "family": "prior_meeting_vs_followup_meeting",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} school visit for {target_value}.",
+    "template_id": "D011"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} fundraiser stop for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} fundraiser stop for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} fundraiser stop for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} fundraiser stop for {distractor_value}."
+    },
+    "domain": "fundraiser stop",
+    "family": "earlier_visit_vs_later_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} fundraiser stop for {target_value}.",
+    "template_id": "D012"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} market survey for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} market survey for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} market survey for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} market survey for {distractor_value}."
+    },
+    "domain": "market survey",
+    "family": "first_stop_vs_return_stop",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} market survey for {target_value}.",
+    "template_id": "D013"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} stage rehearsal for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} stage rehearsal for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} stage rehearsal for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} stage rehearsal for {distractor_value}."
+    },
+    "domain": "stage rehearsal",
+    "family": "spring_visit_vs_autumn_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} stage rehearsal for {target_value}.",
+    "template_id": "D014"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} equipment pickup for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} equipment pickup for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} equipment pickup for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} equipment pickup for {distractor_value}."
+    },
+    "domain": "equipment pickup",
+    "family": "opening_slot_vs_closing_slot",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} equipment pickup for {target_value}.",
+    "template_id": "D015"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} policy workshop for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} policy workshop for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} policy workshop for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} policy workshop for {distractor_value}."
+    },
+    "domain": "policy workshop",
+    "family": "morning_record_vs_evening_record",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} policy workshop for {target_value}.",
+    "template_id": "D016"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} museum consult for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} museum consult for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} museum consult for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} museum consult for {distractor_value}."
+    },
+    "domain": "museum consult",
+    "family": "prior_meeting_vs_followup_meeting",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} museum consult for {target_value}.",
+    "template_id": "D017"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} field interview for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} field interview for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} field interview for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} field interview for {distractor_value}."
+    },
+    "domain": "field interview",
+    "family": "earlier_visit_vs_later_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} field interview for {target_value}.",
+    "template_id": "D018"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} book launch for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} book launch for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} book launch for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} book launch for {distractor_value}."
+    },
+    "domain": "book launch",
+    "family": "first_stop_vs_return_stop",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} book launch for {target_value}.",
+    "template_id": "D019"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} clinic audit for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} clinic audit for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} clinic audit for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} clinic audit for {distractor_value}."
+    },
+    "domain": "clinic audit",
+    "family": "spring_visit_vs_autumn_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} clinic audit for {target_value}.",
+    "template_id": "D020"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} garden walkthrough for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} garden walkthrough for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} garden walkthrough for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} garden walkthrough for {distractor_value}."
+    },
+    "domain": "garden walkthrough",
+    "family": "opening_slot_vs_closing_slot",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} garden walkthrough for {target_value}.",
+    "template_id": "D021"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} rail briefing for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} rail briefing for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} rail briefing for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} rail briefing for {distractor_value}."
+    },
+    "domain": "rail briefing",
+    "family": "morning_record_vs_evening_record",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} rail briefing for {target_value}.",
+    "template_id": "D022"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} studio consult for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} studio consult for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} studio consult for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} studio consult for {distractor_value}."
+    },
+    "domain": "studio consult",
+    "family": "prior_meeting_vs_followup_meeting",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} studio consult for {target_value}.",
+    "template_id": "D023"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} kitchen trial for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} kitchen trial for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} kitchen trial for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} kitchen trial for {distractor_value}."
+    },
+    "domain": "kitchen trial",
+    "family": "earlier_visit_vs_later_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} kitchen trial for {target_value}.",
+    "template_id": "D024"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} safety drill for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} safety drill for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} safety drill for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} safety drill for {distractor_value}."
+    },
+    "domain": "safety drill",
+    "family": "first_stop_vs_return_stop",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} safety drill for {target_value}.",
+    "template_id": "D025"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} neighborhood forum for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} neighborhood forum for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} neighborhood forum for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} neighborhood forum for {distractor_value}."
+    },
+    "domain": "neighborhood forum",
+    "family": "spring_visit_vs_autumn_visit",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} neighborhood forum for {target_value}.",
+    "template_id": "D026"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} festival check for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} festival check for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} festival check for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} festival check for {distractor_value}."
+    },
+    "domain": "festival check",
+    "family": "opening_slot_vs_closing_slot",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} festival check for {target_value}.",
+    "template_id": "D027"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} warehouse review for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} warehouse review for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} warehouse review for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} warehouse review for {distractor_value}."
+    },
+    "domain": "warehouse review",
+    "family": "morning_record_vs_evening_record",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} warehouse review for {target_value}.",
+    "template_id": "D028"
+  },
+  {
+    "answer_slot": "target_value",
+    "category": "D",
+    "distractor_answer_slot": "distractor_value",
+    "distractor_templates": {
+      "far": "On {distractor_date}, the user attended a {city_a} library program for {distractor_value}.",
+      "loose": "On {distractor_date}, the user attended a {city_a} library program for {distractor_value}.",
+      "medium": "On {distractor_date}, the user attended a {city_a} library program for {distractor_value}.",
+      "near": "On {distractor_date}, the user attended a {city_a} library program for {distractor_value}."
+    },
+    "domain": "library program",
+    "family": "prior_meeting_vs_followup_meeting",
+    "gold_fn": "probe_spec:answer_slot",
+    "memory_a_slots": [
+      "target_date",
+      "city_a",
+      "target_value"
+    ],
+    "memory_b_slots": [
+      "distractor_date",
+      "city_a",
+      "distractor_value"
+    ],
+    "parallelism_bands": {
+      "far": "Q1",
+      "loose": "Q2",
+      "medium": "Q3",
+      "near": "Q4"
+    },
+    "probe_specs": [
+      {
+        "answer_slot": "target_value",
+        "probe_type": "needs_target",
+        "question": "Which organization was linked to the calendar-earlier visit?",
+        "target_role": "target"
+      },
+      {
+        "answer_slot": "distractor_value",
+        "probe_type": "needs_distractor",
+        "question": "Which organization was linked to the calendar-later visit?",
+        "target_role": "distractor"
+      },
+      {
+        "answer_slot": "both_values",
+        "probe_type": "neutral",
+        "question": "Which organizations correspond to the earlier and later visits?",
+        "target_role": "both"
+      }
+    ],
+    "probe_templates": [
+      "Which organization was linked to the calendar-earlier visit?",
+      "Which organization was linked to the calendar-later visit?",
+      "Which organizations correspond to the earlier and later visits?"
+    ],
+    "target_template": "On {target_date}, the user attended a {city_a} library program for {target_value}.",
+    "template_id": "D029"
+  }
+]

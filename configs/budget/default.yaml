@@ -1,0 +1,18 @@
+B_store_delta: 0.02
+B_ctx_multiplier: 1.05
+k: 10
+rrf_k: 60
+seeds:
+  - 13
+  - 42
+cue_T: 25
+cue_T_sweep:
+  - 10
+  - 25
+  - 40
+B_store_sweep:
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.04
+

@@ -1,0 +1,224 @@
+{
+  "version": "realdata-transfer-probe-v1",
+  "chain": {
+    "reader": "Qwen/Qwen3-8B",
+    "judge": "mistralai/Ministral-8B-Instruct-2410",
+    "convention": "seeded two-pass reader (T=0.7 top-p 0.8, CRC32 seeds), greedy judge"
+  },
+  "protocol": {
+    "corpus": "HotpotQA distractor dev (human-written questions, real Wikipedia paragraphs, human-annotated supporting facts)",
+    "reader_sys_substitution": "conversation logs -> records (only prompt change)",
+    "top_k": 20,
+    "slots": 10,
+    "evidence_slots_1idx": [
+      3,
+      7
+    ],
+    "seed": 13
+  },
+  "counts": {
+    "sampled": 1680,
+    "complete": 1680,
+    "capability_ok": 1652,
+    "original_cohort": 420,
+    "extension_cohort": 1260,
+    "skipped": {}
+  },
+  "extension": {
+    "prereg": "EXTENSION_PREREG.md (declared before any extension call)",
+    "original_n_questions": 420,
+    "extended_n_questions": 1680,
+    "original_run_report": "original run report (preserved verbatim)",
+    "status": "exploratory, outside the confirmatory ledger, like the original probe"
+  },
+  "arms_capability_ok": {
+    "evidence_only": {
+      "n": 1652,
+      "correct": 1652,
+      "rate": 1.0,
+      "wilson95": [
+        0.9976800563844863,
+        1.0
+      ]
+    },
+    "retrieved": {
+      "n": 1652,
+      "correct": 1533,
+      "rate": 0.9279661016949152,
+      "wilson95": [
+        0.9144807493984276,
+        0.939465739540836
+      ]
+    },
+    "neighbors": {
+      "n": 1652,
+      "correct": 1606,
+      "rate": 0.9721549636803875,
+      "wilson95": [
+        0.9630595909808475,
+        0.9790595905928805
+      ]
+    },
+    "unrelated": {
+      "n": 1652,
+      "correct": 1632,
+      "rate": 0.9878934624697336,
+      "wilson95": [
+        0.9813738486124,
+        0.9921493056804522
+      ]
+    }
+  },
+  "competition_increment": {
+    "points": 1.573849878934619,
+    "discordant_unrelated_only_vs_neighbors_only": [
+      39,
+      13
+    ],
+    "exact_mcnemar_p": 0.00040954145378258033,
+    "definition": "acc(golds+8 budget-matched unrelated) - acc(golds+8 retrieved neighbors), same slots",
+    "by_cohort": {
+      "original": {
+        "n": 414,
+        "points": 1.4492753623188406,
+        "discordants": [
+          8,
+          2
+        ],
+        "exact_mcnemar_p": 0.109375
+      },
+      "extension_only": {
+        "n": 1238,
+        "points": 1.615508885298869,
+        "discordants": [
+          31,
+          11
+        ],
+        "exact_mcnemar_p": 0.002887247974285856
+      }
+    }
+  },
+  "twin_competition_increment": {
+    "arms_capability_ok": {
+      "twins": {
+        "n": 1652,
+        "correct": 1613,
+        "rate": 0.9763922518159807,
+        "wilson95": [
+          0.9678912962005823,
+          0.9826828011052176
+        ]
+      },
+      "unrelated_twin": {
+        "n": 1652,
+        "correct": 1631,
+        "rate": 0.9872881355932204,
+        "wilson95": [
+          0.9806445871358145,
+          0.9916707220524561
+        ]
+      }
+    },
+    "points": 1.0895883777239712,
+    "discordant_unrelated_only_vs_twins_only": [
+      31,
+      13
+    ],
+    "exact_mcnemar_p": 0.009559878856634896,
+    "definition": "acc(golds+8 budget-matched unrelated) - acc(golds+8 evidence-similar near twins), same slots",
+    "twin_selection": "top-8 store paragraphs by max BGE-M3 cosine to either gold paragraph (golds excluded)",
+    "by_cohort": {
+      "original": {
+        "n": 414,
+        "points": 1.4492753623188406,
+        "discordants": [
+          7,
+          1
+        ],
+        "exact_mcnemar_p": 0.0703125
+      },
+      "extension_only": {
+        "n": 1238,
+        "points": 0.9693053311793215,
+        "discordants": [
+          24,
+          12
+        ],
+        "exact_mcnemar_p": 0.06524533522315323
+      }
+    },
+    "twin_overlap_with_neighbors_mean": 2.181598062953995,
+    "twin_in_fused50_mean": 3.8232445520581115,
+    "twin_contains_gold_answer_mean": 0.940677966101695,
+    "note": "twins may legitimately contain or support the gold answer (recorded above), which biases this contrast toward zero; exploratory, outside the confirmatory ledger"
+  },
+  "unrelated_vs_evidence_only": {
+    "discordants": [
+      0,
+      20
+    ],
+    "exact_mcnemar_p": 1.9073486328125e-06,
+    "note": "evidence_only is the capability gate (all correct by conditioning); count of capability-ok cases that fail with unrelated fill",
+    "unrelated_fail_rate_pct": 1.2106537530266337
+  },
+  "natural_flip_rate_retrieved_top20": {
+    "n_evidence_retrieved_capability_ok": 1355,
+    "flipped": 33,
+    "rate_pct": 2.4354243542435423,
+    "wilson95": [
+      0.017393418058282976,
+      0.034004379946281776
+    ],
+    "evidence_retrieval_rate_pct": 81.8452380952381,
+    "caveat": "per-pair non-contradiction is NOT model-certified here (no hosted annotator); the paired matched-budget contrast above is the transfer test"
+  },
+  "deletion": {
+    "n_pairs_sampled": 120,
+    "complete": 120,
+    "capability_ok": 119,
+    "arms": {
+      "intact": {
+        "n": 119,
+        "correct": 110,
+        "rate": 0.9243697478991597,
+        "wilson95": [
+          0.862495227337845,
+          0.9597027583391644
+        ]
+      },
+      "deleted": {
+        "n": 119,
+        "correct": 99,
+        "rate": 0.8319327731092437,
+        "wilson95": [
+          0.7546185865114623,
+          0.8884867686220401
+        ]
+      },
+      "random_deleted": {
+        "n": 119,
+        "correct": 110,
+        "rate": 0.9243697478991597,
+        "wilson95": [
+          0.862495227337845,
+          0.9597027583391644
+        ]
+      }
+    },
+    "drop_points": 9.243697478991598,
+    "diagnosed_discordants": [
+      11,
+      0
+    ],
+    "diagnosed_exact_p": 0.0009765625,
+    "random_delta_points": 0.0,
+    "random_discordants": [
+      1,
+      1
+    ],
+    "random_exact_p": 1.0,
+    "record_retrieved_intact_rate": 84.87394957983193,
+    "mean_dependents_per_record": 2.1092436974789917,
+    "note": "record = human-annotated gold paragraph serving >=2 human-written questions; each pair evaluates ONE dependent question end to end over the exactly edited store"
+  }
+}

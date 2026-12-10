@@ -1,0 +1,873 @@
+{
+  "protocol": "binary-premise-agreement-v1 (pre-registered)",
+  "n_sample": 120,
+  "n_labeled_by_both": 120,
+  "n_disagreements_A_vs_B": 1,
+  "n_unadjudicated_disagreements": 0,
+  "inter_annotator": {
+    "raw_agreement_3class": 0.9916666666666667,
+    "kappa_3class": 0.7966101694915265,
+    "raw_agreement_binary": 0.9916666666666667,
+    "kappa_binary": 0.7959183673469403
+  },
+  "human_vs_panel_majority": {
+    "n": 120,
+    "raw_agreement_binary": 0.9416666666666667,
+    "kappa_binary": 0.20152091254752816,
+    "panel_sensitivity_vs_human": 0.9491525423728814,
+    "panel_specificity_vs_human": 0.5
+  },
+  "human_yes_share": {
+    "k": 118,
+    "n": 120,
+    "rate": 0.9833333333333333,
+    "wilson95": [
+      0.941264037027841,
+      0.9954174354340789
+    ]
+  },
+  "panel_population_yes_rate": 0.9466666666666667,
+  "rogan_gladen_corrected_population_yes_rate": 0.9944654088050314,
+  "labels": {
+    "REL-00c514ff1e31059e": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-01b725c5eef244e3": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-030d80ba2d4ab6ae": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-04698c1379ade42e": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-04e2b60b2858e011": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-06ff32027d82cc85": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-07ccab9b18642aa1": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-09ef4a3f34b80d12": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-0e2e92c646751654": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-12668b4aed7448b7": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-132edcdbe8b89116": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-13a985ba1333dea7": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-13f23d6d4d5fb2e9": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-175336e9134b1967": {
+      "A": "no",
+      "B": "no",
+      "adjudicator": "",
+      "human": "no",
+      "panel": "yes"
+    },
+    "REL-1ab489ec0668af55": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-1e5f25aab78abbfd": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-21f7e70f96647aa7": {
+      "A": "yes",
+      "B": "unclear",
+      "adjudicator": "yes",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-24d00bf1b0e50e9d": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "no"
+    },
+    "REL-27be6177976d3221": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-31486a3e98d7adc9": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-31f64d861ea202db": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-333fbce272ea5ce0": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-34016157e01104e4": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-34c44c170c577733": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-350fd536a3763600": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-3b12b59dda844255": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-3ca642775fffdf56": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-40cb240f23efdbe4": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-434b79ea6a67acee": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-464189460d4032a6": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-4c8cc63d133134d8": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-4f186f259a4d030e": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-52997fb39789e7e4": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-533ea75b371558a9": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-56931f6a2b03fc67": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-59cfff0a0b182740": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-5badc26dccce5002": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-5c31e20342a40049": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-5d32512a73332d35": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-5e3ce19ee22ee1ee": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-5f13e1e394bd176e": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-61769e6469267ec8": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-661e207ecb1b4133": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-689bf9edc709b96a": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-6f4884f2539a0b66": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-71902d6b7f75c335": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-734188796f3041a1": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-774f52fc24822ee7": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-78ccea0ab85764a3": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-78db397db0d82efc": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-7b2e19803ad41e5e": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-7c14a05e77636808": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-7e21511caf48aeac": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-83453e32b14ad845": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-85bede93067ae5ac": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-85f11f7e3490db04": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-876f3993fac32f0a": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-87e67cb712cf0435": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-888404691c9f8783": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-88b6c81b4ffc5055": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-8c8f3d3e28a3d700": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-8cfdf8978bf2c471": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "no"
+    },
+    "REL-8d9910a38daab5b0": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-8efda97f07adbecc": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-90c65f75d06bb4f3": {
+      "A": "no",
+      "B": "no",
+      "adjudicator": "",
+      "human": "no",
+      "panel": "no"
+    },
+    "REL-91197895c179cf13": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-912e0d9685b81f17": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-91b1206f03a56336": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "no"
+    },
+    "REL-91e9df5faa0e34d2": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "no"
+    },
+    "REL-954fae2bdec26c50": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-958436a3f67ee196": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-97aff6c3b79bba23": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-9864c777b0c4d17b": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-9a28ebed26e28b45": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-9d07df4c73058035": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-9e6ebe3475f48cbe": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-a1ae1c552f2c1dc1": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-a53c20d5a181aae6": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-a7f62d4699986f16": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "no"
+    },
+    "REL-aaf98bb36a4850f3": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ab2c3f47e71188f2": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ae549d6848f52082": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b032202daeef1aa1": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b1792ea92fd5c15c": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b48a8673750b24ca": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b7b159d80fa82aeb": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b7fd18d0eeab70b2": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b81bc672b992f915": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-b88259857ccdfd20": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-bb4e8886698215f4": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-bb9d67bca13ee0b2": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-bf0f697bd02f9939": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-c1042599a97846a0": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-c489c52c292a0f2e": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-c5d16caf02655fa4": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-c65a55fe1066d3da": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-c7a52eb09ee3a997": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-c9d64a41936423af": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ca38cc1f95c84e42": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "no"
+    },
+    "REL-cc2a4a74af023124": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ccfcc6d2c022a069": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-cd9e3b85e2a3ebd1": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ce0ab5962cdf8fbf": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-d20305a650b418db": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-d570f325813f856b": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-d8aa8d6aaf635a55": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ddebfb72d9d9c403": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-e04d3350c30178f3": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-e604ac739ffecd10": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ea7f4ced61d4afea": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-eb8d06619e18b8c5": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ed5a6fdec8334678": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-ed5ac1f615884e07": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-f1b3e20af697e345": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-f22cdab664d2cf95": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-f2ecf1a12df8622d": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-f7870ca43fc0cd9b": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-fb75e6b731b8db24": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-fc340ec7368efccf": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    },
+    "REL-fd528383cdd74680": {
+      "A": "yes",
+      "B": "yes",
+      "adjudicator": "",
+      "human": "yes",
+      "panel": "yes"
+    }
+  }
+}
