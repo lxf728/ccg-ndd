@@ -81,7 +81,15 @@ python data_prep/eval_retrieval.py
 python data_prep/build_suite.py
 ```
 
-Retrieval is BM25 + BGE-M3 with reciprocal rank fusion (K=50, rrf_k=60, `configs/retrieval.yaml`). The drivers for each finding are in `experiments/f1_competition`, `f2_incidence`, `f3_removal` and `f4_interventions`, for example
+Retrieval is BM25 + BGE-M3 with reciprocal rank fusion (K=50, rrf_k=60, `configs/retrieval.yaml`). The retrieved contexts the natural-store drivers read are included under `results/longterm/_ctx_cache_v2/` (records from LongMemEval and LoCoMo, under their licenses). Before running the drivers, rebuild the fixed cohorts and the calibration sample:
+
+```bash
+python data_prep/freeze_evidence_chain.py              # fixed natural cohorts -> runs/clean_evidence_chain/
+python data_prep/materialize_prospective_contexts.py   # top-50 contexts of the 876-query frame, hashed
+python experiments/f2_incidence/run_prevalence_calibration.py --out results/experiments/prevalence_calibration_gemini25flash_v1 --freeze-only
+```
+
+The drivers check the context hashes against `data_frozen/` when they load. The drivers for each finding are in `experiments/f1_competition`, `f2_incidence`, `f3_removal` and `f4_interventions`, for example
 
 ```bash
 python experiments/f1_competition/run_fixed_budget_hosted.py --reader-model gemini-2.5-flash --judge-model gpt-5-nano --workers 16
