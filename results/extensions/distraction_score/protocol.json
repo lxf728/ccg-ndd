@@ -1,0 +1,53 @@
+{
+ "job": "J13",
+ "prereg_sha256": "1bfa5ff97a42ad7a3d39086614fa1864cc6f7a70e759b22c9e5d8daaccee7af9",
+ "cohort": "native_screen_qwen_v1 stage A, all stably confused queries",
+ "n_queries": 42,
+ "methods": [
+  "amiraz_full",
+  "amiraz_first",
+  "loo1",
+  "loo2",
+  "cert45",
+  "cert55",
+  "random"
+ ],
+ "n_units": 160,
+ "n_units_full": 42,
+ "fresh_runs_per_unit": 5,
+ "repaired_rule": ">=4/5 fresh runs correct",
+ "primary_test": "cert45 vs amiraz_full, exact two-sided McNemar on repaired indicators (42 queries)",
+ "secondary_tests": [
+  "cert45 vs loo1",
+  "cert45 vs random"
+ ],
+ "multiplicity": "Holm over the 3 tests",
+ "reader": "Qwen/Qwen3-8B",
+ "judge": "mistralai/Ministral-8B-Instruct-2410",
+ "reader_decoding": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "max_tokens": 512,
+  "seed": "crc32(seed_key|pass_index)"
+ },
+ "judge_decoding": {
+  "temperature": 0,
+  "max_tokens": 8
+ },
+ "prompt_sha256": {
+  "reader_system": "46d5980a5dca447c61d012e99e46628f13511d6ee2779dda9abf5f8eadc2d5d0",
+  "reader_user": "588bdcdea6ea41ebd41d02b5a06c64d78e216ed6fc6bfa3829375e2988219f6c",
+  "judge": "1e683847f7df4e78859731c65a7e7356ca2702df43f1876b879b42442942b733"
+ },
+ "inputs_sha256": {
+  "contexts": "68105a38c05cd2a5f5c31f7dae7dc51f9a7e91403e3a106b003970ff91373db1",
+  "j9_de_scores": "7e57355d0efad74a4c49a01265cf4032ace52ec13146ebbe044d9dea24583a28",
+  "stage_states": "c75043f6990bac73c2d1bd37d2b7e526f002d7b5a5fd72e96dd3ea6e92ef815a",
+  "nominations": "11880a2b1fe3035dd902ce39b3c8a7e08fa111f395a6a8b68b1dcebf004a0e93",
+  "units": "65fa7aad459e55ecac80e2761d8a33782d25d9f73e5e1b76c8f3de5214114b4c"
+ },
+ "missing_de_scores": 0
+}

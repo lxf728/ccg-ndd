@@ -1,0 +1,101 @@
+{
+ "gemini|native": {
+  "OR_error": 1.547,
+  "OR_error_CI": [
+   1.217,
+   1.966
+  ],
+  "p": 0.00037023611537428014,
+  "interaction_p_orig_vs_new": 0.45652844904208334,
+  "OR_error_orig96": 1.813,
+  "OR_error_new543": 1.457
+ },
+ "gemini|common": {
+  "OR_error": 1.663,
+  "OR_error_CI": [
+   1.141,
+   2.423
+  ],
+  "p": 0.008129676140602414,
+  "interaction_p_orig_vs_new": 0.36577644050117175,
+  "OR_error_orig96": 1.382,
+  "OR_error_new543": 1.987
+ },
+ "gemini|adjudicated": {
+  "OR_error": 1.77,
+  "OR_error_CI": [
+   1.281,
+   2.445
+  ],
+  "p": 0.0005341446025230777,
+  "interaction_p_orig_vs_new": 0.33550668164125075,
+  "OR_error_orig96": 1.499,
+  "OR_error_new543": 2.086
+ },
+ "gpt4omini|native": {
+  "OR_error": 1.606,
+  "OR_error_CI": [
+   1.276,
+   2.021
+  ],
+  "p": 5.368952629215267e-05,
+  "interaction_p_orig_vs_new": 0.06513224436223593,
+  "OR_error_orig96": 2.339,
+  "OR_error_new543": 1.415
+ },
+ "gpt4omini|common": {
+  "OR_error": 1.832,
+  "OR_error_CI": [
+   1.303,
+   2.576
+  ],
+  "p": 0.0004921786469803559,
+  "interaction_p_orig_vs_new": 0.49660187739459316,
+  "OR_error_orig96": 2.175,
+  "OR_error_new543": 1.705
+ },
+ "gpt4omini|adjudicated": {
+  "OR_error": 1.978,
+  "OR_error_CI": [
+   1.399,
+   2.796
+  ],
+  "p": 0.00011310207332806759,
+  "interaction_p_orig_vs_new": 0.5076145880821543,
+  "OR_error_orig96": 2.348,
+  "OR_error_new543": 1.844
+ },
+ "qwen3_8b|native": {
+  "OR_error": 1.859,
+  "OR_error_CI": [
+   1.01,
+   3.422
+  ],
+  "p": 0.046454065610744444,
+  "interaction_p_orig_vs_new": 0.22756081613524182,
+  "OR_error_orig96": 2.937,
+  "OR_error_new543": 1.46
+ },
+ "qwen3_8b|common": {
+  "OR_error": 1.371,
+  "OR_error_CI": [
+   0.99,
+   1.897
+  ],
+  "p": 0.0572902955244485,
+  "interaction_p_orig_vs_new": 0.7390189491423622,
+  "OR_error_orig96": 1.489,
+  "OR_error_new543": 1.326
+ },
+ "qwen3_8b|adjudicated": {
+  "OR_error": 1.253,
+  "OR_error_CI": [
+   0.882,
+   1.781
+  ],
+  "p": 0.20859386323959261,
+  "interaction_p_orig_vs_new": 0.7106328988451136,
+  "OR_error_orig96": 1.139,
+  "OR_error_new543": 1.32
+ }
+}

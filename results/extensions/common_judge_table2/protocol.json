@@ -1,0 +1,18 @@
+{
+ "job": "J15",
+ "prereg_sha256": "93894b50e99b0cb2d11192a430c5afcf54a36ee2ffcdcf9c447e50ee79f4ddb8",
+ "units_sha256": "dfd76873882b4afa55b888f3512a08aab248cfd78fd9fe37e4c199c75ad47073",
+ "n_units": 155,
+ "jb2_inputs": {
+  "answer_occurrences": "60834dde03288b377453953ad704d9ee06bd6aa43d9c56051586b9892dedade4",
+  "verdicts": "6fd945c999041967a0a86b3f5ccfd64a80045d1b6b8f37667bdfebce144f7f9f",
+  "protocol": "a1937bfc650f8e250e00cf496b25399c03e1fd0ca3fb335f186823857f37a0c5"
+ },
+ "code_sha256": {
+  "j15_common.py": "68dd753162c58774b46896510ddec1d25ded14d699f1d11e7cc1231af72755d5",
+  "j15_build.py": "f51b918cd8a5733239217e2e43389f4bba0f374cc2e08cd2c81d67d4ded8ffcc",
+  "j15_run.py": "c12e6abd885cf3c6e68d835ac969f43f8e3c365a7d73af1ebe0ac1ce0a1ed206",
+  "j15_analyze.py": "ab5cec46731e245ba94b542cc70b7bad935f4a8c801a7d5ab60c3e0e9fc93a85",
+  "serve_model.sh": "0dc77279714b20a93a9d5ad660d1f4636f54255a4014d2f4684c36d46d74334b"
+ }
+}

@@ -1,0 +1,2811 @@
+{
+ "baseline": [
+  {
+   "reader": "flash",
+   "reproduced": true,
+   "confused_queries": 27,
+   "screened_queries": 26,
+   "screened_pairs": 48,
+   "selected": 12,
+   "confirmed": 5,
+   "heldout_pass_total": 10,
+   "heldout_precision": 0.4166666666666667,
+   "heldout_precision_wilson95": [
+    0.19326031365875665,
+    0.6804886874504503
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 36,
+   "false_alarm_rate": 0.1388888888888889,
+   "false_alarm_wilson95": [
+    0.06081815009132838,
+    0.286595303893562
+   ],
+   "selected_unconfirmed": 7,
+   "selected_query_n": 10,
+   "confirmed_query_n": 5,
+   "dvr": {
+    "points": 24.374999999999993,
+    "ci95_points": [
+     11.249999999999998,
+     36.875
+    ],
+    "n_edges": 48,
+    "n_queries": 26
+   },
+   "edge_sign_positive": 31,
+   "edge_sign_negative": 7,
+   "edge_sign_p_reference": 0.00011616700794547796,
+   "p_multiplicity_adjusted": null,
+   "multiplicity_note": "Paper descriptive edge sign-test reference; no F3 family correction specified.",
+   "fresh_full_failure_rate_query_level": 0.7
+  },
+  {
+   "reader": "qwen",
+   "reproduced": true,
+   "confused_queries": 42,
+   "screened_queries": 25,
+   "screened_pairs": 225,
+   "selected": 177,
+   "confirmed": 138,
+   "heldout_pass_total": 149,
+   "heldout_precision": 0.7796610169491526,
+   "heldout_precision_wilson95": [
+    0.713020574860883,
+    0.8344202644555007
+   ],
+   "false_alarms_k": 11,
+   "false_alarms_n": 48,
+   "false_alarm_rate": 0.22916666666666666,
+   "false_alarm_wilson95": [
+    0.13307826266911232,
+    0.3653926409000346
+   ],
+   "selected_unconfirmed": 39,
+   "selected_query_n": 24,
+   "confirmed_query_n": 22,
+   "dvr": {
+    "points": 47.11111111111111,
+    "ci95_points": [
+     22.673189570265933,
+     72.10542661000326
+    ],
+    "n_edges": 225,
+    "n_queries": 25
+   },
+   "edge_sign_positive": 139,
+   "edge_sign_negative": 30,
+   "edge_sign_p_reference": 5.677139451993253e-18,
+   "p_multiplicity_adjusted": null,
+   "multiplicity_note": "Paper descriptive edge sign-test reference; no F3 family correction specified.",
+   "fresh_full_failure_rate_query_level": 0.924
+  },
+  {
+   "reader": "llama",
+   "reproduced": true,
+   "confused_queries": 22,
+   "screened_queries": 17,
+   "screened_pairs": 160,
+   "selected": 9,
+   "confirmed": 3,
+   "heldout_pass_total": 8,
+   "heldout_precision": 0.3333333333333333,
+   "heldout_precision_wilson95": [
+    0.1205838183869109,
+    0.6457978644196036
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 151,
+   "false_alarm_rate": 0.033112582781456956,
+   "false_alarm_wilson95": [
+    0.0142250453732045,
+    0.0751661223806623
+   ],
+   "selected_unconfirmed": 6,
+   "selected_query_n": 5,
+   "confirmed_query_n": 3,
+   "dvr": {
+    "points": 4.562500000000001,
+    "ci95_points": [
+     -7.517594863656036,
+     23.367402395740907
+    ],
+    "n_edges": 160,
+    "n_queries": 17
+   },
+   "edge_sign_positive": 62,
+   "edge_sign_negative": 60,
+   "edge_sign_p_reference": 0.92791079960554,
+   "p_multiplicity_adjusted": null,
+   "multiplicity_note": "Paper descriptive edge sign-test reference; no F3 family correction specified.",
+   "fresh_full_failure_rate_query_level": 0.6647058823529413
+  },
+  {
+   "reader": "ministral",
+   "reproduced": true,
+   "confused_queries": 28,
+   "screened_queries": 20,
+   "screened_pairs": 197,
+   "selected": 22,
+   "confirmed": 4,
+   "heldout_pass_total": 20,
+   "heldout_precision": 0.18181818181818182,
+   "heldout_precision_wilson95": [
+    0.07306884583422052,
+    0.38516607437126543
+   ],
+   "false_alarms_k": 16,
+   "false_alarms_n": 175,
+   "false_alarm_rate": 0.09142857142857143,
+   "false_alarm_wilson95": [
+    0.05706151127298497,
+    0.14334760558972554
+   ],
+   "selected_unconfirmed": 18,
+   "selected_query_n": 6,
+   "confirmed_query_n": 4,
+   "dvr": {
+    "points": 11.015228426395938,
+    "ci95_points": [
+     0.6309162621359214,
+     26.234567901234563
+    ],
+    "n_edges": 197,
+    "n_queries": 20
+   },
+   "edge_sign_positive": 98,
+   "edge_sign_negative": 51,
+   "edge_sign_p_reference": 0.00014628394729286523,
+   "p_multiplicity_adjusted": null,
+   "multiplicity_note": "Paper descriptive edge sign-test reference; no F3 family correction specified.",
+   "fresh_full_failure_rate_query_level": 0.68
+  },
+  {
+   "reader": "discovery",
+   "reproduced": true,
+   "screened_pairs": 225,
+   "screened_source_queries": 177,
+   "selected": 44,
+   "confirmed": 44,
+   "heldout_pass_total": 45,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.9197043962415192,
+    1.0
+   ],
+   "false_alarms_k": 1,
+   "false_alarms_n": 181,
+   "false_alarm_rate": 0.0055248618784530384,
+   "false_alarm_wilson95": [
+    0.0009759404463862975,
+    0.030626595358963768
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 43,
+   "confirmed_query_n": 43,
+   "dvr": {
+    "points": 13.200000000000001,
+    "ci95_points": [
+     6.814063930424168,
+     19.592760180995477
+    ],
+    "n_edges": 225,
+    "n_queries": 177
+   },
+   "first_two_2of2_selected": 43,
+   "pooled_8of10_selected": 44,
+   "independent_check_failure_reproduced_k": 181,
+   "independent_check_failure_reproduced_n": 225,
+   "independent_check_same_removal_recovers_k": 46,
+   "independent_check_same_removal_recovers_n": 181,
+   "neutral_replacement_k": 17,
+   "neutral_replacement_n": 44,
+   "edge_sign_positive": 62,
+   "edge_sign_negative": 35,
+   "edge_sign_p_reference": 0.007959455422446682,
+   "p_multiplicity_adjusted": null,
+   "independent_check_note": "These Table 16 numbers come from saved neutral_eval booleans: full_correct = pass1_correct AND pass2_correct. Therefore 181/225 means at least one full pass is wrong, not necessarily both wrong. The stored per-pass judgment bits are not retained here. Table 16 labels this check one-pass; neither a one-pass rate nor strict 2/2 failure reproduction is established by these booleans."
+  }
+ ],
+ "thresholds": [
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 25,
+   "confirmed": 15,
+   "heldout_pass_total": 22,
+   "heldout_precision": 0.6,
+   "heldout_precision_wilson95": [
+    0.40739457358967,
+    0.7659669762225203
+   ],
+   "false_alarms_k": 7,
+   "false_alarms_n": 23,
+   "false_alarm_rate": 0.30434782608695654,
+   "false_alarm_wilson95": [
+    0.15604024453214022,
+    0.508657562687592
+   ],
+   "selected_unconfirmed": 10,
+   "selected_query_n": 16,
+   "confirmed_query_n": 11,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 32.8,
+   "selected_dvr_ci95_points": [
+    16.8,
+    48.18181818181818
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 16,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 25,
+   "confirmed": 8,
+   "heldout_pass_total": 10,
+   "heldout_precision": 0.32,
+   "heldout_precision_wilson95": [
+    0.17205190306907978,
+    0.5158973072689775
+   ],
+   "false_alarms_k": 2,
+   "false_alarms_n": 23,
+   "false_alarm_rate": 0.08695652173913043,
+   "false_alarm_wilson95": [
+    0.024180004484220363,
+    0.26795981075743663
+   ],
+   "selected_unconfirmed": 17,
+   "selected_query_n": 16,
+   "confirmed_query_n": 8,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 32.8,
+   "selected_dvr_ci95_points": [
+    16.8,
+    48.18181818181818
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 16,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 25,
+   "confirmed": 1,
+   "heldout_pass_total": 1,
+   "heldout_precision": 0.04,
+   "heldout_precision_wilson95": [
+    0.007096233501987265,
+    0.19544063736193734
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 23,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.14311661845042686
+   ],
+   "selected_unconfirmed": 24,
+   "selected_query_n": 16,
+   "confirmed_query_n": 1,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 32.8,
+   "selected_dvr_ci95_points": [
+    16.8,
+    48.18181818181818
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 16,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 12,
+   "confirmed": 7,
+   "heldout_pass_total": 22,
+   "heldout_precision": 0.5833333333333334,
+   "heldout_precision_wilson95": [
+    0.31951131254954973,
+    0.8067396863412435
+   ],
+   "false_alarms_k": 15,
+   "false_alarms_n": 36,
+   "false_alarm_rate": 0.4166666666666667,
+   "false_alarm_wilson95": [
+    0.2714056205144606,
+    0.5779974842512834
+   ],
+   "selected_unconfirmed": 5,
+   "selected_query_n": 10,
+   "confirmed_query_n": 6,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 43.333333333333336,
+   "selected_dvr_ci95_points": [
+    25.454545454545453,
+    56.249999999999986
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 10,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "paper split-block rule reproduced",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 12,
+   "confirmed": 5,
+   "heldout_pass_total": 10,
+   "heldout_precision": 0.4166666666666667,
+   "heldout_precision_wilson95": [
+    0.19326031365875665,
+    0.6804886874504503
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 36,
+   "false_alarm_rate": 0.1388888888888889,
+   "false_alarm_wilson95": [
+    0.06081815009132838,
+    0.286595303893562
+   ],
+   "selected_unconfirmed": 7,
+   "selected_query_n": 10,
+   "confirmed_query_n": 5,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 43.333333333333336,
+   "selected_dvr_ci95_points": [
+    25.454545454545453,
+    56.249999999999986
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 10,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 12,
+   "confirmed": 1,
+   "heldout_pass_total": 1,
+   "heldout_precision": 0.08333333333333333,
+   "heldout_precision_wilson95": [
+    0.014865094404917095,
+    0.35387991114111694
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 36,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.09641862859446367
+   ],
+   "selected_unconfirmed": 11,
+   "selected_query_n": 10,
+   "confirmed_query_n": 1,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 43.333333333333336,
+   "selected_dvr_ci95_points": [
+    25.454545454545453,
+    56.249999999999986
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 10,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 4,
+   "confirmed": 4,
+   "heldout_pass_total": 22,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.5101091635454027,
+    1.0
+   ],
+   "false_alarms_k": 18,
+   "false_alarms_n": 44,
+   "false_alarm_rate": 0.4090909090909091,
+   "false_alarm_wilson95": [
+    0.2768785562754973,
+    0.555902462589681
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 3,
+   "confirmed_query_n": 3,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 55.00000000000001,
+   "selected_dvr_ci95_points": [
+    0.0,
+    100.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 3,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 4,
+   "confirmed": 2,
+   "heldout_pass_total": 10,
+   "heldout_precision": 0.5,
+   "heldout_precision_wilson95": [
+    0.15003898915214947,
+    0.8499610108478506
+   ],
+   "false_alarms_k": 8,
+   "false_alarms_n": 44,
+   "false_alarm_rate": 0.18181818181818182,
+   "false_alarm_wilson95": [
+    0.09512805715627728,
+    0.3196055088718468
+   ],
+   "selected_unconfirmed": 2,
+   "selected_query_n": 3,
+   "confirmed_query_n": 2,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 55.00000000000001,
+   "selected_dvr_ci95_points": [
+    0.0,
+    100.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 3,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 48,
+   "selected": 4,
+   "confirmed": 0,
+   "heldout_pass_total": 1,
+   "heldout_precision": 0.0,
+   "heldout_precision_wilson95": [
+    0.0,
+    0.4898908364545973
+   ],
+   "false_alarms_k": 1,
+   "false_alarms_n": 44,
+   "false_alarm_rate": 0.022727272727272728,
+   "false_alarm_wilson95": [
+    0.004023252060053224,
+    0.11807709698213287
+   ],
+   "selected_unconfirmed": 4,
+   "selected_query_n": 3,
+   "confirmed_query_n": 0,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 55.00000000000001,
+   "selected_dvr_ci95_points": [
+    0.0,
+    100.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 3,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 8,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 48,
+   "selected": 7,
+   "pooled_qualifying_pairs": 7,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 6,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": 55.714285714285715,
+   "selected_dvr_ci95_points": [
+    33.33333333333333,
+    75.0
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 6,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "flash",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 10,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 48,
+   "selected": 0,
+   "pooled_qualifying_pairs": 0,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 0,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 24.374999999999993,
+   "all_screen_dvr_ci95_points": [
+    11.249999999999998,
+    36.875
+   ],
+   "selected_dvr_points": null,
+   "selected_dvr_ci95_points": null,
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 0,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 193,
+   "confirmed": 177,
+   "heldout_pass_total": 188,
+   "heldout_precision": 0.917098445595855,
+   "heldout_precision_wilson95": [
+    0.8695885333451808,
+    0.9483285912513065
+   ],
+   "false_alarms_k": 11,
+   "false_alarms_n": 32,
+   "false_alarm_rate": 0.34375,
+   "false_alarm_wilson95": [
+    0.20410437924433172,
+    0.5168891202103778
+   ],
+   "selected_unconfirmed": 16,
+   "selected_query_n": 24,
+   "confirmed_query_n": 24,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 49.5336787564767,
+   "selected_dvr_ci95_points": [
+    23.07671957671958,
+    76.62582499467742
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 24,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 193,
+   "confirmed": 144,
+   "heldout_pass_total": 149,
+   "heldout_precision": 0.7461139896373057,
+   "heldout_precision_wilson95": [
+    0.6803203898630995,
+    0.8023015159547034
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 32,
+   "false_alarm_rate": 0.15625,
+   "false_alarm_wilson95": [
+    0.0686442028250571,
+    0.3175414959753039
+   ],
+   "selected_unconfirmed": 49,
+   "selected_query_n": 24,
+   "confirmed_query_n": 22,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 49.5336787564767,
+   "selected_dvr_ci95_points": [
+    23.07671957671958,
+    76.62582499467742
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 24,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 193,
+   "confirmed": 117,
+   "heldout_pass_total": 118,
+   "heldout_precision": 0.6062176165803109,
+   "heldout_precision_wilson95": [
+    0.5358586110653526,
+    0.6724308430244362
+   ],
+   "false_alarms_k": 1,
+   "false_alarms_n": 32,
+   "false_alarm_rate": 0.03125,
+   "false_alarm_wilson95": [
+    0.005537860164003122,
+    0.15744263820012558
+   ],
+   "selected_unconfirmed": 76,
+   "selected_query_n": 24,
+   "confirmed_query_n": 18,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 49.5336787564767,
+   "selected_dvr_ci95_points": [
+    23.07671957671958,
+    76.62582499467742
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 24,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 177,
+   "confirmed": 170,
+   "heldout_pass_total": 188,
+   "heldout_precision": 0.96045197740113,
+   "heldout_precision_wilson95": [
+    0.9206288831613962,
+    0.9807131048039626
+   ],
+   "false_alarms_k": 18,
+   "false_alarms_n": 48,
+   "false_alarm_rate": 0.375,
+   "false_alarm_wilson95": [
+    0.25215266760868205,
+    0.5163723648078473
+   ],
+   "selected_unconfirmed": 7,
+   "selected_query_n": 24,
+   "confirmed_query_n": 24,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 53.785310734463266,
+   "selected_dvr_ci95_points": [
+    26.877974111362235,
+    81.0533428165007
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 24,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "paper split-block rule reproduced",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 177,
+   "confirmed": 138,
+   "heldout_pass_total": 149,
+   "heldout_precision": 0.7796610169491526,
+   "heldout_precision_wilson95": [
+    0.713020574860883,
+    0.8344202644555007
+   ],
+   "false_alarms_k": 11,
+   "false_alarms_n": 48,
+   "false_alarm_rate": 0.22916666666666666,
+   "false_alarm_wilson95": [
+    0.13307826266911232,
+    0.3653926409000346
+   ],
+   "selected_unconfirmed": 39,
+   "selected_query_n": 24,
+   "confirmed_query_n": 22,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 53.785310734463266,
+   "selected_dvr_ci95_points": [
+    26.877974111362235,
+    81.0533428165007
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 24,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 177,
+   "confirmed": 115,
+   "heldout_pass_total": 118,
+   "heldout_precision": 0.6497175141242938,
+   "heldout_precision_wilson95": [
+    0.5769347604477979,
+    0.7161396282771346
+   ],
+   "false_alarms_k": 3,
+   "false_alarms_n": 48,
+   "false_alarm_rate": 0.0625,
+   "false_alarm_wilson95": [
+    0.021483232908389285,
+    0.1683543805494635
+   ],
+   "selected_unconfirmed": 62,
+   "selected_query_n": 24,
+   "confirmed_query_n": 18,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 53.785310734463266,
+   "selected_dvr_ci95_points": [
+    26.877974111362235,
+    81.0533428165007
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 24,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 142,
+   "confirmed": 141,
+   "heldout_pass_total": 188,
+   "heldout_precision": 0.9929577464788732,
+   "heldout_precision_wilson95": [
+    0.9611907282841454,
+    0.9987557857734521
+   ],
+   "false_alarms_k": 47,
+   "false_alarms_n": 83,
+   "false_alarm_rate": 0.5662650602409639,
+   "false_alarm_wilson95": [
+    0.4590592640283887,
+    0.667608345537133
+   ],
+   "selected_unconfirmed": 1,
+   "selected_query_n": 20,
+   "confirmed_query_n": 20,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 54.647887323943664,
+   "selected_dvr_ci95_points": [
+    25.082666776614165,
+    85.27619425105122
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 20,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 142,
+   "confirmed": 125,
+   "heldout_pass_total": 149,
+   "heldout_precision": 0.8802816901408451,
+   "heldout_precision_wilson95": [
+    0.8166349472995467,
+    0.9238952206877431
+   ],
+   "false_alarms_k": 24,
+   "false_alarms_n": 83,
+   "false_alarm_rate": 0.2891566265060241,
+   "false_alarm_wilson95": [
+    0.20267448849174827,
+    0.3942922083452287
+   ],
+   "selected_unconfirmed": 17,
+   "selected_query_n": 20,
+   "confirmed_query_n": 19,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 54.647887323943664,
+   "selected_dvr_ci95_points": [
+    25.082666776614165,
+    85.27619425105122
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 20,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 142,
+   "confirmed": 111,
+   "heldout_pass_total": 118,
+   "heldout_precision": 0.7816901408450704,
+   "heldout_precision_wilson95": [
+    0.7068168597775594,
+    0.8417240053982106
+   ],
+   "false_alarms_k": 7,
+   "false_alarms_n": 83,
+   "false_alarm_rate": 0.08433734939759036,
+   "false_alarm_wilson95": [
+    0.04145333632101998,
+    0.16399529458616308
+   ],
+   "selected_unconfirmed": 31,
+   "selected_query_n": 20,
+   "confirmed_query_n": 15,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 54.647887323943664,
+   "selected_dvr_ci95_points": [
+    25.082666776614165,
+    85.27619425105122
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 20,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 8,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 225,
+   "selected": 161,
+   "pooled_qualifying_pairs": 161,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 23,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 55.15527950310559,
+   "selected_dvr_ci95_points": [
+    26.484176826773588,
+    83.5081094527363
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 23,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "qwen",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 10,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 225,
+   "selected": 111,
+   "pooled_qualifying_pairs": 111,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 15,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 47.11111111111111,
+   "all_screen_dvr_ci95_points": [
+    22.673189570265933,
+    72.10542661000326
+   ],
+   "selected_dvr_points": 53.96396396396397,
+   "selected_dvr_ci95_points": [
+    20.727108927108926,
+    92.62822026620867
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 15,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 15,
+   "confirmed": 9,
+   "heldout_pass_total": 43,
+   "heldout_precision": 0.6,
+   "heldout_precision_wilson95": [
+    0.357468301206246,
+    0.8017550385865841
+   ],
+   "false_alarms_k": 34,
+   "false_alarms_n": 145,
+   "false_alarm_rate": 0.23448275862068965,
+   "false_alarm_wilson95": [
+    0.17292715813532158,
+    0.30974386235796636
+   ],
+   "selected_unconfirmed": 6,
+   "selected_query_n": 7,
+   "confirmed_query_n": 6,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 60.0,
+   "selected_dvr_ci95_points": [
+    35.714285714285715,
+    83.33333333333334
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 7,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 15,
+   "confirmed": 5,
+   "heldout_pass_total": 8,
+   "heldout_precision": 0.3333333333333333,
+   "heldout_precision_wilson95": [
+    0.1517632443971473,
+    0.5828645226148023
+   ],
+   "false_alarms_k": 3,
+   "false_alarms_n": 145,
+   "false_alarm_rate": 0.020689655172413793,
+   "false_alarm_wilson95": [
+    0.007060912231321711,
+    0.05905950138643182
+   ],
+   "selected_unconfirmed": 10,
+   "selected_query_n": 7,
+   "confirmed_query_n": 4,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 60.0,
+   "selected_dvr_ci95_points": [
+    35.714285714285715,
+    83.33333333333334
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 7,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 15,
+   "confirmed": 3,
+   "heldout_pass_total": 3,
+   "heldout_precision": 0.2,
+   "heldout_precision_wilson95": [
+    0.07047549346981563,
+    0.45185448715169363
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 145,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    1.734723475976807e-18,
+    0.02580906456528246
+   ],
+   "selected_unconfirmed": 12,
+   "selected_query_n": 7,
+   "confirmed_query_n": 3,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 60.0,
+   "selected_dvr_ci95_points": [
+    35.714285714285715,
+    83.33333333333334
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 7,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 9,
+   "confirmed": 7,
+   "heldout_pass_total": 43,
+   "heldout_precision": 0.7777777777777778,
+   "heldout_precision_wilson95": [
+    0.45258896910698887,
+    0.9367748928821533
+   ],
+   "false_alarms_k": 36,
+   "false_alarms_n": 151,
+   "false_alarm_rate": 0.23841059602649006,
+   "false_alarm_wilson95": [
+    0.1774710798765469,
+    0.3123296453188821
+   ],
+   "selected_unconfirmed": 2,
+   "selected_query_n": 5,
+   "confirmed_query_n": 5,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 75.55555555555556,
+   "selected_dvr_ci95_points": [
+    47.5,
+    96.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 5,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "paper split-block rule reproduced",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 9,
+   "confirmed": 3,
+   "heldout_pass_total": 8,
+   "heldout_precision": 0.3333333333333333,
+   "heldout_precision_wilson95": [
+    0.1205838183869109,
+    0.6457978644196036
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 151,
+   "false_alarm_rate": 0.033112582781456956,
+   "false_alarm_wilson95": [
+    0.0142250453732045,
+    0.0751661223806623
+   ],
+   "selected_unconfirmed": 6,
+   "selected_query_n": 5,
+   "confirmed_query_n": 3,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 75.55555555555556,
+   "selected_dvr_ci95_points": [
+    47.5,
+    96.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 5,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 9,
+   "confirmed": 3,
+   "heldout_pass_total": 3,
+   "heldout_precision": 0.3333333333333333,
+   "heldout_precision_wilson95": [
+    0.1205838183869109,
+    0.6457978644196036
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 151,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.02480898106974387
+   ],
+   "selected_unconfirmed": 6,
+   "selected_query_n": 5,
+   "confirmed_query_n": 3,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 75.55555555555556,
+   "selected_dvr_ci95_points": [
+    47.5,
+    96.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 5,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 5,
+   "confirmed": 4,
+   "heldout_pass_total": 43,
+   "heldout_precision": 0.8,
+   "heldout_precision_wilson95": [
+    0.37553462976252533,
+    0.9637758913675698
+   ],
+   "false_alarms_k": 39,
+   "false_alarms_n": 155,
+   "false_alarm_rate": 0.25161290322580643,
+   "false_alarm_wilson95": [
+    0.1898699079730926,
+    0.32537000123146637
+   ],
+   "selected_unconfirmed": 1,
+   "selected_query_n": 4,
+   "confirmed_query_n": 4,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 68.0,
+   "selected_dvr_ci95_points": [
+    40.0,
+    100.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 4,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 5,
+   "confirmed": 3,
+   "heldout_pass_total": 8,
+   "heldout_precision": 0.6,
+   "heldout_precision_wilson95": [
+    0.2307242812760128,
+    0.882379225767352
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 155,
+   "false_alarm_rate": 0.03225806451612903,
+   "false_alarm_wilson95": [
+    0.01385587712109963,
+    0.0732842116407321
+   ],
+   "selected_unconfirmed": 2,
+   "selected_query_n": 4,
+   "confirmed_query_n": 3,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 68.0,
+   "selected_dvr_ci95_points": [
+    40.0,
+    100.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 4,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 160,
+   "selected": 5,
+   "confirmed": 3,
+   "heldout_pass_total": 3,
+   "heldout_precision": 0.6,
+   "heldout_precision_wilson95": [
+    0.2307242812760128,
+    0.882379225767352
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 155,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.024184232814371848
+   ],
+   "selected_unconfirmed": 2,
+   "selected_query_n": 4,
+   "confirmed_query_n": 3,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 68.0,
+   "selected_dvr_ci95_points": [
+    40.0,
+    100.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 4,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 8,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 160,
+   "selected": 4,
+   "pooled_qualifying_pairs": 4,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 4,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 90.0,
+   "selected_dvr_ci95_points": [
+    80.0,
+    100.0
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 4,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "llama",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 10,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 160,
+   "selected": 3,
+   "pooled_qualifying_pairs": 3,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 3,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 4.562500000000001,
+   "all_screen_dvr_ci95_points": [
+    -7.517594863656036,
+    23.367402395740907
+   ],
+   "selected_dvr_points": 93.33333333333333,
+   "selected_dvr_ci95_points": [
+    80.00000000000001,
+    100.0
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 3,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 58,
+   "confirmed": 13,
+   "heldout_pass_total": 44,
+   "heldout_precision": 0.22413793103448276,
+   "heldout_precision_wilson95": [
+    0.1359366061140974,
+    0.3466111763891869
+   ],
+   "false_alarms_k": 31,
+   "false_alarms_n": 139,
+   "false_alarm_rate": 0.22302158273381295,
+   "false_alarm_wilson95": [
+    0.16180009480995902,
+    0.2991407228229911
+   ],
+   "selected_unconfirmed": 45,
+   "selected_query_n": 10,
+   "confirmed_query_n": 7,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 9.655172413793103,
+   "selected_dvr_ci95_points": [
+    0.6379654255319148,
+    33.147619047618974
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 10,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 58,
+   "confirmed": 7,
+   "heldout_pass_total": 20,
+   "heldout_precision": 0.1206896551724138,
+   "heldout_precision_wilson95": [
+    0.059709660482407195,
+    0.22879354045960884
+   ],
+   "false_alarms_k": 13,
+   "false_alarms_n": 139,
+   "false_alarm_rate": 0.09352517985611511,
+   "false_alarm_wilson95": [
+    0.05547239293226588,
+    0.153440755022583
+   ],
+   "selected_unconfirmed": 51,
+   "selected_query_n": 10,
+   "confirmed_query_n": 5,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 9.655172413793103,
+   "selected_dvr_ci95_points": [
+    0.6379654255319148,
+    33.147619047618974
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 10,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 58,
+   "confirmed": 2,
+   "heldout_pass_total": 2,
+   "heldout_precision": 0.034482758620689655,
+   "heldout_precision_wilson95": [
+    0.009507928331165413,
+    0.11729145464312694
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 139,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.026893164298442428
+   ],
+   "selected_unconfirmed": 56,
+   "selected_query_n": 10,
+   "confirmed_query_n": 2,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 9.655172413793103,
+   "selected_dvr_ci95_points": [
+    0.6379654255319148,
+    33.147619047618974
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 10,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 22,
+   "confirmed": 5,
+   "heldout_pass_total": 44,
+   "heldout_precision": 0.22727272727272727,
+   "heldout_precision_wilson95": [
+    0.10123039985248516,
+    0.4343995317522171
+   ],
+   "false_alarms_k": 39,
+   "false_alarms_n": 175,
+   "false_alarm_rate": 0.22285714285714286,
+   "false_alarm_wilson95": [
+    0.16752758987666247,
+    0.2900925803029384
+   ],
+   "selected_unconfirmed": 17,
+   "selected_query_n": 6,
+   "confirmed_query_n": 5,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 13.636363636363635,
+   "selected_dvr_ci95_points": [
+    2.592592592592593,
+    80.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 6,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "paper split-block rule reproduced",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 22,
+   "confirmed": 4,
+   "heldout_pass_total": 20,
+   "heldout_precision": 0.18181818181818182,
+   "heldout_precision_wilson95": [
+    0.07306884583422052,
+    0.38516607437126543
+   ],
+   "false_alarms_k": 16,
+   "false_alarms_n": 175,
+   "false_alarm_rate": 0.09142857142857143,
+   "false_alarm_wilson95": [
+    0.05706151127298497,
+    0.14334760558972554
+   ],
+   "selected_unconfirmed": 18,
+   "selected_query_n": 6,
+   "confirmed_query_n": 4,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 13.636363636363635,
+   "selected_dvr_ci95_points": [
+    2.592592592592593,
+    80.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 6,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 22,
+   "confirmed": 2,
+   "heldout_pass_total": 2,
+   "heldout_precision": 0.09090909090909091,
+   "heldout_precision_wilson95": [
+    0.025295428990995267,
+    0.27814946841605814
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 175,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.02147968846835207
+   ],
+   "selected_unconfirmed": 20,
+   "selected_query_n": 6,
+   "confirmed_query_n": 2,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 13.636363636363635,
+   "selected_dvr_ci95_points": [
+    2.592592592592593,
+    80.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 6,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 1,
+   "confirmed": 1,
+   "heldout_pass_total": 44,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.20654931437723745,
+    1.0
+   ],
+   "false_alarms_k": 43,
+   "false_alarms_n": 196,
+   "false_alarm_rate": 0.2193877551020408,
+   "false_alarm_wilson95": [
+    0.16715297935594264,
+    0.2824106865163303
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 1,
+   "confirmed_query_n": 1,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 0.0,
+   "selected_dvr_ci95_points": [
+    0.0,
+    0.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 1,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 1,
+   "confirmed": 1,
+   "heldout_pass_total": 20,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.20654931437723745,
+    1.0
+   ],
+   "false_alarms_k": 19,
+   "false_alarms_n": 196,
+   "false_alarm_rate": 0.09693877551020408,
+   "false_alarm_wilson95": [
+    0.0629397593461776,
+    0.1464335061794508
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 1,
+   "confirmed_query_n": 1,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 0.0,
+   "selected_dvr_ci95_points": [
+    0.0,
+    0.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 1,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 197,
+   "selected": 1,
+   "confirmed": 1,
+   "heldout_pass_total": 2,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.20654931437723745,
+    1.0
+   ],
+   "false_alarms_k": 1,
+   "false_alarms_n": 196,
+   "false_alarm_rate": 0.00510204081632653,
+   "false_alarm_wilson95": [
+    0.0009012039505642017,
+    0.028329261315080803
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 1,
+   "confirmed_query_n": 1,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 0.0,
+   "selected_dvr_ci95_points": [
+    0.0,
+    0.0
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 1,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 8,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 197,
+   "selected": 4,
+   "pooled_qualifying_pairs": 4,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 4,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 57.49999999999999,
+   "selected_dvr_ci95_points": [
+    20.0,
+    85.00000000000001
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 4,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "ministral",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 10,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 197,
+   "selected": 1,
+   "pooled_qualifying_pairs": 1,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 1,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 11.015228426395938,
+   "all_screen_dvr_ci95_points": [
+    0.6309162621359214,
+    26.234567901234563
+   ],
+   "selected_dvr_points": 0.0,
+   "selected_dvr_ci95_points": [
+    0.0,
+    0.0
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 1,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 49,
+   "confirmed": 46,
+   "heldout_pass_total": 51,
+   "heldout_precision": 0.9387755102040817,
+   "heldout_precision_wilson95": [
+    0.834795121642736,
+    0.9789598533270324
+   ],
+   "false_alarms_k": 5,
+   "false_alarms_n": 176,
+   "false_alarm_rate": 0.028409090909090908,
+   "false_alarm_wilson95": [
+    0.012194421568362587,
+    0.06477036125457016
+   ],
+   "selected_unconfirmed": 3,
+   "selected_query_n": 48,
+   "confirmed_query_n": 45,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 79.59183673469387,
+   "selected_dvr_ci95_points": [
+    67.08333333333334,
+    90.41666666666667
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 48,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 49,
+   "confirmed": 45,
+   "heldout_pass_total": 45,
+   "heldout_precision": 0.9183673469387755,
+   "heldout_precision_wilson95": [
+    0.808108724034287,
+    0.9677971823322362
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 176,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.021360251667687728
+   ],
+   "selected_unconfirmed": 4,
+   "selected_query_n": 48,
+   "confirmed_query_n": 44,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 79.59183673469387,
+   "selected_dvr_ci95_points": [
+    67.08333333333334,
+    90.41666666666667
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 48,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 3,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 49,
+   "confirmed": 43,
+   "heldout_pass_total": 43,
+   "heldout_precision": 0.8775510204081632,
+   "heldout_precision_wilson95": [
+    0.7575560270624347,
+    0.9426517420975983
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 176,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.021360251667687728
+   ],
+   "selected_unconfirmed": 6,
+   "selected_query_n": 48,
+   "confirmed_query_n": 42,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 79.59183673469387,
+   "selected_dvr_ci95_points": [
+    67.08333333333334,
+    90.41666666666667
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 48,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 44,
+   "confirmed": 44,
+   "heldout_pass_total": 51,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.9197043962415192,
+    1.0
+   ],
+   "false_alarms_k": 7,
+   "false_alarms_n": 181,
+   "false_alarm_rate": 0.03867403314917127,
+   "false_alarm_wilson95": [
+    0.018857824367166504,
+    0.07766521183112099
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 43,
+   "confirmed_query_n": 43,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 88.18181818181817,
+   "selected_dvr_ci95_points": [
+    78.13953488372093,
+    96.95652173913044
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 43,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "paper split-block rule reproduced",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 44,
+   "confirmed": 44,
+   "heldout_pass_total": 45,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.9197043962415192,
+    1.0
+   ],
+   "false_alarms_k": 1,
+   "false_alarms_n": 181,
+   "false_alarm_rate": 0.0055248618784530384,
+   "false_alarm_wilson95": [
+    0.0009759404463862975,
+    0.030626595358963768
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 43,
+   "confirmed_query_n": 43,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 88.18181818181817,
+   "selected_dvr_ci95_points": [
+    78.13953488372093,
+    96.95652173913044
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 43,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 4,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 44,
+   "confirmed": 43,
+   "heldout_pass_total": 43,
+   "heldout_precision": 0.9772727272727273,
+   "heldout_precision_wilson95": [
+    0.8819229030178671,
+    0.9959767479399467
+   ],
+   "false_alarms_k": 0,
+   "false_alarms_n": 181,
+   "false_alarm_rate": 0.0,
+   "false_alarm_wilson95": [
+    0.0,
+    0.02078245240652716
+   ],
+   "selected_unconfirmed": 1,
+   "selected_query_n": 43,
+   "confirmed_query_n": 42,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 88.18181818181817,
+   "selected_dvr_ci95_points": [
+    78.13953488372093,
+    96.95652173913044
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 43,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 3,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 42,
+   "confirmed": 42,
+   "heldout_pass_total": 51,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.916201209134296,
+    0.9999999999999999
+   ],
+   "false_alarms_k": 9,
+   "false_alarms_n": 183,
+   "false_alarm_rate": 0.04918032786885246,
+   "false_alarm_wilson95": [
+    0.02608669616848347,
+    0.09081165689808453
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 41,
+   "confirmed_query_n": 41,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 88.09523809523809,
+   "selected_dvr_ci95_points": [
+    78.04878048780488,
+    97.5609756097561
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 41,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 4,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 42,
+   "confirmed": 42,
+   "heldout_pass_total": 45,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.916201209134296,
+    0.9999999999999999
+   ],
+   "false_alarms_k": 3,
+   "false_alarms_n": 183,
+   "false_alarm_rate": 0.01639344262295082,
+   "false_alarm_wilson95": [
+    0.0055906467181650425,
+    0.04708213202597153
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 41,
+   "confirmed_query_n": 41,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 88.09523809523809,
+   "selected_dvr_ci95_points": [
+    78.04878048780488,
+    97.5609756097561
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 41,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory split-block sensitivity",
+   "rule_type": "split",
+   "selection_threshold": 5,
+   "heldout_threshold": 5,
+   "runs_per_block": 5,
+   "n_screened": 225,
+   "selected": 42,
+   "confirmed": 42,
+   "heldout_pass_total": 43,
+   "heldout_precision": 1.0,
+   "heldout_precision_wilson95": [
+    0.916201209134296,
+    0.9999999999999999
+   ],
+   "false_alarms_k": 1,
+   "false_alarms_n": 183,
+   "false_alarm_rate": 0.00546448087431694,
+   "false_alarm_wilson95": [
+    0.0009652672143726834,
+    0.030298986755620073
+   ],
+   "selected_unconfirmed": 0,
+   "selected_query_n": 41,
+   "confirmed_query_n": 41,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 88.09523809523809,
+   "selected_dvr_ci95_points": [
+    78.04878048780488,
+    97.5609756097561
+   ],
+   "selected_dvr_runs": "held-out runs 6-10",
+   "selected_dvr_n_queries": 41,
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 8,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 225,
+   "selected": 44,
+   "pooled_qualifying_pairs": 44,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 43,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 89.31818181818181,
+   "selected_dvr_ci95_points": [
+    80.93023255813952,
+    96.04651162790697
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 43,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  },
+  {
+   "reader": "discovery",
+   "analysis": "exploratory pooled sensitivity",
+   "rule_type": "pooled",
+   "selection_threshold": 10,
+   "heldout_threshold": null,
+   "runs_per_block": 10,
+   "n_screened": 225,
+   "selected": 42,
+   "pooled_qualifying_pairs": 42,
+   "confirmed": null,
+   "heldout_precision": null,
+   "heldout_precision_wilson95": null,
+   "false_alarms_k": null,
+   "false_alarms_n": null,
+   "false_alarm_rate": null,
+   "selected_query_n": 41,
+   "confirmed_query_n": null,
+   "all_screen_dvr_points": 13.200000000000001,
+   "all_screen_dvr_ci95_points": [
+    6.814063930424168,
+    19.592760180995477
+   ],
+   "selected_dvr_points": 89.28571428571429,
+   "selected_dvr_ci95_points": [
+    80.48780487804879,
+    96.42857142857143
+   ],
+   "selected_dvr_runs": "all 10, in-sample",
+   "selected_dvr_n_queries": 41,
+   "heldout_unavailable_reason": "All ten runs used for selection; no independent held-out block remains.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null
+  }
+ ],
+ "funnel": [
+  {
+   "reader": "flash",
+   "cohort": "common frozen frame",
+   "frame_queries": 876,
+   "all_evidence_K50": 564,
+   "capability_ok_queries": 404,
+   "capability_ok_complete_queries": 403,
+   "capability_ok_incomplete_queries": 1,
+   "stably_confused_queries": 27,
+   "singleton_search_queries": 27,
+   "singleton_candidate_pairs_searched": 1302,
+   "initial_recovering_pairs": 407,
+   "queries_with_initial_recovery": 26,
+   "screened_queries": 26,
+   "screened_pairs": 48,
+   "selected_pairs": 12,
+   "heldout_confirmed_pairs": 5,
+   "queries_with_selected_pair": 10,
+   "queries_with_confirmed_pair": 5,
+   "certificate_coverage_n": 27,
+   "certificate_coverage_k": 5,
+   "certificate_coverage": 0.18518518518518517,
+   "certificate_coverage_wilson95_descriptive": [
+    0.08180707142976529,
+    0.3669868361854843
+   ],
+   "fresh_failure_mean_per_run": 0.7,
+   "fresh_failure_mean_denominator_screened_queries": 26,
+   "fresh_failure_unmeasured_confused_queries": 1,
+   "screening_cap_per_query": 2,
+   "screening_selection_rule": "first two initial recoveries in frozen context order",
+   "test": null,
+   "p": null,
+   "p_adjusted": null,
+   "fresh_failure_selection_4of5_k": 16,
+   "fresh_failure_selection_4of5_rate_screened": 0.6153846153846154,
+   "fresh_failure_selection_4of5_fraction_all_confused_measured": 0.5925925925925926,
+   "fresh_failure_heldout_4of5_k": 14,
+   "fresh_failure_heldout_4of5_rate_screened": 0.5384615384615384,
+   "fresh_failure_heldout_4of5_fraction_all_confused_measured": 0.5185185185185185,
+   "fresh_failure_both_blocks_4of5_k": 11,
+   "fresh_failure_both_blocks_4of5_rate_screened": 0.4230769230769231,
+   "fresh_failure_both_blocks_4of5_fraction_all_confused_measured": 0.4074074074074074,
+   "fresh_failure_pooled_8of10_k": 13,
+   "fresh_failure_pooled_8of10_rate_screened": 0.5,
+   "fresh_failure_pooled_8of10_fraction_all_confused_measured": 0.48148148148148145,
+   "fresh_failure_all_10of10_k": 4,
+   "fresh_failure_all_10of10_rate_screened": 0.15384615384615385,
+   "fresh_failure_all_10of10_fraction_all_confused_measured": 0.14814814814814814,
+   "fresh_failure_first_two_2of2_k": 15,
+   "fresh_failure_first_two_2of2_rate_screened": 0.5769230769230769,
+   "fresh_failure_first_two_2of2_fraction_all_confused_measured": 0.5555555555555556,
+   "mismatch_note": "Tables 2/13 use 403 completed capability-ok cells; 404 have both evidence-only passes correct, including longmemeval_m|a40e080f whose full-context calls both error. 407 initial recoveries are capped to 48 screened pairs across 26 Gemini queries."
+  },
+  {
+   "reader": "qwen",
+   "cohort": "common frozen frame",
+   "frame_queries": 876,
+   "all_evidence_K50": 564,
+   "capability_ok_queries": 511,
+   "capability_ok_complete_queries": 511,
+   "capability_ok_incomplete_queries": 0,
+   "stably_confused_queries": 42,
+   "singleton_search_queries": 42,
+   "singleton_candidate_pairs_searched": 2002,
+   "initial_recovering_pairs": 225,
+   "queries_with_initial_recovery": 25,
+   "screened_queries": 25,
+   "screened_pairs": 225,
+   "selected_pairs": 177,
+   "heldout_confirmed_pairs": 138,
+   "queries_with_selected_pair": 24,
+   "queries_with_confirmed_pair": 22,
+   "certificate_coverage_n": 42,
+   "certificate_coverage_k": 22,
+   "certificate_coverage": 0.5238095238095238,
+   "certificate_coverage_wilson95_descriptive": [
+    0.3772246413134498,
+    0.6664039876929454
+   ],
+   "fresh_failure_mean_per_run": 0.924,
+   "fresh_failure_mean_denominator_screened_queries": 25,
+   "fresh_failure_unmeasured_confused_queries": 17,
+   "screening_cap_per_query": null,
+   "screening_selection_rule": "all initial recoveries",
+   "test": null,
+   "p": null,
+   "p_adjusted": null,
+   "fresh_failure_selection_4of5_k": 24,
+   "fresh_failure_selection_4of5_rate_screened": 0.96,
+   "fresh_failure_selection_4of5_fraction_all_confused_measured": 0.5714285714285714,
+   "fresh_failure_heldout_4of5_k": 22,
+   "fresh_failure_heldout_4of5_rate_screened": 0.88,
+   "fresh_failure_heldout_4of5_fraction_all_confused_measured": 0.5238095238095238,
+   "fresh_failure_both_blocks_4of5_k": 22,
+   "fresh_failure_both_blocks_4of5_rate_screened": 0.88,
+   "fresh_failure_both_blocks_4of5_fraction_all_confused_measured": 0.5238095238095238,
+   "fresh_failure_pooled_8of10_k": 23,
+   "fresh_failure_pooled_8of10_rate_screened": 0.92,
+   "fresh_failure_pooled_8of10_fraction_all_confused_measured": 0.5476190476190477,
+   "fresh_failure_all_10of10_k": 18,
+   "fresh_failure_all_10of10_rate_screened": 0.72,
+   "fresh_failure_all_10of10_fraction_all_confused_measured": 0.42857142857142855,
+   "fresh_failure_first_two_2of2_k": 22,
+   "fresh_failure_first_two_2of2_rate_screened": 0.88,
+   "fresh_failure_first_two_2of2_fraction_all_confused_measured": 0.5238095238095238,
+   "mismatch_note": "None against Tables 2/13/3/17."
+  },
+  {
+   "reader": "llama",
+   "cohort": "common frozen frame",
+   "frame_queries": 876,
+   "all_evidence_K50": 564,
+   "capability_ok_queries": 503,
+   "capability_ok_complete_queries": 503,
+   "capability_ok_incomplete_queries": 0,
+   "stably_confused_queries": 22,
+   "singleton_search_queries": 22,
+   "singleton_candidate_pairs_searched": 1053,
+   "initial_recovering_pairs": 160,
+   "queries_with_initial_recovery": 17,
+   "screened_queries": 17,
+   "screened_pairs": 160,
+   "selected_pairs": 9,
+   "heldout_confirmed_pairs": 3,
+   "queries_with_selected_pair": 5,
+   "queries_with_confirmed_pair": 3,
+   "certificate_coverage_n": 22,
+   "certificate_coverage_k": 3,
+   "certificate_coverage": 0.13636363636363635,
+   "certificate_coverage_wilson95_descriptive": [
+    0.04749003714055253,
+    0.33334987166571717
+   ],
+   "fresh_failure_mean_per_run": 0.6647058823529413,
+   "fresh_failure_mean_denominator_screened_queries": 17,
+   "fresh_failure_unmeasured_confused_queries": 5,
+   "screening_cap_per_query": null,
+   "screening_selection_rule": "all initial recoveries",
+   "test": null,
+   "p": null,
+   "p_adjusted": null,
+   "fresh_failure_selection_4of5_k": 9,
+   "fresh_failure_selection_4of5_rate_screened": 0.5294117647058824,
+   "fresh_failure_selection_4of5_fraction_all_confused_measured": 0.4090909090909091,
+   "fresh_failure_heldout_4of5_k": 8,
+   "fresh_failure_heldout_4of5_rate_screened": 0.47058823529411764,
+   "fresh_failure_heldout_4of5_fraction_all_confused_measured": 0.36363636363636365,
+   "fresh_failure_both_blocks_4of5_k": 6,
+   "fresh_failure_both_blocks_4of5_rate_screened": 0.35294117647058826,
+   "fresh_failure_both_blocks_4of5_fraction_all_confused_measured": 0.2727272727272727,
+   "fresh_failure_pooled_8of10_k": 7,
+   "fresh_failure_pooled_8of10_rate_screened": 0.4117647058823529,
+   "fresh_failure_pooled_8of10_fraction_all_confused_measured": 0.3181818181818182,
+   "fresh_failure_all_10of10_k": 5,
+   "fresh_failure_all_10of10_rate_screened": 0.29411764705882354,
+   "fresh_failure_all_10of10_fraction_all_confused_measured": 0.22727272727272727,
+   "fresh_failure_first_two_2of2_k": 9,
+   "fresh_failure_first_two_2of2_rate_screened": 0.5294117647058824,
+   "fresh_failure_first_two_2of2_fraction_all_confused_measured": 0.4090909090909091,
+   "mismatch_note": "None against Tables 2/13/3/17."
+  },
+  {
+   "reader": "ministral",
+   "cohort": "common frozen frame",
+   "frame_queries": 876,
+   "all_evidence_K50": 564,
+   "capability_ok_queries": 442,
+   "capability_ok_complete_queries": 442,
+   "capability_ok_incomplete_queries": 0,
+   "stably_confused_queries": 28,
+   "singleton_search_queries": 28,
+   "singleton_candidate_pairs_searched": 1347,
+   "initial_recovering_pairs": 197,
+   "queries_with_initial_recovery": 20,
+   "screened_queries": 20,
+   "screened_pairs": 197,
+   "selected_pairs": 22,
+   "heldout_confirmed_pairs": 4,
+   "queries_with_selected_pair": 6,
+   "queries_with_confirmed_pair": 4,
+   "certificate_coverage_n": 28,
+   "certificate_coverage_k": 4,
+   "certificate_coverage": 0.14285714285714285,
+   "certificate_coverage_wilson95_descriptive": [
+    0.05699005319749392,
+    0.31489802163525293
+   ],
+   "fresh_failure_mean_per_run": 0.68,
+   "fresh_failure_mean_denominator_screened_queries": 20,
+   "fresh_failure_unmeasured_confused_queries": 8,
+   "screening_cap_per_query": null,
+   "screening_selection_rule": "all initial recoveries",
+   "test": null,
+   "p": null,
+   "p_adjusted": null,
+   "fresh_failure_selection_4of5_k": 11,
+   "fresh_failure_selection_4of5_rate_screened": 0.55,
+   "fresh_failure_selection_4of5_fraction_all_confused_measured": 0.39285714285714285,
+   "fresh_failure_heldout_4of5_k": 10,
+   "fresh_failure_heldout_4of5_rate_screened": 0.5,
+   "fresh_failure_heldout_4of5_fraction_all_confused_measured": 0.35714285714285715,
+   "fresh_failure_both_blocks_4of5_k": 7,
+   "fresh_failure_both_blocks_4of5_rate_screened": 0.35,
+   "fresh_failure_both_blocks_4of5_fraction_all_confused_measured": 0.25,
+   "fresh_failure_pooled_8of10_k": 8,
+   "fresh_failure_pooled_8of10_rate_screened": 0.4,
+   "fresh_failure_pooled_8of10_fraction_all_confused_measured": 0.2857142857142857,
+   "fresh_failure_all_10of10_k": 4,
+   "fresh_failure_all_10of10_rate_screened": 0.2,
+   "fresh_failure_all_10of10_fraction_all_confused_measured": 0.14285714285714285,
+   "fresh_failure_first_two_2of2_k": 10,
+   "fresh_failure_first_two_2of2_rate_screened": 0.5,
+   "fresh_failure_first_two_2of2_fraction_all_confused_measured": 0.35714285714285715,
+   "mismatch_note": "None against Tables 2/13/3/17."
+  },
+  {
+   "reader": "discovery",
+   "cohort": "historical audit; not the common 876 frame",
+   "frame_queries": null,
+   "requested_common_frame_queries": 876,
+   "historical_audit_frame_queries": 2105,
+   "historical_K50_observed_queries": 2096,
+   "historical_K50_missing_queries": 9,
+   "all_evidence_K50": 1991,
+   "capability_ok_queries": 1195,
+   "stably_confused_queries": 178,
+   "singleton_search_queries": null,
+   "singleton_candidate_pairs_searched": null,
+   "initial_recovering_pairs": null,
+   "historical_confused_queries_any_K": 294,
+   "historical_logged_single_source_pairs_any_K": 415,
+   "screened_queries": 177,
+   "screened_pairs": 225,
+   "selected_pairs": 44,
+   "heldout_confirmed_pairs": 44,
+   "queries_with_selected_pair": 43,
+   "queries_with_confirmed_pair": 43,
+   "certificate_coverage_k": 38,
+   "certificate_coverage_n": 178,
+   "certificate_coverage": 0.21348314606741572,
+   "certificate_coverage_scope": "descriptive intersection with observed historical K50-confused queries, not exhaustive search coverage",
+   "screen_source_certificate_coverage_k": 43,
+   "screen_source_certificate_coverage_n": 177,
+   "screen_source_certificate_coverage": 0.24293785310734464,
+   "screen_source_pairs_also_initial_K50": 84,
+   "screen_source_queries_K50_stably_confused": 102,
+   "fresh_failure_mean_per_run": 0.7413333333333334,
+   "fresh_failure_mean_unit": "query-record entries; historical full runs are per edge, not shared per query",
+   "independent_failure_reproduced_k": 181,
+   "independent_failure_reproduced_n": 225,
+   "mismatch_note": "Historical frame is different; sources combine failures at K=5/10/20/50, and LoCoMo neutral source is explicitly partial. Stage-A candidate-level logs are unavailable. K50 counts are upstream anchors, not a nested funnel into all-K 225 entries.",
+   "test": null,
+   "p": null,
+   "p_adjusted": null,
+   "historical_primary_pass_fallback_pairs_current_audit": 322,
+   "historical_pair_source_breakdown": {
+    "locomo": {
+     "union_of_both_pass_diagnosed_pairs": 236,
+     "primary_pass_fallback_pairs": 188,
+     "current_cache_eligible_primary_pairs": 121,
+     "frozen_screen_source_pairs": 91,
+     "primary_pairs_missing_current_query_cache": 67,
+     "current_cache_eligible_outside_frozen_partial_source": 30
+    },
+    "longmemeval": {
+     "union_of_both_pass_diagnosed_pairs": 96,
+     "primary_pass_fallback_pairs": 73,
+     "current_cache_eligible_primary_pairs": 73,
+     "frozen_screen_source_pairs": 73,
+     "primary_pairs_missing_current_query_cache": 0,
+     "current_cache_eligible_outside_frozen_partial_source": 0
+    },
+    "longmemeval_m": {
+     "union_of_both_pass_diagnosed_pairs": 83,
+     "primary_pass_fallback_pairs": 61,
+     "current_cache_eligible_primary_pairs": 61,
+     "frozen_screen_source_pairs": 61,
+     "primary_pairs_missing_current_query_cache": 0,
+     "current_cache_eligible_outside_frozen_partial_source": 0
+    }
+   },
+   "historical_source_rule": "Retain final confusion and subtype single_source; choose confuser_a or confuser_b; deduplicate (qid,cid) across K. This does not require the same record to recover in both discovery passes. Native stage A instead requires 2/2 on each candidate.",
+   "historical_frozen_source_snapshot_note": "LongMemEval-S 73/73 and M 61/61 primary-pass pairs are all present. LoCoMo is explicitly PARTIAL in source driver/report/run log: 91 frozen vs 188 in the later audit; 67 lack a current cache and 30 are currently cache-eligible but outside the frozen source. Earlier snapshot provenance cannot be fully reconstructed.",
+   "historical_source_driver_path": "scripts/longterm/neutral_replacement_newkg.py",
+   "historical_source_driver_sha256": "33c54ae257d1c993f1fcdb0ebd60f8268935e55e5175ac3781904444a74b1b30",
+   "historical_source_runlog_sha256": "b62bc65c29f597bad4b657fa4a856e94840c4b16e9e711d3277efc5e95fd342f",
+   "fresh_failure_mean_per_run_query_weighted": 0.698870056497175,
+   "fresh_failure_queries_denominator": 177,
+   "fresh_failure_K50_confused_unmeasured_queries": 76,
+   "fresh_failure_selection_4of5_edge_k": 162,
+   "fresh_failure_selection_4of5_edge_n": 225,
+   "fresh_failure_selection_4of5_queries_any_k": 120,
+   "fresh_failure_selection_4of5_queries_all_k": 119,
+   "fresh_failure_selection_4of5_queries_n": 177,
+   "fresh_failure_selection_4of5_queries_any_rate": 0.6779661016949152,
+   "fresh_failure_selection_4of5_queries_all_rate": 0.672316384180791,
+   "fresh_failure_selection_4of5_queries_any_K50_confused_k": 94,
+   "fresh_failure_heldout_4of5_edge_k": 161,
+   "fresh_failure_heldout_4of5_edge_n": 225,
+   "fresh_failure_heldout_4of5_queries_any_k": 118,
+   "fresh_failure_heldout_4of5_queries_all_k": 118,
+   "fresh_failure_heldout_4of5_queries_n": 177,
+   "fresh_failure_heldout_4of5_queries_any_rate": 0.6666666666666666,
+   "fresh_failure_heldout_4of5_queries_all_rate": 0.6666666666666666,
+   "fresh_failure_heldout_4of5_queries_any_K50_confused_k": 92,
+   "fresh_failure_both_blocks_4of5_edge_k": 159,
+   "fresh_failure_both_blocks_4of5_edge_n": 225,
+   "fresh_failure_both_blocks_4of5_queries_any_k": 117,
+   "fresh_failure_both_blocks_4of5_queries_all_k": 116,
+   "fresh_failure_both_blocks_4of5_queries_n": 177,
+   "fresh_failure_both_blocks_4of5_queries_any_rate": 0.6610169491525424,
+   "fresh_failure_both_blocks_4of5_queries_all_rate": 0.655367231638418,
+   "fresh_failure_both_blocks_4of5_queries_any_K50_confused_k": 92,
+   "fresh_failure_pooled_8of10_edge_k": 161,
+   "fresh_failure_pooled_8of10_edge_n": 225,
+   "fresh_failure_pooled_8of10_queries_any_k": 119,
+   "fresh_failure_pooled_8of10_queries_all_k": 118,
+   "fresh_failure_pooled_8of10_queries_n": 177,
+   "fresh_failure_pooled_8of10_queries_any_rate": 0.672316384180791,
+   "fresh_failure_pooled_8of10_queries_all_rate": 0.6666666666666666,
+   "fresh_failure_pooled_8of10_queries_any_K50_confused_k": 93,
+   "fresh_failure_all_10of10_edge_k": 154,
+   "fresh_failure_all_10of10_edge_n": 225,
+   "fresh_failure_all_10of10_queries_any_k": 113,
+   "fresh_failure_all_10of10_queries_all_k": 112,
+   "fresh_failure_all_10of10_queries_n": 177,
+   "fresh_failure_all_10of10_queries_any_rate": 0.6384180790960452,
+   "fresh_failure_all_10of10_queries_all_rate": 0.632768361581921,
+   "fresh_failure_all_10of10_queries_any_K50_confused_k": 92,
+   "fresh_failure_first_two_2of2_edge_k": 161,
+   "fresh_failure_first_two_2of2_edge_n": 225,
+   "fresh_failure_first_two_2of2_queries_any_k": 119,
+   "fresh_failure_first_two_2of2_queries_all_k": 118,
+   "fresh_failure_first_two_2of2_queries_n": 177,
+   "fresh_failure_first_two_2of2_queries_any_rate": 0.672316384180791,
+   "fresh_failure_first_two_2of2_queries_all_rate": 0.6666666666666666,
+   "fresh_failure_first_two_2of2_queries_any_K50_confused_k": 94
+  }
+ ],
+ "text_fact_precision_order": {
+  "table_order": [
+   "Gemini",
+   "Qwen",
+   "Llama",
+   "Ministral"
+  ],
+  "correct_table_order_percent": [
+   41.7,
+   78.0,
+   33.3,
+   18.2
+  ],
+  "sentence_order_percent": [
+   78.0,
+   41.7,
+   33.3,
+   18.2
+  ],
+  "finding": "The sentence reverses Gemini and Qwen relative to Table 3. Name each reader or use 41.7%, 78.0%, 33.3%, 18.2% in table order."
+ }
+}

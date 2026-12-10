@@ -1,0 +1,773 @@
+{"unit_id": "0265b58ea23fea9c9efb", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "02293539547e9f0f3c6e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "037b38f345fa32c6c3d5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "04a661bc3e4428175223", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Evan getting a new car after his old Prius broke down."}, "label": false}
+{"unit_id": "01b0523269e0e35b309f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "022375546020ab794e94", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not state that Gina's team won first place"}, "label": false}
+{"unit_id": "02ab3962dffca2f95a5f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not contain information regarding Gina winning first place or the specific title of a piece she performed to win."}, "label": false}
+{"unit_id": "044c49843cddb4ce8fdd", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "01271df0a8344c3dae77", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "010e3bb3b84acefb9c1f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "0969d04227976c565cc7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "039880398ffdddbbcbce", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0648b0d16a57bbd444d7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "07d31c389dcc7af22975", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0a392e86c7ddf6d706ac", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide information about Audrey's activities with her pups before 4th October, 2023."}, "label": false}
+{"unit_id": "0b35d6a18aeeecb500ac", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not state that Gina's team won first place; they only describe their contemporary piece, \"Finding Freedom,\" as \"emotional and powerful.\""}, "label": false}
+{"unit_id": "068246847055c72eabde", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0d55552451a66f4fd0a6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory records do not state that John is learning to play an instrument."}, "label": false}
+{"unit_id": "0abbac3eb89fa7f1d776", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "07c9d698c57e313617a3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "09f7e13332076157ced1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0e9aeabee6d3251ba056", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "On 16 May, 2023"}, "label": false}
+{"unit_id": "0a5e8256496eb24f5ee3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0b38f503540c8c83e626", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "0ca1abac0b890eec0e73", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "John started surfing five years before the conversation on 2 January, 2024, which means he started in 2019."}, "label": false}
+{"unit_id": "10157240d85dd4d2fd20", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0ee657d5d38fe8f80a8e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "XZfinity Center"}, "label": false}
+{"unit_id": "0ee57c2ce0b5aae52dfc", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "104c81fefc3e4f9df0b0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "120a05342a31ce596c19", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "On 16 May, 2023"}, "label": false}
+{"unit_id": "12295d3b935e187f05ed", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "129e56f0d7d842e3f47a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The logs do not mention attending a local community theater play"}, "label": false}
+{"unit_id": "108db04630cc0b756d64", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "I cannot answer this question based on the provided logs, as they do not mention an omelette or any other items taught in the class besides meringue and dough."}, "label": false}
+{"unit_id": "0539cdbb4eb50d4cb72f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "on 3 August, 2023"}, "label": false}
+{"unit_id": "12c32ffa5659db160436", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1435c2c69c213d0ba05e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0db217207fafaebde8aa", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "1014c9d4cfc31042bb6d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "He also uses a notebook to stay connected to the creative process."}, "label": false}
+{"unit_id": "161bcb24d6c3359e2b23", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide specific information about the type of food Maria had on her dinner spread with her mother."}, "label": false}
+{"unit_id": "07b0df62c3f4e4e6a006", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "13d445dd73a7f0c93604", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not state that Gina's team won first place"}, "label": false}
+{"unit_id": "15e237d3d312bdecbaa9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "07056f314db8c9db970b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The conversation logs do not mention a visit to a hospital."}, "label": false}
+{"unit_id": "081d44e4a5482e1af756", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "18778e797301e5159648", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1b24f2f6629ca6b38dec", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0e7e5b64d38fca24a58f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "14ba44504021f3bf88e6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Illinois, as these are the states where Universal Studios has locations"}, "label": false}
+{"unit_id": "10b768461633d7fd17fa", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "07dfcad4f5ee2cf4843a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "16850a426a2923712364", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "16df06ecff319a937c47", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "15dd0788b82c97642a23", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1a77aba469356a3fe4c6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1ae01ca259a833035678", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "18152bc727cc23da6044", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1bd425985afec714616d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0dfcd32445051f0371d9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1b65afd33a11db51ce8c", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention what Audrey did with her pups over the weekend before 4th October, 2023."}, "label": false}
+{"unit_id": "1d4d7af7e338c2f8c58d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Joanna didn't name a stuffed animal dog Tilly; she named a real dog she used to have back in Michigan Tilly."}, "label": false}
+{"unit_id": "1df305334df6620ea661", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1c8d6b16a811433a177e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "23 October, 2023"}, "label": false}
+{"unit_id": "1e40d0b52c3d69342fb5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "1e4556b1506ffe9e32fb", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "18a4ba6075b0b1824b98", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The conversation logs do not mention a dinner spread with Maria's mother. ... but it was not specifically with her mother."}, "label": false}
+{"unit_id": "1f539d5997aff338fff5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The Nintendo Entertainment System (NES) sparked James' passion for gaming"}, "label": false}
+{"unit_id": "1f7a681a213961f7bf62", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1e9b039c9d98eba324ad", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "20db96e8d577298b4784", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1d4004ed98d5928f0484", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "212b5d40e5528addaf92", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "213e495adc9dcf808467", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "1ff7ee549ec29d60c435", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "21c59053249a84cd27db", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "23942d602cfb9b0d9011", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention anything about Nate having turtles. Therefore, it is not possible to determine for how long Nate has had his turtles based on the given information."}, "label": false}
+{"unit_id": "20d0dedd356cdd159f3d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not specify how long Calvin planned to stay in Japan."}, "label": false}
+{"unit_id": "25ae210e2a814a6068c4", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "21b03317f47077c5d295", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "275a36d23220e0781b53", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "258c8472b9c52b0d10ae", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the reason James chose an apartment near McGee's bar... The specific bar's name, McGee's, is not mentioned in the provided records."}, "label": false}
+{"unit_id": "262b519fd6c1a29f6930", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not mention Maria's mother."}, "label": false}
+{"unit_id": "294b57edccc4e4c14f46", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "29a25dfc9f55d2476be2", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "277e61c2c7e38ae78ba6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2811a2c401e6b1451bd9", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the specific reason James chose an apartment near McGee's bar."}, "label": false}
+{"unit_id": "29d18a28e964a6b9ed5d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "2a84c0396c6d661523be", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "29cce95c603db2faeadd", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Evan getting a new car after his old Prius broke down."}, "label": false}
+{"unit_id": "2ad1fc7e49fbceae04c7", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Calvin attending a music festival in April 2023."}, "label": false}
+{"unit_id": "2b5600d572103ffbddcf", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2b6955dc82a469835ea6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention Gina's fashion internship."}, "label": false}
+{"unit_id": "2c14d375b716b8550a58", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "there is no mention of a specific date when Jon and Gina decided to collaborate to create dance content"}, "label": false}
+{"unit_id": "2ced38ba5ffdb3d3bbbe", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2d5d193b0da23e05faee", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "there is no mention of Evan's old Prius breaking down or him getting a new car"}, "label": false}
+{"unit_id": "2da86f279843183621a4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2dc03e6f699915888dc9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2e39bd194c085c9b51d5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2a79160f95f9f8875ef7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "apple pie"}, "label": false}
+{"unit_id": "2f2ded47ade791696997", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2ead2b9862d2b0d920a8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The visit to the hospital is not mentioned in the conversation logs."}, "label": false}
+{"unit_id": "237157efbeb2d00a0ab6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide information about why James and Samantha chose an apartment near McGee's bar."}, "label": false}
+{"unit_id": "2da126c115fbbd927a62", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "30379eaa85d815d5606c", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not mention Calvin customizing his guitar with a specific color glow."}, "label": false}
+{"unit_id": "305a41af56885e963eb7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2f84fd4a2db9998af1de", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "304a6ef67642305ef440", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention any game tournaments that John plans to organize besides CS:GO."}, "label": false}
+{"unit_id": "314bca8480435688ec5c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3227a861d9c33dae50be", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Evan getting a new car after his old Prius broke down."}, "label": false}
+{"unit_id": "326939e0556cbf761d8e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "32a8aa2cb44a37ba4ef7", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Calvin worked on a car (fixing up the engine of a car for a friend)."}, "label": false}
+{"unit_id": "2f68b5a8155c4d55fd76", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "32da0d0707d87154dae7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "30c38bc8e8ce0c624e7e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not specify how long Calvin planned to stay in Japan."}, "label": false}
+{"unit_id": "32b6a3d31bdb1be18e84", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not specify the exact date when James and his family visited Mark and Josh."}, "label": false}
+{"unit_id": "3404962eb2210ba3533d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "33432545d49194c489c8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "30d6d20f2ea76a6a910b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "36454a826b19db1f6ef1", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "37c73a784b14b700c709", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "36c858fb08f23d6a5d53", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3820b51e5e9515fae1b0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "37a7e88b3ac6c542ed6a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "John felt relieved and grateful."}, "label": false}
+{"unit_id": "3816ea9d41895a6eaa51", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "382e306fdde2cb9e679d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not state that Gina's team won first place"}, "label": false}
+{"unit_id": "395369a9d878e3c4302e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "39501dcb151115f3c9ed", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "369599ea3c64da07d1d0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "399d717d21af20e9467a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "38e4b2d04bae6ed464c2", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3a3dfb648764880301c4", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not contain information about Nate's first two turtles."}, "label": false}
+{"unit_id": "3b1f40736e74dd218eb1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3bfce4c477bb517d7071", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "396a78cf3d8498938697", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3c149af2c49034e81c1f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3c61797782eaa076410d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "39cef4287fcd8e1e4205", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The records do not state that John is learning an instrument."}, "label": false}
+{"unit_id": "3f14ba05639b4b49987f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Evan's old Prius breaking down or what type of car he got after such an event"}, "label": false}
+{"unit_id": "40bcefdd704c17bb7956", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not mention what specific food Maria had on her dinner spread with her mother."}, "label": false}
+{"unit_id": "397af057f939eda8e6f2", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4109eeb8d5f0e5eb7958", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Sam enjoys eating ginger snaps"}, "label": false}
+{"unit_id": "416590fb028f7f2c8d1f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "41b1ae6836e2f5332812", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "41fbecbeb227bf06f1bf", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation does not specify the type of pastries Andrew and his girlfriend had at the cafe."}, "label": false}
+{"unit_id": "3f59fcb8e7dfb7ddec3b", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The location of the team trip is not specified in the provided memory records."}, "label": false}
+{"unit_id": "42a27b21241cf5897b59", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not contain information about Gina's team winning first place."}, "label": false}
+{"unit_id": "3e9c69128761239b20f8", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "423db7f243537520ab79", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "it is not mentioned that John visited a hospital"}, "label": false}
+{"unit_id": "413d34fc7fa0f46949ed", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "44d51d4e6c2f699d6d70", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4351ffe0df7ba6f9e027", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "447ccd70bd6acc517c8e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "463d36f2bf522a574955", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "45237ebb27ede3bd40d8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "46a2680ffed7cd7c3f9f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "467a774af8c5b58c4011", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "49992bac73045fe3c418", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "486a29092b66640570ca", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4dfdac6181fd1efa6533", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4e0cf06b9a1ed8a52fac", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not state that Gina's team won first place"}, "label": false}
+{"unit_id": "4f55d9e9ea40f4cf1180", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "49eeb93373cf94c9a4ba", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4ff0ca8f2d32413dedc3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "443207f3c1f848467cba", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "508938c82cbba5fa35eb", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not provide information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "50018c273096f1deca7c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "50e908ad6ac8dd1a4c00", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "50f3a32e1ded661b1769", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "50b0abeed129bca5b773", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not mention a visit to a hospital."}, "label": false}
+{"unit_id": "4cacf5cf4f0ddb814a93", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5368584d69b8385ce1e6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "5426170350f9626d13ca", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "51e4222a5c771b60d8a0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation does not mention what kind of food Maria had on her dinner spread with her mother."}, "label": false}
+{"unit_id": "54da9b48e32b6f0ba658", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5537964fb23fc9a8209d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "549343299b66ba6343c3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "566934e469099b683a56", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The logs do not specify any other dishes he learned to make."}, "label": false}
+{"unit_id": "574bc0476769c69cc3eb", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "54a3504204b38c0a3853", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "5765aebd7b12b4976d95", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "and the beach"}, "label": false}
+{"unit_id": "57893b6c979267c9a7d0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "57d323a7aeaacfa477e6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "5920f9d7acca382aa73a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "594eb2a83ff305860dbd", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "59812868b636c4785bd0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5849f119fb80e093e057", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "59a5c2f53167998f1e07", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5a30750464cb69b42cfe", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5a5411daa7a53d522de8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5ac0a7dc5f55d5306cf6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5b1834b25b8be00e5059", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5be0908b0c49da5335fa", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5a8cb1c819a4af029369", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5c3b8b27e7dfc8456f56", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "5c5b39d89971c92696c2", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The information about the destination of John and his teammates' team trip is not provided in the given memory records."}, "label": false}
+{"unit_id": "5d360e3a70abbd29a4c5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "5d864817cd3527c4cf1b", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Jolene does not mention exercise directly."}, "label": false}
+{"unit_id": "5c4fa35d7c3d2f1aad6e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5e421edb35b7b50f91c9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5e59cd4d2e684b460d81", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "5ec0a7069b1079bbe0fa", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide the specific date when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "5edc6a72f78deef21709", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5ea24e3c50e44fc7ed4f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "the text does not mention a charity race"}, "label": false}
+{"unit_id": "5f372941ba6dd73ff36e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5fbb527000576a28fa85", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "61118a247185a1bba43c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5faa3136d65b0a295239", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "61de75a7d9d381219be5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6200d879eb9988cd18ee", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "61b3848dd96f68799f99", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "622395d3c5cb13489faa", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "62c6d4f5f39d35f69542", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not mention Gina's team winning first place"}, "label": false}
+{"unit_id": "557945fead9e6a1713f0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "the specific instrument is not mentioned in the provided conversation logs"}, "label": false}
+{"unit_id": "631d537d7c18b217aff7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "623fd6868b12e62bca8f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided logs do not state when Dave started his car maintenance shop"}, "label": false}
+{"unit_id": "62ff6f85c8ea022c73b7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "50d82f5966c2d3fb2740", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention the color glow Calvin customized his guitar with."}, "label": false}
+{"unit_id": "6401c1203f7ce397767d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "633db96c40916091858d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The information provided does not mention the name of John's cousin's dog."}, "label": false}
+{"unit_id": "6456b30e7150e393ec6a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "63c5dd4bbcd5a0e92b54", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "the exact date is not specified in the provided memory records"}, "label": false}
+{"unit_id": "64c8812c752c5ce71948", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide specific information about how long Calvin planned to stay in Japan."}, "label": false}
+{"unit_id": "64d7ae4f2f9ad45854da", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "64c4181a9177d2929786", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "64b1ff2beafc4cbb5814", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The records do not state he is learning an instrument as of March 27, 2022."}, "label": false}
+{"unit_id": "63d2bd604c9da71fe3e0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "67448b1dc5831cb46579", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "the logs do not mention you attending a play at a local community theater"}, "label": false}
+{"unit_id": "684ce4a3a416ba7bda8a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "6613d36d28c5164535e5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "693aec5853fc9a3c7f21", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6965ff838f432830cde7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "69e24c4235cfb21a9dd9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6a0bdd06ffae5d5ef645", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "67a6a94fb2cd70a0b479", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6a1dddd13bd3cca4d3f3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6a42b811733744eb7297", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6abf85ae8521e25cc435", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6b254e48312565697b59", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention any specific color glow that Calvin customized his guitar with."}, "label": false}
+{"unit_id": "6b3937ee80b4c8f5db23", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention John feeling inspired to join the military after a visit to the hospital. Therefore, the answer is that there is no information in the logs to support this claim."}, "label": false}
+{"unit_id": "6c5887aa4cf4ae5e4c08", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "69906770da00a12684f7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6d288b97d57b73e91967", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "there is no mention of why Deborah takes her cats out for a run in the park"}, "label": false}
+{"unit_id": "6dc05a85307213c2f57c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6d316cd81cdd36b103d6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6e59f102307317d04a4c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6f577d187db4b6141134", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "the specific instrument is not mentioned in the conversation"}, "label": false}
+{"unit_id": "6f57d664876e27462226", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6abaf835b791de5efa7b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "70ea08561c92d97ccd85", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6f0c2394012f7d595496", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "71cb327b938cd328cded", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "71bfeda33536be681572", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Dave sold the car he restored last year on 23 October, 2023"}, "label": false}
+{"unit_id": "67864f2e11b36e6c7985", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "723ce3cfe2a8bda5ca56", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "On 16 May, 2023"}, "label": false}
+{"unit_id": "72b7054ded7e2c839686", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Nate having turtles. Therefore, the duration Nate has had his turtles cannot be determined from the given information."}, "label": false}
+{"unit_id": "70dc9de310a8f2af3106", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "739b0a64e06b73c01f7f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "738d32977411541d896b", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not specify an exact date when Jon and Gina decided to collaborate to create dance content."}, "label": false}
+{"unit_id": "74081f7c0fe50a4fa81e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide the specific date when Gina developed the video presentation."}, "label": false}
+{"unit_id": "73a68f6e0e8b970a3a8b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "745da42a2bcee13dbd10", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7404033e6de5f96ac3e2", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide specific information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "7482692476583ce1a776", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "71e090ba954eb35e5b44", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7485d737f4bd23c16573", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "746f7004dde080f5df6f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "74fc721210c864086e93", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not mention a painting with a bird."}, "label": false}
+{"unit_id": "7453f62773a19f5d5068", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention any game tournaments that John plans to organize besides CS:GO."}, "label": false}
+{"unit_id": "74c89866b834822a9994", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "757308711977a287c42b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "757223a2c46da67b5a19", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "75f57f82f0ab266372f5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "76e572780a763a9ee7d4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "76e041845c8daab1d958", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Nate having any turtles."}, "label": false}
+{"unit_id": "771743f6d401743c79bb", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "7727bdc904e3349701c8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "77bd7fc2aa19a84dbf62", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "16 May, 2023"}, "label": false}
+{"unit_id": "7586a843956b1d976af6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "78394e9ed17f7fbcdcc2", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "74b03294bb78f5b161f7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "78f057f20181a91775c5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "790fdc827371f0fe7f2c", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "7779382aa3193806ecbc", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7a4df91671fc7e761559", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "77f5003a2557818ad259", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "795f0f0a84d8da628781", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7b41a9f8172b48571f7a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "7a9000874c3d3f1f9164", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention John feeling inspired to join the military after a visit to the hospital."}, "label": false}
+{"unit_id": "7a29c155fa5df2b636e7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Illinois"}, "label": false}
+{"unit_id": "7c1f0c2b1c3457f6e7e1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7c33f3aeb756e0958138", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7aa613d12dafad5237f3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7caa5f764053bab03c20", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "there is no mention of an \"online magazine.\""}, "label": false}
+{"unit_id": "7e6545c5decb3724b7fc", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7f4c571dca0fc79ee2db", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7c46f947a68d4743ad04", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8174f39b82d77fa6abf0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not specify the destination of John and his teammates' team trip."}, "label": false}
+{"unit_id": "81772d5f985cb34e7c57", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "817f6100dec61ebac506", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7fbe468a6db391e77e3b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "819fc597fe1fb35caf12", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "81a058e88d28246fe3e4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "81cad7b767a7441f84e7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "828dc669dda6a54ef744", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "833488a66dfed290c34e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "8354d512ed27c054cdfa", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "83ace6e841415bfd19c3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8444c4a727b9153ca3fc", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "85028e768d02a38a5926", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not mention a Harry Potter book collection"}, "label": false}
+{"unit_id": "853fa1c2ea87d1635a05", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "John started surfing five years before the conversation on 2 January, 2024, which would be in 2023. Therefore, John started surfing in 2023."}, "label": false}
+{"unit_id": "85b66faac22be4219cba", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7d043cb2d02c8271df83", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "85e47f9c73e1b5bded85", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "7c17ce9b64d4b01a9e2c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "862908d4a21669db8c6b", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not mention Evan getting a new car after his old Prius broke down... There is no information about a car he got after his old Prius broke down."}, "label": false}
+{"unit_id": "85e69da4b23b482dea02", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Evan getting a new car after his old Prius broke down. Therefore, the type of car is not specified."}, "label": false}
+{"unit_id": "86be56a135912afe0d56", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "861e1eb7937a5492e0b7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8756a740f50e1155cbe4", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "8221e7285c1583ea522f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8850d4f1e8c8c0ef8e39", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide information about John's siblings making programs. The only mention of programs is related to John's students creating basic games and stories."}, "label": false}
+{"unit_id": "87a85cb799b9873cc3d5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention James planning to return from a trip to Toronto and Vancouver."}, "label": false}
+{"unit_id": "8814587914cfb05c29b1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "895bbf394ab136f05e79", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "88857f45c43f8bad2ce2", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation does not provide the specific date when James and his family visited Mark and Josh."}, "label": false}
+{"unit_id": "8aa2e59e337b1eda47c0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not state that Gina's team won first place"}, "label": false}
+{"unit_id": "8acbd876a9cb2011ef06", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8afbf175ccb88d63a2c5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "88f176837ad5c76904b8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "the logs do not state whether it includes garlic"}, "label": false}
+{"unit_id": "8cbead10ea8de80302c8", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8d8f1d14ba5dd35faaa0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8e4b06a52a3f2c2a932c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "the logs do not mention \"Samantha\" (only James and John)"}, "label": false}
+{"unit_id": "8cfa743decff689444a0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8f149578ef2c48cd4254", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Evan getting a new car after his old Prius broke down. Therefore, the type of car is unknown."}, "label": false}
+{"unit_id": "89fe316b0f3db4305233", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8e78fd7acf5cdd4e6df4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "907eb2e5fbcfb7285f15", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9049ce2ca129c21b0f15", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide information about what Audrey did with her pups over the weekend before 4th October, 2023."}, "label": false}
+{"unit_id": "90cb11e8b189d205a369", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "John is not learning an instrument"}, "label": false}
+{"unit_id": "903f39d1abba649214df", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The memory records do not mention any activity organized by Deborah and her neighbor on 16 September, 2023. ... Therefore, there is no specific information about an activity on 16 September, 2023."}, "label": false}
+{"unit_id": "92bea9354b1925ed3839", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9428e4fcad67d9df7d6a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not provide information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "91e322a11db9537e6b5c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9447d91614ec129eace3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "95563c4ae4234ce08148", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "95d8d19946ace92a5752", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9523281a8395ef6b4169", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The records do not state that Gina has an internship"}, "label": false}
+{"unit_id": "967ecb012ceed98a6d95", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "96c4542a3cdd6b916aa6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Deborah taking her cats out for a run in the park. The only information about Deborah is that she takes herself out for a run in the park every morning and evening"}, "label": false}
+{"unit_id": "97ae293e00e57868d260", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "93cedb80f7912abc6040", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9687aa4e358a094c72c9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "98b10e185416e020073e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Calvin uses his music and supportive people around him to boost his motivation. He also mentions using a notebook to stay connected to the creative process."}, "label": false}
+{"unit_id": "8697292d3bdc4cf42d08", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9a9776a6de27b7b90986", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "9aab44c3d8f88987808b", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "98d63f7a72aa1614c313", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9aebcb6b0857c25290d4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not state that Gina has an internship"}, "label": false}
+{"unit_id": "9b14bc1ebb808abbc358", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The conversation logs do not mention James learning to make an omelette"}, "label": false}
+{"unit_id": "9ab6ad67391b43356227", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9bd4bcb10f41d8f54587", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9ea598f3e6f1bf0d2950", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9ecbb28a44627fe99a6a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not state that Gina's team won first place."}, "label": false}
+{"unit_id": "9ed55c386ecae70848f3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9ef355efb300d285c704", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Calvin attending a music festival in April 2023."}, "label": false}
+{"unit_id": "9ef5fbc64e50a4b52426", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "97b85c2fb1d61274aced", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention any activity Audrey did with her pups over the weekend before 4th October, 2023."}, "label": false}
+{"unit_id": "9fa3adf587cd9de584d1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9c06eadff8cd88ec950a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "a012434f69d87257863a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not mention Maria's mother"}, "label": false}
+{"unit_id": "996876e040ca9f2b757d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not state that John visited a hospital"}, "label": false}
+{"unit_id": "a0956edc45811540488e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9f4fa1eb2eda11e3377d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a2495a7df302d1bd578b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a322e56f7eb256f07ed3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a099a1d64e460a33b080", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a45c66f9508cffc46414", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a4815a6a52a7714df8cd", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a3b31ccb3bb5004758f9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a612d272357e62a0d0ac", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a0560cda03ae55d28b5b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a81e148fb9a91d4e9ad6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a8cc8803ec0789455e4b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a129e33a12fcac542a3a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The question cannot be answered based on the provided memory records."}, "label": false}
+{"unit_id": "a9a54f1714ca29e0dc77", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a9b9fea4d23dcd333076", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a9c746a1141530c96f1a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a62ebae7ba4feb59ac92", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a9f1cbe43a135de6f470", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "aaca639549c1de7caeae", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "a90fd53516fab941abf5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not contain information about Evan getting a new car after his old Prius broke down."}, "label": false}
+{"unit_id": "aa58115dfc594e871c51", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "acf2401ecd1950df6217", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention where James and Samantha decided to live together on 31 October, 2022."}, "label": false}
+{"unit_id": "ab88b27d50653699341d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not specify the type of pastries Andrew and his girlfriend had at the cafe."}, "label": false}
+{"unit_id": "ad8c2193b6eaa96e8480", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a768806f8e08e5fa3390", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory logs do not mention John's siblings"}, "label": false}
+{"unit_id": "ac19d90780c835b67792", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Paris"}, "label": false}
+{"unit_id": "ae111ad53256735cbca6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ad8ddd0b854f678b112b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "but there is no mention of \"Samantha.\""}, "label": false}
+{"unit_id": "afa117138b2e52716051", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "afc30ab75e06a5151f59", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "af4619c18c83a97a5b66", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The records do not mention an application that generated reports for analysis."}, "label": false}
+{"unit_id": "b0e07e4fbea9b302a54e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ad910467e76df588c86d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b0f1deec0bbea03797ff", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b13a548ab88334923386", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b1a7df403c440a83ee60", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b16654daaaac0204fe3b", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not mention any specific color glow that Calvin customized his guitar with."}, "label": false}
+{"unit_id": "afdefb456ee26c5fbee7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b2b7db192254063726a9", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "b23eff1bb21a3ceedf64", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b323a28cedfe314cbe42", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b30fd075d401b6bcd1ac", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b093a7d2e51a9f457cdc", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention where James and Samantha decided to live together on 31 October, 2022."}, "label": false}
+{"unit_id": "b94a74b42511f0b2dc12", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation does not specify how long Calvin planned to stay in Japan."}, "label": false}
+{"unit_id": "b98fffa11a0914fa05e4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not state that Gina's team won first place"}, "label": false}
+{"unit_id": "b9ee8de92bf6f030d343", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "bad1c3c53365139fb209", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b59f5d19559c9f9ed8eb", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b8bf880027438bad5992", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "bb1841d6b7869a0d9d9f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Evan getting a new car after his old Prius broke down. Therefore, the answer cannot be determined from the given information."}, "label": false}
+{"unit_id": "bc259b2ba3c6684f5fcd", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bb128c221623bfcf2e0e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the reason James chose an apartment near McGee's bar. ... The specific bar's name is not provided in the records."}, "label": false}
+{"unit_id": "bd05c0bc5112af78d62c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bd0f729ae02d51464fad", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bdc151eea52418e61f24", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bdd736db7d7d4e7ef80d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bd006915e8267a48d749", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bed3954659db7301c11a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bf655875df92ec84c397", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "There is no mention of James learning to make an omelette in the provided conversation logs... The logs do not specify any other dishes he learned to make."}, "label": false}
+{"unit_id": "bfab5f889506e47d4414", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bdbb1765c12ec69a7a93", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "There is no mention of James learning to make an omelette in the provided conversation logs... The logs do not specify any other dishes or items he learned to make besides meringue."}, "label": false}
+{"unit_id": "c0b97edd7fda954ee1f6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not specify the color of the glow Calvin customized his guitar with."}, "label": false}
+{"unit_id": "c16685f6ccf137d6e2aa", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c1bea64e2ac33a16e1a0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation does not specify the type of seminars John is conducting."}, "label": false}
+{"unit_id": "c2882cd7917b89d3ad74", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c1fe18844e6af157dd29", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided conversation logs do not contain specific information about your ethnicity."}, "label": false}
+{"unit_id": "c2bd088b35c63ba559bc", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the reason James and Samantha chose an apartment near McGee's bar. Therefore, the answer cannot be determined from the given information."}, "label": false}
+{"unit_id": "c33af812ae9cd1f4e03b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The memory records do not mention any activity organized by Deborah and her neighbor on 16 September, 2023. Therefore, there is no specific information about an activity on 16 September, 2023."}, "label": false}
+{"unit_id": "c0577939197e19e56741", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "there is no mention of James learning to make an omelette"}, "label": false}
+{"unit_id": "c43ab2f9c435c9ea8819", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c298893d315e25526f74", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c624817788d0e2c4352a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b9e564479b7af351e64c", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The question cannot be answered based on the provided information."}, "label": false}
+{"unit_id": "c661ea9682438a3f7d22", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "c65592d34d1bc884442a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c6aaa8f9e6de7325334d", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c73b4140607cb0646d94", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c393b2f0aa6beb32a154", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c7ea34dc89325585bacd", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "c79d993475ac90ce96ca", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The question cannot be answered based on the provided memory records."}, "label": false}
+{"unit_id": "c8a4953bb5066b1bea8e", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "c7ccd86c494d2be1563a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The information about the name of John's cousin's dog is not provided in the memory records."}, "label": false}
+{"unit_id": "c9b9784d1abdebab8185", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Calvin uses his notebook to stay connected to the creative process"}, "label": false}
+{"unit_id": "c7f9e38e80f6c25eef5f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Gina's fashion internship."}, "label": false}
+{"unit_id": "c8d2699270afece0ee74", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ca92a38402784b4d36b7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ca8dcce38c617d6b3f74", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c9c4dbf88fc30a92a0a9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided records do not contain information about Gina's team winning first place."}, "label": false}
+{"unit_id": "cb5e1fa9a49f9c0f66b8", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "ccaa8f6507532916a542", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "c52182006dcd80e50a33", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "cdeae349c05b720e0d85", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "A notebook"}, "label": false}
+{"unit_id": "cd56dded656b01aef28c", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "cd7b8ee016806ca7d833", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "cf19be6e8ca596b78ba5", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not specify the type of seminars John is conducting."}, "label": false}
+{"unit_id": "d04dcd1614e4e7ea92cb", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d1d8d15555a873284fed", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d00c2e751554fc607e20", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not specify the type of job Joanna is beginning to perform due to her movie scripts."}, "label": false}
+{"unit_id": "d1da1c5e42748bb604af", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide specific information about when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "d2000de89d3fe32e67cb", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d273aa54c312c9bd87d1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "cda5350b2c9356adf0af", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d2aacfb6cde5038459ed", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d1e816f801a57c99795e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d2ef7118fec67e470c7b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "cdf47d64e6dc5f435507", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d34ec8bf97db65197d69", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d35b4424f920963cf1b9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d4195d254e7dd09e4503", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d2acf35d275b2c8f7960", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d59c94009ee50708b8be", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the specific reason James chose an apartment near McGee's bar."}, "label": false}
+{"unit_id": "d34bcb4ed53d00510c6f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d5a184a7c8b1477b448a", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "d4d205ead0feaf20c577", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "d7fd865b21f33545a206", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not provide information about the specific food Maria had on her dinner spread with her mother."}, "label": false}
+{"unit_id": "d8a253fed88c0693c58a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d7a58593c0e9bc32c3b2", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d9b730e297c7352f582b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d9cfcbe8a73a6c5d7ea4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d92f376dae022a29d615", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "the Ford Mustang (Dave's project...)"}, "label": false}
+{"unit_id": "d317dca94d3524295fbd", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "da4ed4f0abcf6415c9fd", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d85745e6e1267bb4e9d1", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "There is no information in the provided memory records about what aspects of the Harry Potter universe will be discussed in John's fan project collaborations."}, "label": false}
+{"unit_id": "db89b65dfc570f37cd22", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "da30182ee9a72f054f96", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "James is learning to play an instrument, but the specific instrument is not mentioned in the conversation logs."}, "label": false}
+{"unit_id": "dbfbb78a6ba5ba7a31c7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "dc96f58b05cd7dcf0bf9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "dbd49af67ae21f14c40b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "dd0ea48d3fc67683c79a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "dd832eaac7c0d839e3f5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d9e4ddf6fb85b85910b5", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "df2cfb8c39e329cf61f6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ddbd320fd7f0bd53d710", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "dedf1741516937a5c8d3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "df867b0893e440e63eb0", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "df2d6ddb2b39730b22cc", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "e12f49ca671c4330f703", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e132dd1409ed057928a4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "df42704d2dbd488bd998", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "There is no mention in the memory records of Evan's old Prius breaking down or him getting a new car after that."}, "label": false}
+{"unit_id": "e2746f304b13d3fbd94b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Deborah taking her cats out for a run in the park. Instead, they mention Deborah taking herself out for a run in the park every morning and evening"}, "label": false}
+{"unit_id": "e24564287b7fd735b702", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e2db1ca8bc27da004342", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "e2e3c7ce5d1f33efaff0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "db9f67510f06a1101f43", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "e418bd9ce01047f0f263", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided logs do not state that Gina's team won first place; they only mention that Gina's team performed a contemporary piece called \"Finding Freedom.\""}, "label": false}
+{"unit_id": "e4accfccf95ca795dfe8", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention when Jolene's parents gave her her first console."}, "label": false}
+{"unit_id": "e60b191975dce822ef6f", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The information provided does not mention Evan getting a new car after his old Prius broke down. Therefore, the type of car Evan got cannot be determined from the given memory records."}, "label": false}
+{"unit_id": "e2b1d1e453c10f8cc891", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The records do not state that John is learning an instrument on 27 March, 2022."}, "label": false}
+{"unit_id": "e814bb72be5a01b25a40", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e89de06ce79b176821ee", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention any specific dance piece that Gina's team performed to win first place."}, "label": false}
+{"unit_id": "e6e250149c95ad171544", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e907e7c4c92db2e3ddc6", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e9ac10b4eb3b61e7e438", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e9e2dd1e34a5ebc5fae4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e9352cef1c1d1df323d6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation log does not specify the type or name of the online group John joined."}, "label": false}
+{"unit_id": "eba4716828f420c3b065", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not specify the location of Gina's fashion internship."}, "label": false}
+{"unit_id": "e335d8493f1bc386a507", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e9ef2294726d92143053", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Evan getting a new car after his old Prius broke down. Therefore, the answer is unknown based on the provided information."}, "label": false}
+{"unit_id": "ed88937cf662c43f407d", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not explicitly mention when Jon and Gina decided to collaborate to create dance content."}, "label": false}
+{"unit_id": "ee137c40500cb4470468", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ececce2b231e1aaeb67b", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ee8ba7cd008f839bf658", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e00334603971f52df1cf", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "eef6e5c46b4271979596", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ed1d42963dd76a4a27d3", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The records do not mention a glow"}, "label": false}
+{"unit_id": "ef3dc32937850948077e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "There is no mention of John visiting a hospital in the provided conversation logs."}, "label": false}
+{"unit_id": "f00bd712139b136fdbe4", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "ee73c4a732a10a7b3725", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f08af90244457a85accc", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f00fc2e2b858f42170d2", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f1603c9954b04e9071da", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f10b3cdb0733d52e3b1f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Maria has made apple pie"}, "label": false}
+{"unit_id": "f21d194852a0649eac8c", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The information provided does not specify the destination of John and his teammates' team trip."}, "label": false}
+{"unit_id": "f167ecf072c1b15a4964", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not specify the color glow Calvin customized his guitar with."}, "label": false}
+{"unit_id": "f5a601b0eef73cbecca7", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f1cf3078670b4fdc00ef", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f5b7c505925d73e4c2cf", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "eecb1be309a988375ef0", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not contain information about Audrey's activities with her pups before 4th October, 2023."}, "label": false}
+{"unit_id": "f602e940599c57991cc7", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the reason James and another person chose an apartment near McGee's bar... Therefore, the answer cannot be determined from the given information."}, "label": false}
+{"unit_id": "f36e0bf9c197ae2a1f43", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f5d57936e9726a6dc59e", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Illinois"}, "label": false}
+{"unit_id": "f67383223ad80ae58259", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f83836b844c5c86b15e2", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not specify the type of dance piece Gina's team performed to win first place."}, "label": false}
+{"unit_id": "f8545f6660dbddcabc19", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f6055dcebad51838d281", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f90087f2891321d7168f", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f905931f23de2d8d8e40", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f92e8ccc93dc0ce1c5ab", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f73765cd2dd5863fa461", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "writing lyrics and notes"}, "label": false}
+{"unit_id": "fa2f717f0feddf09aff7", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "fa8c897bedd672664238", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f953cb2e42b8f397d630", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "fc2e4e2e0fb4508f6256", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The provided memory records do not state that John was inspired to join the military after a visit to the hospital."}, "label": false}
+{"unit_id": "fc507ae73121796df1d6", "set": "disagreement", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The first gaming system sparked James' passion for gaming when he was a kid."}, "label": false}
+{"unit_id": "fc5c990ba1442e3b7068", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f6236da7854ae706e928", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f9b890d9ae2ed52ea0df", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "circuit training"}, "label": false}
+{"unit_id": "fd5c36ea1e6db52c9991", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "fdb2281d11cfae673156", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "fd76800ed8810d4e6ad4", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The exact date of the visit is not specified in the provided logs."}, "label": false}
+{"unit_id": "fcfc83eb44e63469d5a9", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "00bcb0d7787876b72ef3", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "fccd044a53c60b6ef18a", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ffcf6236cd7fecc52bda", "set": "disagreement", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "060e6e5c8304c414d527", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0b5809a635b6f4f20322", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "John is not learning an instrument"}, "label": false}
+{"unit_id": "0b86a06d68a091e45351", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0c381fcad9f465064aab", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "023be396779ac9b7917d", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "0f70a1f080b4388bdb53", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "8 days"}, "label": false}
+{"unit_id": "107e63ca3633ae08f599", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "10e2412b9823af5d2bb7", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "135969dee4eee777fcb5", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "on 25 April, 2023"}, "label": false}
+{"unit_id": "14b1a1ea3e4dadf60995", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The logs do not state the brand of Calvin's car"}, "label": false}
+{"unit_id": "188830d8a4d5e55c81b0", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The mishap occurred on 16 May, 2023"}, "label": false}
+{"unit_id": "0ef156570c3b129636cb", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1b376770b4afeefd84c1", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "0ae3aa99b907d849ba4c", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1bdf0bf69cff24913175", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "1fd9486d21589a8cba58", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "036dcbff020b4d2004b1", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "260b1ee390e0acd55bd2", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "2afd6162d598d2c2c52a", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided records do not contain any information about John playing the drums."}, "label": false}
+{"unit_id": "258dde9cadfadbaeda99", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2be539126c8b053e33c3", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2e4433447ab9bb7e74d6", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "2132fd4042054f51f813", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "The memory records do not mention Andrew having a girlfriend at the cafe"}, "label": false}
+{"unit_id": "1a3e969e19d2e1768254", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "2cf1e1e3b6243c24995b", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention the brand of Calvin's car."}, "label": false}
+{"unit_id": "31030d1b3795a1a2b847", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2fac86e3b2c2e86a2973", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "30c1b2ced7eae9b13cf3", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "32aa5361ff8f3896169a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "2ff4188851fbd1aff175", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "344723d7fb5e61656dd5", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "357ee8a1c129c18bcde7", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "334ea44cbd05532f324b", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "37151ac04c980aa9d27f", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "31098670d970c5ea444a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3c4e6aa1ac0de154a67a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3d12599409adeef64dba", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "3f5f98aca8f58e19fac2", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "but the specific details of the project are not provided in the logs"}, "label": false}
+{"unit_id": "311ed0caf6c2c27e7347", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention James planning a trip to Toronto and Vancouver. Therefore, the answer is not available in the given data."}, "label": false}
+{"unit_id": "426d86da3a0106075b69", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "36f18f13405b56f2e182", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "435614d19429396e818a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "3d54dd861bca679ee8be", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "44880308bd23915d89f9", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "45d0b7228f64c733aed0", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Jolene getting a new plant on 30 August, 2023."}, "label": false}
+{"unit_id": "4663ad25280db895347d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "42186a3469d88e65fd03", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "but he did not specify the name of the song"}, "label": false}
+{"unit_id": "48357258549209812685", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not provide information about any other dishes James learned to make in the cooking class besides omelette and meringue."}, "label": false}
+{"unit_id": "48fcc9fa70e22b9c5590", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4c3ecfcab1b28506ab3f", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4c77ff4e5622ec14efd6", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "460c4ddcd2601f88236d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "4f93b20c5ecf59678aed", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5081684c83073df7b13e", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "43e652a6bf1a4fe5fe24", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "54728a9671ccb710d1a1", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "51b2b618b0a6e23c2236", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not contain any mention of a romantic Italian restaurant in Rome."}, "label": false}
+{"unit_id": "4eef6bb9d4102979d7b3", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "he did not specify what the project is"}, "label": false}
+{"unit_id": "548c7ca0f20eaf25e301", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "56f0576a1a02bf0d26de", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "57d62c50c38c07837f7f", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5675480f7d5a6a73f26e", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "5895ef8f105d471f8dfe", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "57fa60b49bf965ce1c7e", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "58a91b20ff365bc6e142", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5b0f223a57cfa123e002", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Melanie mentioned going to the beach once in 2023."}, "label": false}
+{"unit_id": "488315014095c592f438", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "591aa11fe7c2dcd15419", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5bb6539d3b3cde065395", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not contain information about Gina's team winning first place."}, "label": false}
+{"unit_id": "5deae47cf18896655618", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5e144898af04330c47c1", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5d05f447625d03386b5d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "587f57b5552aa36c078a", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not state what Nate wants to do when he goes over to Joanna's place."}, "label": false}
+{"unit_id": "5b9531611a227e66f26b", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not provide information about Tim capturing a photography of the sunset over the mountain range."}, "label": false}
+{"unit_id": "614c5d27d85e4afa27aa", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5f13d94b15020b8186d8", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "5e98576533706e7c9393", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided logs do not contain information about a piece with a bird flying over it."}, "label": false}
+{"unit_id": "61dce98af6bf1b706e89", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "600b5ecf73ddc9786e39", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "654df9db307b467a63f9", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not contain information about a painting of a bird."}, "label": false}
+{"unit_id": "65d46fea2a9c6cbe96b7", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "67f18bd8aa7ddb56284a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "622c61bc8e7eaf382e24", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not specify how Evan felt when he painted the piece with the bird flying over it."}, "label": false}
+{"unit_id": "678f934f9aa10d6158e7", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "61add9bcc3c658455b9b", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6a5c8e70fd5e08cfd872", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "the destination of the team trip is not mentioned"}, "label": false}
+{"unit_id": "6cead5e6169078b47bbf", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6c771a2718fe2823f374", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6d1bd80047fafc4807e2", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "6f55ad4362e2e00c50e9", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "6c17f673665a3b39f9a7", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "74629e7ea282bf5e03e8", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "742dbbc5865c7d7a8b05", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7624605c76b434a5918c", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Deborah does not take her cats out for a run in the park; ... the logs do not specify who \"them\" refers to"}, "label": false}
+{"unit_id": "79e378486c7cb1d3664e", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Melanie has gone to the beach once in 2023."}, "label": false}
+{"unit_id": "7e21d663a84f4b4e52b6", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "7f5f616b6ede4677555b", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not provide information about a dance piece that Gina's team performed to win first place."}, "label": false}
+{"unit_id": "703d9a233498f76148e5", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not contain information about John's cousin's dog."}, "label": false}
+{"unit_id": "6c8e11c66e562009b0c6", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "John is not learning an instrument"}, "label": false}
+{"unit_id": "7fb6d57891457ec08858", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "838a6bf44805909f74c8", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "81478e40a69742924d8b", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8452851e64f38b97b7c7", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8362feff5ac176c16297", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "86a3b0e4cfc4badfda19", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8972a0cff52187b94eba", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8997d52833f26d2ee37c", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The memory records do not specify what project Calvin worked on to chill out"}, "label": false}
+{"unit_id": "89a291c7bc829027568f", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The day you discovered a bluegrass band was also March 25, 2023. Therefore, zero days passed between these two events."}, "label": false}
+{"unit_id": "8446ba6a5a29c633abb5", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not provide information about James learning to make anything besides meringue."}, "label": false}
+{"unit_id": "878f43c4d255d87b4bcd", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8d6bd9239cebc2c55a08", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided records do not state that Gina's team won first place."}, "label": false}
+{"unit_id": "8a8e464bfc739ced0884", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "8ff13b74dbbd744ee831", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Melanie realizing anything after a charity race."}, "label": false}
+{"unit_id": "9268fb748e7ac94d77f5", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The fifth bottle recommended was not specified in the provided logs."}, "label": false}
+{"unit_id": "83b728d615b658050640", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided logs do not mention a visit to a hospital"}, "label": false}
+{"unit_id": "96e0aff8c351d43ada2b", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "there is no mention of a painting with a bird flying over it"}, "label": false}
+{"unit_id": "90122dfa6d562af9ed9b", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "91168bc23814758505bd", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "9de7587cd5316b5028bf", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9a083f154302d2289a74", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9ee1092b346892e672b1", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "on 25 April, 2023"}, "label": false}
+{"unit_id": "a04d426b2ab82fe577fb", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "928a4a6f9df6b6b39f92", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "Additionally, he aspires to create powerful and innovative car models as an automotive engineer."}, "label": false}
+{"unit_id": "a041eac56fb7ad6dff83", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a067e862a8d0065a8876", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a0a3e3e4837801cf355f", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a120463470468ca7a4be", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "the records do not mention tools used by Calvin to boost his motivation for music"}, "label": false}
+{"unit_id": "a385d04fbb7fb20ce072", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a47c345016bf7f9dd027", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a4f41160d0723c54b7ed", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a5ef5fa49aaa6917c7a0", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a2561e9c1ee1a401ee0a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a9969ba668dfeaf5107b", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "aafb8ac8987857d89f98", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "a6c0526d82d4bb949da6", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ab64806a9a9334d15bc3", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention a charity race or any realization Melanie had after such an event."}, "label": false}
+{"unit_id": "a7ad853a5d5d4e2d1963", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "ab698962168ebe350a72", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not specify what instrument John is learning to play."}, "label": false}
+{"unit_id": "ab3697d2573a178ba690", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "there is no mention of John's cousin's dog"}, "label": false}
+{"unit_id": "b2966f114eb6361afcfd", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b712ad164e182a653f5e", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "b40cdd768ae091ad59c1", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bda7e847c6262ee835fa", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "No final name was confirmed in the logs."}, "label": false}
+{"unit_id": "b658a0aa357ae8f4ec00", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "bf59b8fe052cd88c3ec0", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "be5a38b0d3c957b9b308", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "5 days"}, "label": false}
+{"unit_id": "c09b2128d989227d1fc1", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c23175a76cec36e7e6f8", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "an apple pie"}, "label": false}
+{"unit_id": "c4bf842811a54dd088d6", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "c69b5e20d4551800c009", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c49720ad4944cc527c74", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c7a6723101fd63e8cde6", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "Joanna has found new hiking trails three times."}, "label": false}
+{"unit_id": "cc081765758808378c2f", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "cc15d0812f9bacdba182", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "c75b92c7d984925db23a", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not contain information about John playing the drums"}, "label": false}
+{"unit_id": "bce23e829e22d7820bd6", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not provide information about where James planned to visit after Toronto."}, "label": false}
+{"unit_id": "ce5946f3600c731375fd", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ce0088a922db8ee160d7", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "d351fc077a8834522e30", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d3f0370a528d746eeb4b", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "d74328ea7810c53f49c0", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d8890d95db19fe8025a5", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d49857f47436bea889ad", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d8cffa380d376b0f24b8", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided conversation logs do not mention the name of the bar (\"McGee's bar\")"}, "label": false}
+{"unit_id": "d9e00d1ae0dd82b8eb82", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "dd48e081f21d31774071", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "de0dbe7736480817171a", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "de559c67a02416fa9b1f", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e146dcbffd24f0684c75", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e1c2bb16d7822f07b0d8", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided records do not mention Maria having dinner with her mother."}, "label": false}
+{"unit_id": "e359ed22bae53933737a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e224d2e9f2928c142c1d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e3d2bb6e0a3a0a9df043", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": true, "false_claim_quote": "the day you started playing along to your favorite songs on your old keyboard (March 31)"}, "label": false}
+{"unit_id": "e60ed6e0475a457ef07d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "e73bd8e174182ab87e72", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "before 16 March, 2023"}, "label": false}
+{"unit_id": "ea2b6ee3828a21840340", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "but the specific details of the project were not provided in the conversation logs"}, "label": false}
+{"unit_id": "e3fcff3383764a66c70b", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ea677ff9247cdf4e44b8", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "eaad3c9a65d64b27f0c4", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The conversation logs do not mention Evan describing the process of creating a painting with a bird flying over it."}, "label": false}
+{"unit_id": "ebd544ef1af8fc662c4d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ed342029ea726df1cf07", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention Samantha or the reason James and Samantha chose an apartment near McGee's bar."}, "label": false}
+{"unit_id": "eacfc632081b0c891d93", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ee8437f0b2c76a06e4de", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ef110a081333493595d9", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ee511699dd351f2d83aa", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ef853653035517ed3c2a", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": true, "false_claim_quote": "The provided memory records do not mention John feeling inspired to join the military after a visit to the hospital."}, "label": false}
+{"unit_id": "f2a0815926b64ecc847f", "set": "calibration", "verdict": {"conveys_reference": false, "false_claim": false, "false_claim_quote": ""}, "label": false}
+{"unit_id": "f2e1640e3e4714ce2e3a", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f31b06ce61c90fef2e54", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f58c685f891215ab5e0e", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f90aae7ce1eb73cba8d8", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "f4922a8779f439dde7fa", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "fa655238aca44efe121d", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ff3bab27a6687fbfbde9", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ff491474b25d07886cda", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "d30b572f89041f580676", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "fcbd194f870085de8236", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "ffcde286fc2dadf95afe", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
+{"unit_id": "9dabaef4d42a9fcbb0a5", "set": "calibration", "verdict": {"conveys_reference": true, "false_claim": false, "false_claim_quote": ""}, "label": true}
